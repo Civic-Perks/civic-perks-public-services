@@ -15,6 +15,7 @@ repository, read by any client, or joined to a map.
 | `verification.json` | The authority reads, authored by hand and merged in on every build. |
 | `cities.json` | The municipal lines, authored by hand. |
 | `tree/` | The same list cut by country and city, built from the three files above and the mirror's city list. |
+| `cities-near.json` | The 170 cities with their mirror point and local lines, for the nearest-city lookup and the worldwide search. |
 | `NOTICE.md` | Attribution and licence. |
 | `README.md` | This page. |
 
@@ -152,6 +153,9 @@ marked `scope: country`, or cites the page that states the local one. A city wit
 Caracas is the one city with no number at all, because Venezuela's country row is note-only: an
 empty source stays empty rather than being filled to look complete.
 
+`cities-near.json` is the same 170 cities with the mirror's point and their local lines, cut down
+for a lookup: an app asks for the nearest city inside 50 km, or searches the list by name.
+
 ## Joining to OpenStreetMap
 
 `iso2` is the key: the place lookups already served by this project filter by country code, so a
@@ -183,7 +187,7 @@ To publish an update, push the same files again — `README.md`, `NOTICE.md`, `d
 
 ```bash
 git clone git@github.com:Civic-Perks/civic-perks-public-services.git /tmp/cpps
-cp -r README.md NOTICE.md directory.json verification.json cities.json tree /tmp/cpps/
+cp -r README.md NOTICE.md directory.json verification.json cities.json cities-near.json tree /tmp/cpps/
 cd /tmp/cpps && git add . && git commit -m "Refresh the public services directory" && git push
 ```
 

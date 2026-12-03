@@ -1,0 +1,1959 @@
+{
+  "schema": "civic-perks.public-services-near/1",
+  "generatedAt": "2026-12-03",
+  "checkedAt": "2026-12-03",
+  "radiusKm": 50,
+  "cities": [
+    {
+      "id": "abu-dhabi",
+      "qid": "Q1519",
+      "iso2": "AE",
+      "name": "Abu Dhabi",
+      "local": [],
+      "point": {
+        "lat": 24.4511,
+        "lon": 54.3969
+      }
+    },
+    {
+      "id": "abuja",
+      "qid": "Q3787",
+      "iso2": "NG",
+      "name": "Abuja",
+      "local": [],
+      "point": {
+        "lat": 9.0556,
+        "lon": 7.4914
+      }
+    },
+    {
+      "id": "accra",
+      "qid": "Q3761",
+      "iso2": "GH",
+      "name": "Accra",
+      "local": [],
+      "point": {
+        "lat": 5.556,
+        "lon": -0.1969
+      }
+    },
+    {
+      "id": "addis-ababa",
+      "qid": "Q3624",
+      "iso2": "ET",
+      "name": "Addis Ababa",
+      "local": [],
+      "point": {
+        "lat": 9.0358,
+        "lon": 38.7525
+      }
+    },
+    {
+      "id": "adelaide",
+      "qid": "Q5112",
+      "iso2": "AU",
+      "name": "Adelaide",
+      "local": [],
+      "point": {
+        "lat": -34.9275,
+        "lon": 138.6
+      }
+    },
+    {
+      "id": "alexandria",
+      "qid": "Q87",
+      "iso2": "EG",
+      "name": "Alexandria",
+      "local": [],
+      "point": {
+        "lat": 31.1975,
+        "lon": 29.8925
+      }
+    },
+    {
+      "id": "algiers",
+      "qid": "Q3561",
+      "iso2": "DZ",
+      "name": "Algiers",
+      "local": [],
+      "point": {
+        "lat": 36.7764,
+        "lon": 3.0586
+      }
+    },
+    {
+      "id": "almaty",
+      "qid": "Q35493",
+      "iso2": "KZ",
+      "name": "Almaty",
+      "local": [],
+      "point": {
+        "lat": 43.24,
+        "lon": 76.915
+      }
+    },
+    {
+      "id": "amman",
+      "qid": "Q3805",
+      "iso2": "JO",
+      "name": "Amman",
+      "local": [],
+      "point": {
+        "lat": 31.95,
+        "lon": 35.9333
+      }
+    },
+    {
+      "id": "amsterdam",
+      "qid": "Q727",
+      "iso2": "NL",
+      "name": "Amsterdam",
+      "local": [],
+      "point": {
+        "lat": 52.3667,
+        "lon": 4.8833
+      }
+    },
+    {
+      "id": "ankara",
+      "qid": "Q3640",
+      "iso2": "TR",
+      "name": "Ankara",
+      "local": [],
+      "point": {
+        "lat": 39.9358,
+        "lon": 32.8387
+      }
+    },
+    {
+      "id": "astana",
+      "qid": "Q1520",
+      "iso2": "KZ",
+      "name": "Astana",
+      "local": [],
+      "point": {
+        "lat": 51.1333,
+        "lon": 71.4333
+      }
+    },
+    {
+      "id": "athens",
+      "qid": "Q1524",
+      "iso2": "GR",
+      "name": "Athens",
+      "local": [],
+      "point": {
+        "lat": 37.9842,
+        "lon": 23.7281
+      }
+    },
+    {
+      "id": "auckland",
+      "qid": "Q37100",
+      "iso2": "NZ",
+      "name": "Auckland",
+      "local": [],
+      "point": {
+        "lat": -36.8492,
+        "lon": 174.7653
+      }
+    },
+    {
+      "id": "baghdad",
+      "qid": "Q1530",
+      "iso2": "IQ",
+      "name": "Baghdad",
+      "local": [],
+      "point": {
+        "lat": 33.3153,
+        "lon": 44.3661
+      }
+    },
+    {
+      "id": "baku",
+      "qid": "Q9248",
+      "iso2": "AZ",
+      "name": "Baku",
+      "local": [],
+      "point": {
+        "lat": 40.3667,
+        "lon": 49.8352
+      }
+    },
+    {
+      "id": "bangkok",
+      "qid": "Q1861",
+      "iso2": "TH",
+      "name": "Bangkok",
+      "local": [],
+      "point": {
+        "lat": 13.75,
+        "lon": 100.5167
+      }
+    },
+    {
+      "id": "barcelona",
+      "qid": "Q1492",
+      "iso2": "ES",
+      "name": "Barcelona",
+      "local": [
+        {
+          "kind": "information",
+          "number": "010",
+          "asPrinted": "010",
+          "note": "Municipal information, 07:00–23:00."
+        },
+        {
+          "kind": "social",
+          "number": "900703030",
+          "asPrinted": "900 703 030",
+          "note": "Centre d'Urgències i Emergències Socials (CUES), 24 h."
+        }
+      ],
+      "point": {
+        "lat": 41.3825,
+        "lon": 2.1769
+      },
+      "verification": {
+        "status": "checked",
+        "checkedAt": "2026-12-03",
+        "sources": [
+          "https://ajuntament.barcelona.cat/guardiaurbana/ca",
+          "https://ajuntament.barcelona.cat/premsa/2021/01/24/a-partir-de-dema-el-telefon-112-gestionara-totes-les-trucades-demergencies-a-la-ciutat",
+          "https://ajuntament.barcelona.cat/guiadeserveis/es/tel%C3%A9fonos-de-emergencias"
+        ],
+        "note": "On 25 January 2021 the 092 of the Guàrdia Urbana and the 080 of the Bombers stopped answering as emergency numbers: 112 takes both. 010 is the city's information line and 900 703 030 the social emergency centre."
+      }
+    },
+    {
+      "id": "beijing",
+      "qid": "Q956",
+      "iso2": "CN",
+      "name": "Beijing",
+      "local": [],
+      "point": {
+        "lat": 39.904,
+        "lon": 116.4075
+      }
+    },
+    {
+      "id": "beirut",
+      "qid": "Q3820",
+      "iso2": "LB",
+      "name": "Beirut",
+      "local": [],
+      "point": {
+        "lat": 33.8869,
+        "lon": 35.5131
+      }
+    },
+    {
+      "id": "belgrade",
+      "qid": "Q3711",
+      "iso2": "RS",
+      "name": "Belgrade",
+      "local": [],
+      "point": {
+        "lat": 44.8178,
+        "lon": 20.4569
+      }
+    },
+    {
+      "id": "bengaluru",
+      "qid": "Q1355",
+      "iso2": "IN",
+      "name": "Bengaluru",
+      "local": [],
+      "point": {
+        "lat": 12.9791,
+        "lon": 77.5913
+      }
+    },
+    {
+      "id": "berlin",
+      "qid": "Q64",
+      "iso2": "DE",
+      "name": "Berlin",
+      "local": [],
+      "point": {
+        "lat": 52.5167,
+        "lon": 13.3833
+      }
+    },
+    {
+      "id": "bogota",
+      "qid": "Q2841",
+      "iso2": "CO",
+      "name": "Bogotá",
+      "local": [],
+      "point": {
+        "lat": 4.6097,
+        "lon": -74.0817
+      }
+    },
+    {
+      "id": "boston",
+      "qid": "Q100",
+      "iso2": "US",
+      "name": "Boston",
+      "local": [],
+      "point": {
+        "lat": 42.3603,
+        "lon": -71.0578
+      }
+    },
+    {
+      "id": "brasilia",
+      "qid": "Q2844",
+      "iso2": "BR",
+      "name": "Brasília",
+      "local": [],
+      "point": {
+        "lat": -15.7939,
+        "lon": -47.8828
+      }
+    },
+    {
+      "id": "bratislava",
+      "qid": "Q1780",
+      "iso2": "SK",
+      "name": "Bratislava",
+      "local": [],
+      "point": {
+        "lat": 48.1517,
+        "lon": 17.1093
+      }
+    },
+    {
+      "id": "brisbane",
+      "qid": "Q34932",
+      "iso2": "AU",
+      "name": "Brisbane",
+      "local": [],
+      "point": {
+        "lat": -27.4678,
+        "lon": 153.0278
+      }
+    },
+    {
+      "id": "brussels",
+      "qid": "Q239",
+      "iso2": "BE",
+      "name": "Brussels",
+      "local": [],
+      "point": {
+        "lat": 50.8467,
+        "lon": 4.3517
+      }
+    },
+    {
+      "id": "bucharest",
+      "qid": "Q19660",
+      "iso2": "RO",
+      "name": "Bucharest",
+      "local": [],
+      "point": {
+        "lat": 44.4134,
+        "lon": 26.0978
+      }
+    },
+    {
+      "id": "budapest",
+      "qid": "Q1781",
+      "iso2": "HU",
+      "name": "Budapest",
+      "local": [],
+      "point": {
+        "lat": 47.4983,
+        "lon": 19.0408
+      }
+    },
+    {
+      "id": "buenos-aires",
+      "qid": "Q1486",
+      "iso2": "AR",
+      "name": "Buenos Aires",
+      "local": [],
+      "point": {
+        "lat": -34.5997,
+        "lon": -58.3819
+      }
+    },
+    {
+      "id": "cairo",
+      "qid": "Q85",
+      "iso2": "EG",
+      "name": "Cairo",
+      "local": [],
+      "point": {
+        "lat": 30.0444,
+        "lon": 31.2358
+      }
+    },
+    {
+      "id": "cape-town",
+      "qid": "Q5465",
+      "iso2": "ZA",
+      "name": "Cape Town",
+      "local": [],
+      "point": {
+        "lat": -33.9253,
+        "lon": 18.4239
+      }
+    },
+    {
+      "id": "caracas",
+      "qid": "Q1533",
+      "iso2": "VE",
+      "name": "Caracas",
+      "local": [],
+      "point": {
+        "lat": 10.5061,
+        "lon": -66.9144
+      }
+    },
+    {
+      "id": "casablanca",
+      "qid": "Q7903",
+      "iso2": "MA",
+      "name": "Casablanca",
+      "local": [],
+      "point": {
+        "lat": 33.5992,
+        "lon": -7.62
+      }
+    },
+    {
+      "id": "chennai",
+      "qid": "Q1352",
+      "iso2": "IN",
+      "name": "Chennai",
+      "local": [],
+      "point": {
+        "lat": 13.0825,
+        "lon": 80.275
+      }
+    },
+    {
+      "id": "chicago",
+      "qid": "Q1297",
+      "iso2": "US",
+      "name": "Chicago",
+      "local": [],
+      "point": {
+        "lat": 41.8819,
+        "lon": -87.6278
+      }
+    },
+    {
+      "id": "christchurch",
+      "qid": "Q79990",
+      "iso2": "NZ",
+      "name": "Christchurch",
+      "local": [],
+      "point": {
+        "lat": -43.5311,
+        "lon": 172.6361
+      }
+    },
+    {
+      "id": "colombo",
+      "qid": "Q35381",
+      "iso2": "LK",
+      "name": "Colombo",
+      "local": [],
+      "point": {
+        "lat": 6.9267,
+        "lon": 79.8606
+      }
+    },
+    {
+      "id": "copenhagen",
+      "qid": "Q1748",
+      "iso2": "DK",
+      "name": "Copenhagen",
+      "local": [],
+      "point": {
+        "lat": 55.6761,
+        "lon": 12.5689
+      }
+    },
+    {
+      "id": "dakar",
+      "qid": "Q3718",
+      "iso2": "SN",
+      "name": "Dakar",
+      "local": [],
+      "point": {
+        "lat": 14.6726,
+        "lon": -17.432
+      }
+    },
+    {
+      "id": "damascus",
+      "qid": "Q3766",
+      "iso2": "SY",
+      "name": "Damascus",
+      "local": [],
+      "point": {
+        "lat": 33.5131,
+        "lon": 36.2919
+      }
+    },
+    {
+      "id": "dar-es-salaam",
+      "qid": "Q1960",
+      "iso2": "TZ",
+      "name": "Dar es Salaam",
+      "local": [],
+      "point": {
+        "lat": -6.8161,
+        "lon": 39.2803
+      }
+    },
+    {
+      "id": "delhi",
+      "qid": "Q1353",
+      "iso2": "IN",
+      "name": "Delhi",
+      "local": [],
+      "point": {
+        "lat": 28.6667,
+        "lon": 77.2167
+      }
+    },
+    {
+      "id": "dhaka",
+      "qid": "Q1354",
+      "iso2": "BD",
+      "name": "Dhaka",
+      "local": [],
+      "point": {
+        "lat": 23.7289,
+        "lon": 90.3944
+      }
+    },
+    {
+      "id": "doha",
+      "qid": "Q3861",
+      "iso2": "QA",
+      "name": "Doha",
+      "local": [],
+      "point": {
+        "lat": 25.2861,
+        "lon": 51.5294
+      }
+    },
+    {
+      "id": "dubai",
+      "qid": "Q612",
+      "iso2": "AE",
+      "name": "Dubai",
+      "local": [],
+      "point": {
+        "lat": 25.2697,
+        "lon": 55.3094
+      }
+    },
+    {
+      "id": "dublin",
+      "qid": "Q1761",
+      "iso2": "IE",
+      "name": "Dublin",
+      "local": [],
+      "point": {
+        "lat": 53.3497,
+        "lon": -6.2603
+      }
+    },
+    {
+      "id": "durban",
+      "qid": "Q5468",
+      "iso2": "ZA",
+      "name": "Durban",
+      "local": [],
+      "point": {
+        "lat": -29.8583,
+        "lon": 31.025
+      }
+    },
+    {
+      "id": "edinburgh",
+      "qid": "Q23436",
+      "iso2": "GB",
+      "name": "Edinburgh",
+      "local": [],
+      "point": {
+        "lat": 55.9533,
+        "lon": -3.1892
+      }
+    },
+    {
+      "id": "florence",
+      "qid": "Q2044",
+      "iso2": "IT",
+      "name": "Florence",
+      "local": [],
+      "point": {
+        "lat": 43.7714,
+        "lon": 11.2542
+      }
+    },
+    {
+      "id": "geneva",
+      "qid": "Q71",
+      "iso2": "CH",
+      "name": "Geneva",
+      "local": [],
+      "point": {
+        "lat": 46.2,
+        "lon": 6.15
+      }
+    },
+    {
+      "id": "guangzhou",
+      "qid": "Q16572",
+      "iso2": "CN",
+      "name": "Guangzhou",
+      "local": [],
+      "point": {
+        "lat": 23.13,
+        "lon": 113.26
+      }
+    },
+    {
+      "id": "guatemala-city",
+      "qid": "Q1555",
+      "iso2": "GT",
+      "name": "Guatemala City",
+      "local": [],
+      "point": {
+        "lat": 14.6417,
+        "lon": -90.5133
+      }
+    },
+    {
+      "id": "hanoi",
+      "qid": "Q1858",
+      "iso2": "VN",
+      "name": "Hanoi",
+      "local": [],
+      "point": {
+        "lat": 21.0245,
+        "lon": 105.8412
+      }
+    },
+    {
+      "id": "harare",
+      "qid": "Q3921",
+      "iso2": "ZW",
+      "name": "Harare",
+      "local": [],
+      "point": {
+        "lat": -17.8292,
+        "lon": 31.0522
+      }
+    },
+    {
+      "id": "havana",
+      "qid": "Q1563",
+      "iso2": "CU",
+      "name": "Havana",
+      "local": [],
+      "point": {
+        "lat": 23.1367,
+        "lon": -82.3589
+      }
+    },
+    {
+      "id": "helsinki",
+      "qid": "Q1757",
+      "iso2": "FI",
+      "name": "Helsinki",
+      "local": [],
+      "point": {
+        "lat": 60.1708,
+        "lon": 24.9375
+      }
+    },
+    {
+      "id": "ho-chi-minh-city",
+      "qid": "Q1854",
+      "iso2": "VN",
+      "name": "Ho Chi Minh City",
+      "local": [],
+      "point": {
+        "lat": 10.7756,
+        "lon": 106.7019
+      }
+    },
+    {
+      "id": "hong-kong",
+      "qid": "Q8646",
+      "iso2": "CN",
+      "name": "Hong Kong",
+      "local": [],
+      "point": {
+        "lat": 22.2783,
+        "lon": 114.1586
+      }
+    },
+    {
+      "id": "honolulu",
+      "qid": "Q18094",
+      "iso2": "US",
+      "name": "Honolulu",
+      "local": [],
+      "point": {
+        "lat": 21.3047,
+        "lon": -157.8572
+      }
+    },
+    {
+      "id": "islamabad",
+      "qid": "Q1362",
+      "iso2": "PK",
+      "name": "Islamabad",
+      "local": [],
+      "point": {
+        "lat": 33.6989,
+        "lon": 73.0369
+      }
+    },
+    {
+      "id": "istanbul",
+      "qid": "Q406",
+      "iso2": "TR",
+      "name": "Istanbul",
+      "local": [],
+      "point": {
+        "lat": 41.01,
+        "lon": 28.9603
+      }
+    },
+    {
+      "id": "jakarta",
+      "qid": "Q3630",
+      "iso2": "ID",
+      "name": "Jakarta",
+      "local": [],
+      "point": {
+        "lat": -6.1753,
+        "lon": 106.8269
+      }
+    },
+    {
+      "id": "jeddah",
+      "qid": "Q374365",
+      "iso2": "SA",
+      "name": "Jeddah",
+      "local": [],
+      "point": {
+        "lat": 21.5292,
+        "lon": 39.1611
+      }
+    },
+    {
+      "id": "jerusalem",
+      "qid": "Q1218",
+      "iso2": "IL",
+      "name": "Jerusalem",
+      "local": [],
+      "point": {
+        "lat": 31.7767,
+        "lon": 35.2342
+      }
+    },
+    {
+      "id": "johannesburg",
+      "qid": "Q34647",
+      "iso2": "ZA",
+      "name": "Johannesburg",
+      "local": [],
+      "point": {
+        "lat": -26.2044,
+        "lon": 28.0416
+      }
+    },
+    {
+      "id": "kabul",
+      "qid": "Q5838",
+      "iso2": "AF",
+      "name": "Kabul",
+      "local": [],
+      "point": {
+        "lat": 34.5328,
+        "lon": 69.1658
+      }
+    },
+    {
+      "id": "kampala",
+      "qid": "Q3894",
+      "iso2": "UG",
+      "name": "Kampala",
+      "local": [],
+      "point": {
+        "lat": 0.3136,
+        "lon": 32.5811
+      }
+    },
+    {
+      "id": "karachi",
+      "qid": "Q8660",
+      "iso2": "PK",
+      "name": "Karachi",
+      "local": [],
+      "point": {
+        "lat": 24.86,
+        "lon": 67.01
+      }
+    },
+    {
+      "id": "kathmandu",
+      "qid": "Q3037",
+      "iso2": "NP",
+      "name": "Kathmandu",
+      "local": [],
+      "point": {
+        "lat": 27.71,
+        "lon": 85.32
+      }
+    },
+    {
+      "id": "kigali",
+      "qid": "Q3859",
+      "iso2": "RW",
+      "name": "Kigali",
+      "local": [],
+      "point": {
+        "lat": -1.9525,
+        "lon": 30.115
+      }
+    },
+    {
+      "id": "kingston",
+      "qid": "Q34692",
+      "iso2": "JM",
+      "name": "Kingston",
+      "local": [],
+      "point": {
+        "lat": 17.9714,
+        "lon": -76.7931
+      }
+    },
+    {
+      "id": "kinshasa",
+      "qid": "Q3838",
+      "iso2": "CD",
+      "name": "Kinshasa",
+      "local": [],
+      "point": {
+        "lat": -4.3219,
+        "lon": 15.3119
+      }
+    },
+    {
+      "id": "kolkata",
+      "qid": "Q1348",
+      "iso2": "IN",
+      "name": "Kolkata",
+      "local": [],
+      "point": {
+        "lat": 22.5675,
+        "lon": 88.37
+      }
+    },
+    {
+      "id": "kuala-lumpur",
+      "qid": "Q1865",
+      "iso2": "MY",
+      "name": "Kuala Lumpur",
+      "local": [],
+      "point": {
+        "lat": 3.1478,
+        "lon": 101.6953
+      }
+    },
+    {
+      "id": "kuwait-city",
+      "qid": "Q35178",
+      "iso2": "KW",
+      "name": "Kuwait City",
+      "local": [],
+      "point": {
+        "lat": 29.375,
+        "lon": 47.98
+      }
+    },
+    {
+      "id": "kyiv",
+      "qid": "Q1899",
+      "iso2": "UA",
+      "name": "Kyiv",
+      "local": [],
+      "point": {
+        "lat": 50.45,
+        "lon": 30.5236
+      }
+    },
+    {
+      "id": "kyoto",
+      "qid": "Q34600",
+      "iso2": "JP",
+      "name": "Kyoto",
+      "local": [],
+      "point": {
+        "lat": 35.0116,
+        "lon": 135.7681
+      }
+    },
+    {
+      "id": "lagos",
+      "qid": "Q8673",
+      "iso2": "NG",
+      "name": "Lagos",
+      "local": [],
+      "point": {
+        "lat": 6.4561,
+        "lon": 3.3936
+      }
+    },
+    {
+      "id": "lahore",
+      "qid": "Q11739",
+      "iso2": "PK",
+      "name": "Lahore",
+      "local": [],
+      "point": {
+        "lat": 31.5497,
+        "lon": 74.3436
+      }
+    },
+    {
+      "id": "las-vegas",
+      "qid": "Q23768",
+      "iso2": "US",
+      "name": "Las Vegas",
+      "local": [],
+      "point": {
+        "lat": 36.1672,
+        "lon": -115.1486
+      }
+    },
+    {
+      "id": "lima",
+      "qid": "Q2868",
+      "iso2": "PE",
+      "name": "Lima",
+      "local": [],
+      "point": {
+        "lat": -12.06,
+        "lon": -77.0375
+      }
+    },
+    {
+      "id": "lisbon",
+      "qid": "Q597",
+      "iso2": "PT",
+      "name": "Lisbon",
+      "local": [],
+      "point": {
+        "lat": 38.708,
+        "lon": -9.139
+      }
+    },
+    {
+      "id": "ljubljana",
+      "qid": "Q437",
+      "iso2": "SI",
+      "name": "Ljubljana",
+      "local": [],
+      "point": {
+        "lat": 46.0514,
+        "lon": 14.5061
+      }
+    },
+    {
+      "id": "london",
+      "qid": "Q84",
+      "iso2": "GB",
+      "name": "London",
+      "local": [
+        {
+          "kind": "police",
+          "number": "101",
+          "asPrinted": "101",
+          "note": "Metropolitan Police non-emergency line."
+        }
+      ],
+      "point": {
+        "lat": 51.5072,
+        "lon": -0.1275
+      },
+      "verification": {
+        "status": "checked",
+        "checkedAt": "2026-12-03",
+        "sources": [
+          "https://www.met.police.uk/contact-us"
+        ],
+        "note": "101 is the Metropolitan Police's non-emergency line and 999 the emergency number; a textphone user reaches 101 on 18001 101. The country row already carries 999 and 112."
+      }
+    },
+    {
+      "id": "los-angeles",
+      "qid": "Q65",
+      "iso2": "US",
+      "name": "Los Angeles",
+      "local": [],
+      "point": {
+        "lat": 34.0522,
+        "lon": -118.2437
+      }
+    },
+    {
+      "id": "luanda",
+      "qid": "Q3897",
+      "iso2": "AO",
+      "name": "Luanda",
+      "local": [],
+      "point": {
+        "lat": -8.815,
+        "lon": 13.23
+      }
+    },
+    {
+      "id": "luxembourg-city",
+      "qid": "Q1842",
+      "iso2": "LU",
+      "name": "Luxembourg",
+      "local": [],
+      "point": {
+        "lat": 49.6114,
+        "lon": 6.13
+      }
+    },
+    {
+      "id": "madrid",
+      "qid": "Q2807",
+      "iso2": "ES",
+      "name": "Madrid",
+      "local": [
+        {
+          "kind": "police",
+          "number": "092",
+          "asPrinted": "092",
+          "note": "Policía Municipal de Madrid, police emergencies, 24 h."
+        },
+        {
+          "kind": "information",
+          "number": "010",
+          "asPrinted": "010",
+          "note": "Línea Madrid, city information and services, free, 24 h."
+        }
+      ],
+      "point": {
+        "lat": 40.4169,
+        "lon": -3.7033
+      },
+      "verification": {
+        "status": "checked",
+        "checkedAt": "2026-12-03",
+        "sources": [
+          "https://www.madrid.es/portales/munimadrid/es/Inicio/Seguridad-y-emergencias/Policia-Municipal/Telefono-de-emergencias-092?vgnextchannel=3926bb21278fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=4f42244f5dd3b510VgnVCM1000001d4a900aRCRD",
+          "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Atencion-a-la-ciudadania/Telefono-010/Telefono-010-Informacion-y-gestiones?vgnextchannel=7d57ad3e79943310VgnVCM1000000b205a0aRCRD&vgnextoid=28c5a0da2db8b010VgnVCM1000001d4a900aRCRD"
+        ],
+        "note": "092 is the city's own police emergency line, staffed 24 hours; 010 is Línea Madrid's city information line, also free and 24 hours. 112 stays the number for anything life-threatening."
+      }
+    },
+    {
+      "id": "manila",
+      "qid": "Q1461",
+      "iso2": "PH",
+      "name": "Manila",
+      "local": [],
+      "point": {
+        "lat": 14.5958,
+        "lon": 120.9772
+      }
+    },
+    {
+      "id": "maputo",
+      "qid": "Q3889",
+      "iso2": "MZ",
+      "name": "Maputo",
+      "local": [],
+      "point": {
+        "lat": -25.9689,
+        "lon": 32.5733
+      }
+    },
+    {
+      "id": "marrakesh",
+      "qid": "Q101625",
+      "iso2": "MA",
+      "name": "Marrakech",
+      "local": [],
+      "point": {
+        "lat": 31.6295,
+        "lon": -7.9811
+      }
+    },
+    {
+      "id": "melbourne",
+      "qid": "Q3141",
+      "iso2": "AU",
+      "name": "Melbourne",
+      "local": [],
+      "point": {
+        "lat": -37.8142,
+        "lon": 144.9631
+      }
+    },
+    {
+      "id": "mexico-city",
+      "qid": "Q1489",
+      "iso2": "MX",
+      "name": "Mexico City",
+      "local": [],
+      "point": {
+        "lat": 19.3538,
+        "lon": -99.1359
+      }
+    },
+    {
+      "id": "miami",
+      "qid": "Q8652",
+      "iso2": "US",
+      "name": "Miami",
+      "local": [],
+      "point": {
+        "lat": 25.7742,
+        "lon": -80.1936
+      }
+    },
+    {
+      "id": "milan",
+      "qid": "Q490",
+      "iso2": "IT",
+      "name": "Milan",
+      "local": [],
+      "point": {
+        "lat": 45.4669,
+        "lon": 9.19
+      }
+    },
+    {
+      "id": "monaco",
+      "qid": "Q235",
+      "iso2": "MC",
+      "name": "Monaco",
+      "local": [],
+      "point": {
+        "lat": 43.7311,
+        "lon": 7.42
+      }
+    },
+    {
+      "id": "montevideo",
+      "qid": "Q1335",
+      "iso2": "UY",
+      "name": "Montevideo",
+      "local": [],
+      "point": {
+        "lat": -34.9059,
+        "lon": -56.1913
+      }
+    },
+    {
+      "id": "montreal",
+      "qid": "Q340",
+      "iso2": "CA",
+      "name": "Montreal",
+      "local": [],
+      "point": {
+        "lat": 45.5033,
+        "lon": -73.5868
+      }
+    },
+    {
+      "id": "moscow",
+      "qid": "Q649",
+      "iso2": "RU",
+      "name": "Moscow",
+      "local": [],
+      "point": {
+        "lat": 55.7506,
+        "lon": 37.6175
+      }
+    },
+    {
+      "id": "mumbai",
+      "qid": "Q1156",
+      "iso2": "IN",
+      "name": "Mumbai",
+      "local": [],
+      "point": {
+        "lat": 19.0758,
+        "lon": 72.8775
+      }
+    },
+    {
+      "id": "munich",
+      "qid": "Q1726",
+      "iso2": "DE",
+      "name": "Munich",
+      "local": [],
+      "point": {
+        "lat": 48.1375,
+        "lon": 11.575
+      }
+    },
+    {
+      "id": "muscat",
+      "qid": "Q3826",
+      "iso2": "OM",
+      "name": "Muscat",
+      "local": [],
+      "point": {
+        "lat": 23.6139,
+        "lon": 58.5922
+      }
+    },
+    {
+      "id": "nairobi",
+      "qid": "Q3870",
+      "iso2": "KE",
+      "name": "Nairobi",
+      "local": [],
+      "point": {
+        "lat": -1.2864,
+        "lon": 36.8172
+      }
+    },
+    {
+      "id": "naples",
+      "qid": "Q2634",
+      "iso2": "IT",
+      "name": "Naples",
+      "local": [],
+      "point": {
+        "lat": 40.8358,
+        "lon": 14.2486
+      }
+    },
+    {
+      "id": "new-york-city",
+      "qid": "Q60",
+      "iso2": "US",
+      "name": "New York City",
+      "local": [],
+      "point": {
+        "lat": 40.7128,
+        "lon": -74.0061
+      }
+    },
+    {
+      "id": "nicosia",
+      "qid": "Q3856",
+      "iso2": "CY",
+      "name": "Nicosia",
+      "local": [],
+      "point": {
+        "lat": 35.1725,
+        "lon": 33.365
+      }
+    },
+    {
+      "id": "osaka",
+      "qid": "Q35765",
+      "iso2": "JP",
+      "name": "Osaka",
+      "local": [],
+      "point": {
+        "lat": 34.6938,
+        "lon": 135.5021
+      }
+    },
+    {
+      "id": "oslo",
+      "qid": "Q585",
+      "iso2": "NO",
+      "name": "Oslo",
+      "local": [],
+      "point": {
+        "lat": 59.9133,
+        "lon": 10.7389
+      }
+    },
+    {
+      "id": "panama-city",
+      "qid": "Q3306",
+      "iso2": "PA",
+      "name": "Panama City",
+      "local": [],
+      "point": {
+        "lat": 8.9711,
+        "lon": -79.5347
+      }
+    },
+    {
+      "id": "paris",
+      "qid": "Q90",
+      "iso2": "FR",
+      "name": "Paris",
+      "local": [],
+      "point": {
+        "lat": 48.8567,
+        "lon": 2.3522
+      }
+    },
+    {
+      "id": "perth",
+      "qid": "Q3183",
+      "iso2": "AU",
+      "name": "Perth",
+      "local": [],
+      "point": {
+        "lat": -31.9558,
+        "lon": 115.8597
+      }
+    },
+    {
+      "id": "phnom-penh",
+      "qid": "Q1850",
+      "iso2": "KH",
+      "name": "Phnom Penh",
+      "local": [],
+      "point": {
+        "lat": 11.5696,
+        "lon": 104.921
+      }
+    },
+    {
+      "id": "port-moresby",
+      "qid": "Q36526",
+      "iso2": "PG",
+      "name": "Port Moresby",
+      "local": [],
+      "point": {
+        "lat": -9.4789,
+        "lon": 147.1494
+      }
+    },
+    {
+      "id": "porto",
+      "qid": "Q36433",
+      "iso2": "PT",
+      "name": "Porto",
+      "local": [],
+      "point": {
+        "lat": 41.15,
+        "lon": -8.6108
+      }
+    },
+    {
+      "id": "porto-alegre",
+      "qid": "Q40269",
+      "iso2": "BR",
+      "name": "Porto Alegre",
+      "local": [],
+      "point": {
+        "lat": -30.0328,
+        "lon": -51.23
+      }
+    },
+    {
+      "id": "prague",
+      "qid": "Q1085",
+      "iso2": "CZ",
+      "name": "Prague",
+      "local": [],
+      "point": {
+        "lat": 50.0875,
+        "lon": 14.4214
+      }
+    },
+    {
+      "id": "pretoria",
+      "qid": "Q3926",
+      "iso2": "ZA",
+      "name": "Pretoria",
+      "local": [],
+      "point": {
+        "lat": -25.7464,
+        "lon": 28.1881
+      }
+    },
+    {
+      "id": "quito",
+      "qid": "Q2900",
+      "iso2": "EC",
+      "name": "Quito",
+      "local": [],
+      "point": {
+        "lat": -0.22,
+        "lon": -78.5125
+      }
+    },
+    {
+      "id": "recife",
+      "qid": "Q48344",
+      "iso2": "BR",
+      "name": "Recife",
+      "local": [],
+      "point": {
+        "lat": -8.0539,
+        "lon": -34.8808
+      }
+    },
+    {
+      "id": "reykjavik",
+      "qid": "Q1764",
+      "iso2": "IS",
+      "name": "Reykjavík",
+      "local": [],
+      "point": {
+        "lat": 64.1475,
+        "lon": -21.935
+      }
+    },
+    {
+      "id": "riga",
+      "qid": "Q1773",
+      "iso2": "LV",
+      "name": "Riga",
+      "local": [],
+      "point": {
+        "lat": 56.9475,
+        "lon": 24.1069
+      }
+    },
+    {
+      "id": "rio-de-janeiro",
+      "qid": "Q8678",
+      "iso2": "BR",
+      "name": "Rio de Janeiro",
+      "local": [],
+      "point": {
+        "lat": -22.9111,
+        "lon": -43.2056
+      }
+    },
+    {
+      "id": "riyadh",
+      "qid": "Q3692",
+      "iso2": "SA",
+      "name": "Riyadh",
+      "local": [],
+      "point": {
+        "lat": 24.6383,
+        "lon": 46.715
+      }
+    },
+    {
+      "id": "rome",
+      "qid": "Q220",
+      "iso2": "IT",
+      "name": "Rome",
+      "local": [],
+      "point": {
+        "lat": 41.8931,
+        "lon": 12.4828
+      }
+    },
+    {
+      "id": "saint-petersburg",
+      "qid": "Q656",
+      "iso2": "RU",
+      "name": "Saint Petersburg",
+      "local": [],
+      "point": {
+        "lat": 59.95,
+        "lon": 30.3167
+      }
+    },
+    {
+      "id": "salvador",
+      "qid": "Q36947",
+      "iso2": "BR",
+      "name": "Salvador",
+      "local": [],
+      "point": {
+        "lat": -12.9831,
+        "lon": -38.4928
+      }
+    },
+    {
+      "id": "san-francisco",
+      "qid": "Q62",
+      "iso2": "US",
+      "name": "San Francisco",
+      "local": [],
+      "point": {
+        "lat": 37.775,
+        "lon": -122.4194
+      }
+    },
+    {
+      "id": "san-juan",
+      "qid": "Q41211",
+      "iso2": "US",
+      "name": "San Juan",
+      "local": [],
+      "point": {
+        "lat": 18.4653,
+        "lon": -66.1167
+      }
+    },
+    {
+      "id": "santiago",
+      "qid": "Q2887",
+      "iso2": "CL",
+      "name": "Santiago",
+      "local": [],
+      "point": {
+        "lat": -33.4375,
+        "lon": -70.65
+      }
+    },
+    {
+      "id": "santo-domingo",
+      "qid": "Q34820",
+      "iso2": "DO",
+      "name": "Santo Domingo",
+      "local": [],
+      "point": {
+        "lat": 18.4625,
+        "lon": -69.9361
+      }
+    },
+    {
+      "id": "sao-paulo",
+      "qid": "Q174",
+      "iso2": "BR",
+      "name": "São Paulo",
+      "local": [
+        {
+          "kind": "information",
+          "number": "156",
+          "asPrinted": "156",
+          "note": "Central de atendimento da cidade, 24 h."
+        },
+        {
+          "kind": "police",
+          "number": "153",
+          "asPrinted": "153",
+          "note": "Guarda Civil Metropolitana."
+        }
+      ],
+      "point": {
+        "lat": -23.5504,
+        "lon": -46.6339
+      },
+      "verification": {
+        "status": "checked",
+        "checkedAt": "2026-12-03",
+        "sources": [
+          "https://sp156.prefeitura.sp.gov.br/portal/outros-canais-de-atendimento"
+        ],
+        "note": "156 is the city's own 24-hour line for services, complaints and questions; 153 is the Guarda Civil Metropolitana and 199 the municipal civil defence. 190, 192 and 193 are the state and national numbers and stay in the country row."
+      }
+    },
+    {
+      "id": "sarajevo",
+      "qid": "Q11194",
+      "iso2": "BA",
+      "name": "Sarajevo",
+      "local": [],
+      "point": {
+        "lat": 43.8564,
+        "lon": 18.4131
+      }
+    },
+    {
+      "id": "seattle",
+      "qid": "Q5083",
+      "iso2": "US",
+      "name": "Seattle",
+      "local": [],
+      "point": {
+        "lat": 47.605,
+        "lon": -122.33
+      }
+    },
+    {
+      "id": "seoul",
+      "qid": "Q8684",
+      "iso2": "KR",
+      "name": "Seoul",
+      "local": [],
+      "point": {
+        "lat": 37.56,
+        "lon": 126.99
+      }
+    },
+    {
+      "id": "shanghai",
+      "qid": "Q8686",
+      "iso2": "CN",
+      "name": "Shanghai",
+      "local": [],
+      "point": {
+        "lat": 31.2325,
+        "lon": 121.4692
+      }
+    },
+    {
+      "id": "shenzhen",
+      "qid": "Q15174",
+      "iso2": "CN",
+      "name": "Shenzhen",
+      "local": [],
+      "point": {
+        "lat": 22.5467,
+        "lon": 114.0544
+      }
+    },
+    {
+      "id": "singapore",
+      "qid": "Q334",
+      "iso2": "SG",
+      "name": "Singapore",
+      "local": [],
+      "point": {
+        "lat": 1.3,
+        "lon": 103.8
+      }
+    },
+    {
+      "id": "skopje",
+      "qid": "Q384",
+      "iso2": "MK",
+      "name": "Skopje",
+      "local": [],
+      "point": {
+        "lat": 41.9961,
+        "lon": 21.4317
+      }
+    },
+    {
+      "id": "sofia",
+      "qid": "Q472",
+      "iso2": "BG",
+      "name": "Sofia",
+      "local": [],
+      "point": {
+        "lat": 42.6979,
+        "lon": 23.3217
+      }
+    },
+    {
+      "id": "stockholm",
+      "qid": "Q1754",
+      "iso2": "SE",
+      "name": "Stockholm",
+      "local": [],
+      "point": {
+        "lat": 59.3294,
+        "lon": 18.0686
+      }
+    },
+    {
+      "id": "suva",
+      "qid": "Q38807",
+      "iso2": "FJ",
+      "name": "Suva",
+      "local": [],
+      "point": {
+        "lat": -18.1267,
+        "lon": 178.44
+      }
+    },
+    {
+      "id": "sydney",
+      "qid": "Q3130",
+      "iso2": "AU",
+      "name": "Sydney",
+      "local": [],
+      "point": {
+        "lat": -33.8678,
+        "lon": 151.21
+      }
+    },
+    {
+      "id": "taipei",
+      "qid": "Q1867",
+      "iso2": "TW",
+      "name": "Taipei",
+      "local": [],
+      "point": {
+        "lat": 25.0375,
+        "lon": 121.5625
+      }
+    },
+    {
+      "id": "tallinn",
+      "qid": "Q1770",
+      "iso2": "EE",
+      "name": "Tallinn",
+      "local": [],
+      "point": {
+        "lat": 59.4372,
+        "lon": 24.745
+      }
+    },
+    {
+      "id": "tashkent",
+      "qid": "Q269",
+      "iso2": "UZ",
+      "name": "Tashkent",
+      "local": [],
+      "point": {
+        "lat": 41.3111,
+        "lon": 69.2797
+      }
+    },
+    {
+      "id": "tbilisi",
+      "qid": "Q994",
+      "iso2": "GE",
+      "name": "Tbilisi",
+      "local": [],
+      "point": {
+        "lat": 41.7225,
+        "lon": 44.7925
+      }
+    },
+    {
+      "id": "tehran",
+      "qid": "Q3616",
+      "iso2": "IR",
+      "name": "Tehran",
+      "local": [],
+      "point": {
+        "lat": 35.6889,
+        "lon": 51.3897
+      }
+    },
+    {
+      "id": "tel-aviv",
+      "qid": "Q33935",
+      "iso2": "IL",
+      "name": "Tel Aviv",
+      "local": [],
+      "point": {
+        "lat": 32.08,
+        "lon": 34.78
+      }
+    },
+    {
+      "id": "tirana",
+      "qid": "Q19689",
+      "iso2": "AL",
+      "name": "Tirana",
+      "local": [],
+      "point": {
+        "lat": 41.3283,
+        "lon": 19.8181
+      }
+    },
+    {
+      "id": "tokyo",
+      "qid": "Q1490",
+      "iso2": "JP",
+      "name": "Tokyo",
+      "local": [],
+      "point": {
+        "lat": 35.6894,
+        "lon": 139.6917
+      }
+    },
+    {
+      "id": "toronto",
+      "qid": "Q172",
+      "iso2": "CA",
+      "name": "Toronto",
+      "local": [],
+      "point": {
+        "lat": 43.6703,
+        "lon": -79.3867
+      }
+    },
+    {
+      "id": "tripoli",
+      "qid": "Q3579",
+      "iso2": "LY",
+      "name": "Tripoli",
+      "local": [],
+      "point": {
+        "lat": 32.8875,
+        "lon": 13.1875
+      }
+    },
+    {
+      "id": "tunis",
+      "qid": "Q3572",
+      "iso2": "TN",
+      "name": "Tunis",
+      "local": [],
+      "point": {
+        "lat": 36.8008,
+        "lon": 10.18
+      }
+    },
+    {
+      "id": "ulaanbaatar",
+      "qid": "Q23430",
+      "iso2": "MN",
+      "name": "Ulaanbaatar",
+      "local": [],
+      "point": {
+        "lat": 47.9214,
+        "lon": 106.9055
+      }
+    },
+    {
+      "id": "valletta",
+      "qid": "Q23800",
+      "iso2": "MT",
+      "name": "Valletta",
+      "local": [],
+      "point": {
+        "lat": 35.8978,
+        "lon": 14.5125
+      }
+    },
+    {
+      "id": "vancouver",
+      "qid": "Q24639",
+      "iso2": "CA",
+      "name": "Vancouver",
+      "local": [],
+      "point": {
+        "lat": 49.2608,
+        "lon": -123.1139
+      }
+    },
+    {
+      "id": "venice",
+      "qid": "Q641",
+      "iso2": "IT",
+      "name": "Venice",
+      "local": [],
+      "point": {
+        "lat": 45.4397,
+        "lon": 12.3319
+      }
+    },
+    {
+      "id": "vienna",
+      "qid": "Q1741",
+      "iso2": "AT",
+      "name": "Vienna",
+      "local": [],
+      "point": {
+        "lat": 48.2083,
+        "lon": 16.3725
+      }
+    },
+    {
+      "id": "vientiane",
+      "qid": "Q9326",
+      "iso2": "LA",
+      "name": "Vientiane",
+      "local": [],
+      "point": {
+        "lat": 17.98,
+        "lon": 102.63
+      }
+    },
+    {
+      "id": "vilnius",
+      "qid": "Q216",
+      "iso2": "LT",
+      "name": "Vilnius",
+      "local": [],
+      "point": {
+        "lat": 54.6872,
+        "lon": 25.28
+      }
+    },
+    {
+      "id": "warsaw",
+      "qid": "Q270",
+      "iso2": "PL",
+      "name": "Warsaw",
+      "local": [],
+      "point": {
+        "lat": 52.23,
+        "lon": 21.0111
+      }
+    },
+    {
+      "id": "washington-d-c",
+      "qid": "Q61",
+      "iso2": "US",
+      "name": "Washington, D.C.",
+      "local": [],
+      "point": {
+        "lat": 38.895,
+        "lon": -77.0367
+      }
+    },
+    {
+      "id": "wellington",
+      "qid": "Q23661",
+      "iso2": "NZ",
+      "name": "Wellington",
+      "local": [],
+      "point": {
+        "lat": -41.2889,
+        "lon": 174.7772
+      }
+    },
+    {
+      "id": "yangon",
+      "qid": "Q37995",
+      "iso2": "MM",
+      "name": "Yangon",
+      "local": [],
+      "point": {
+        "lat": 16.795,
+        "lon": 96.16
+      }
+    },
+    {
+      "id": "yerevan",
+      "qid": "Q1953",
+      "iso2": "AM",
+      "name": "Yerevan",
+      "local": [],
+      "point": {
+        "lat": 40.1814,
+        "lon": 44.5144
+      }
+    },
+    {
+      "id": "zagreb",
+      "qid": "Q1435",
+      "iso2": "HR",
+      "name": "Zagreb",
+      "local": [],
+      "point": {
+        "lat": 45.8131,
+        "lon": 15.9772
+      }
+    },
+    {
+      "id": "zurich",
+      "qid": "Q72",
+      "iso2": "CH",
+      "name": "Zurich",
+      "local": [],
+      "point": {
+        "lat": 47.3744,
+        "lon": 8.5411
+      }
+    }
+  ]
+}
