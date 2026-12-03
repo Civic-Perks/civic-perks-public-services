@@ -24,7 +24,7 @@ sources below and writes `directory.json`.
   "meta": {
     "schema": "civic-perks.public-services/1",
     "generatedAt": "2026-12-03",
-    "counts": { "countries": 251, "numbers": 536, "withoutIso": 9, "withoutServices": 4 },
+    "counts": { "countries": 251, "numbers": 536, "withoutIso": 9, "withoutServices": 4, "checked": 34 },
     "sources": [ … ],
     "verification": { "status": "secondary", "rule": "…", "next": "…" },
     "unmatched": [ … ],
@@ -40,7 +40,12 @@ sources below and writes `directory.json`.
         { "kind": "police", "number": "17", "asPrinted": "17" },
         { "kind": "ambulance", "number": "112", "asPrinted": "112 or 15" }
       ],
-      "notes": "Deaf FAX/SMS – 114 ; Hotline for beaten children – 119 ; …"
+      "notes": "Deaf FAX/SMS – 114 ; Hotline for beaten children – 119 ; …",
+      "verification": {
+        "status": "checked",
+        "sources": ["https://digital-strategy.ec.europa.eu/en/policies/112"],
+        "note": "112 reaches police, fire and ambulance; 15, 17, 18 and 114 remain in use."
+      }
     }
   ]
 }
@@ -55,6 +60,7 @@ sources below and writes `directory.json`.
 | `region` | ISO region (`Europe`, `Asia`, `Africa`, `Americas`, `Oceania`) | `null` when the row has no ISO match |
 | `services` | The dialable numbers | See below |
 | `notes` | What the source wrote beside the numbers | Text, never parsed into a service |
+| `verification` | The row's standing | `{ status, sources?, note? }` — `checked` only when an authority was read |
 
 ### Service fields
 
@@ -76,8 +82,19 @@ only cells are prose, the country keeps its note and no service, and it is liste
 | [List of emergency telephone numbers](https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers) (Wikipedia) | Country, police, ambulance, fire, other numbers | CC BY-SA 4.0 |
 | [ISO 3166 Countries with Regional Codes](https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes) | Country names, alpha-2, alpha-3, region | Public domain (ISO codes) |
 
-Both are public compilations, so the file says `"verification": { "status": "secondary" }`. It is a
-starting point that is honest about itself, not a national register.
+Both are public compilations, so a row that no one has checked against an authority says
+`"verification": { "status": "secondary" }`. It is a starting point that is honest about itself, not a
+national register.
+
+### The verification layer
+
+`verification.json` is authored by hand and merged into each country by the generator, so rebuilding
+the numbers can never erase a check. **34 countries are `checked`**: every EU member state against the
+European Commission's 112 page, plus Brazil (gov.br), Canada (CRTC), China (a municipal government
+table and gov.cn), India (Ministry of Home Affairs / 112.gov.in), Israel (gov.il), the United States
+(FCC) and Vietnam (GOV.UK travel advice). Each entry names the page and the date it was read, and
+keeps the exception it found — Nunavut has no 911 line, Vietnam's numbers are operated in Vietnamese
+only.
 
 ### The next verification, named
 
@@ -106,23 +123,24 @@ node tests/public-services.mjs                  # the contract above, offline
 The generator prints the country and number counts and every name it could not match to an ISO code,
 so an unmatched country is visible in the build log instead of disappearing.
 
-## Publishing this as its own repository
+## Published
 
-The folder is self-contained. With the GitHub CLI authenticated (`gh auth login`):
+The dataset is live at
+[**Civic-Perks/civic-perks-public-services**](https://github.com/Civic-Perks/civic-perks-public-services)
+(public), and the file is readable straight from the CDN:
 
-```bash
-mkdir ../civic-perks-public-services
-cp -r . ../civic-perks-public-services
-cd ../civic-perks-public-services
-git init -b main
-git add .
-git commit -m "World public services directory: emergency numbers by country"
-gh repo create civic-perks-public-services --private --source=. --remote=origin --push
+```
+https://raw.githubusercontent.com/Civic-Perks/civic-perks-public-services/main/directory.json
 ```
 
-Private is the safer default while the rows are still `secondary`: nothing is published that a
-national authority has not confirmed. Make it public when the first verified set replaces the
-provisional rows.
+To publish an update, push the four files again — `README.md`, `directory.json`,
+`verification.json`, `NOTICE.md`:
+
+```bash
+git clone git@github.com:Civic-Perks/civic-perks-public-services.git /tmp/cpps
+cp README.md directory.json verification.json NOTICE.md /tmp/cpps/
+cd /tmp/cpps && git add . && git commit -m "Refresh the public services directory" && git push
+```
 
 ## What this is not
 
