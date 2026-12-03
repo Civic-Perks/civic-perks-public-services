@@ -1,0 +1,27 @@
+{
+  "code": "SY",
+  "name": "Syria",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "110",
+      "asPrinted": "110"
+    },
+    {
+      "kind": "fire",
+      "number": "113",
+      "asPrinted": "113"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "damascus"
+  ]
+}

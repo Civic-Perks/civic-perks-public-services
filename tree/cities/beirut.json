@@ -1,0 +1,42 @@
+{
+  "id": "beirut",
+  "qid": "Q3820",
+  "name": "Beirut",
+  "country": {
+    "code": "LB",
+    "name": "Lebanon"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "999 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "140",
+      "asPrinted": "140",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "175",
+      "asPrinted": "175",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

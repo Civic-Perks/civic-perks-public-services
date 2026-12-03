@@ -1,0 +1,11 @@
+{
+  "code": "VE",
+  "name": "Venezuela",
+  "numbers": [],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "caracas"
+  ]
+}

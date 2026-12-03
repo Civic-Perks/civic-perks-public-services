@@ -1,0 +1,32 @@
+{
+  "code": "IL",
+  "name": "Israel",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "100",
+      "asPrinted": "100"
+    },
+    {
+      "kind": "ambulance",
+      "number": "101",
+      "asPrinted": "101"
+    },
+    {
+      "kind": "fire",
+      "number": "102",
+      "asPrinted": "102"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://www.gov.il/en/pages/emergency_inforamation"
+    ],
+    "note": "100 police · 101 Magen David Adom · 102 fire and rescue · 104 Home Front Command."
+  },
+  "cities": [
+    "jerusalem",
+    "tel-aviv"
+  ]
+}

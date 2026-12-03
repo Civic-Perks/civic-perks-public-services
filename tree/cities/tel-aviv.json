@@ -1,0 +1,36 @@
+{
+  "id": "tel-aviv",
+  "qid": "Q33935",
+  "name": "Tel Aviv",
+  "country": {
+    "code": "IL",
+    "name": "Israel"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "100",
+      "asPrinted": "100",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "101",
+      "asPrinted": "101",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "102",
+      "asPrinted": "102",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

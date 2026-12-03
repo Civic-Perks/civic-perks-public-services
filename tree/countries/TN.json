@@ -1,0 +1,27 @@
+{
+  "code": "TN",
+  "name": "Tunisia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "197",
+      "asPrinted": "197"
+    },
+    {
+      "kind": "ambulance",
+      "number": "190",
+      "asPrinted": "190"
+    },
+    {
+      "kind": "fire",
+      "number": "198",
+      "asPrinted": "198"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "tunis"
+  ]
+}

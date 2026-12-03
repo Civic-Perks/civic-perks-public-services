@@ -1,0 +1,30 @@
+{
+  "id": "ljubljana",
+  "qid": "Q437",
+  "name": "Ljubljana",
+  "country": {
+    "code": "SI",
+    "name": "Slovenia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "113",
+      "asPrinted": "113",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

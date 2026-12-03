@@ -1,0 +1,32 @@
+{
+  "code": "RS",
+  "name": "Serbia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "192",
+      "asPrinted": "192 or 112"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "192 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "194",
+      "asPrinted": "194"
+    },
+    {
+      "kind": "fire",
+      "number": "193",
+      "asPrinted": "193"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "belgrade"
+  ]
+}

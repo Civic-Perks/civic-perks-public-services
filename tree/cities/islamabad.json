@@ -1,0 +1,30 @@
+{
+  "id": "islamabad",
+  "qid": "Q1362",
+  "name": "Islamabad",
+  "country": {
+    "code": "PK",
+    "name": "Pakistan"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "15",
+      "asPrinted": "15",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "16",
+      "asPrinted": "16",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

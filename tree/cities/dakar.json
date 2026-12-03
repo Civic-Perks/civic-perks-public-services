@@ -1,0 +1,36 @@
+{
+  "id": "dakar",
+  "qid": "Q3718",
+  "name": "Dakar",
+  "country": {
+    "code": "SN",
+    "name": "Senegal"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "17",
+      "asPrinted": "17",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "18",
+      "asPrinted": "18",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "1515",
+      "asPrinted": "1515",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

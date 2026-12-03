@@ -1,0 +1,36 @@
+{
+  "code": "AT",
+  "name": "Austria",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 133"
+    },
+    {
+      "kind": "police",
+      "number": "133",
+      "asPrinted": "112 or 133"
+    },
+    {
+      "kind": "ambulance",
+      "number": "144",
+      "asPrinted": "144"
+    },
+    {
+      "kind": "fire",
+      "number": "122",
+      "asPrinted": "122"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "vienna"
+  ]
+}

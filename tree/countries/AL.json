@@ -1,0 +1,27 @@
+{
+  "code": "AL",
+  "name": "Albania",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "129",
+      "asPrinted": "129"
+    },
+    {
+      "kind": "ambulance",
+      "number": "127",
+      "asPrinted": "127"
+    },
+    {
+      "kind": "fire",
+      "number": "128",
+      "asPrinted": "128"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "tirana"
+  ]
+}

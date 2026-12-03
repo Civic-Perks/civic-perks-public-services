@@ -1,0 +1,33 @@
+{
+  "code": "EG",
+  "name": "Egypt",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 122"
+    },
+    {
+      "kind": "police",
+      "number": "122",
+      "asPrinted": "112 or 122"
+    },
+    {
+      "kind": "ambulance",
+      "number": "123",
+      "asPrinted": "123"
+    },
+    {
+      "kind": "fire",
+      "number": "180",
+      "asPrinted": "180"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "alexandria",
+    "cairo"
+  ]
+}

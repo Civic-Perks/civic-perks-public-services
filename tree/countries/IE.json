@@ -1,0 +1,26 @@
+{
+  "code": "IE",
+  "name": "Ireland",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 999"
+    },
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "112 or 999"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 and 999 both reach every service; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "dublin"
+  ]
+}

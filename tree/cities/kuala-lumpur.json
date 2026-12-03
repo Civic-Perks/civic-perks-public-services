@@ -1,0 +1,24 @@
+{
+  "id": "kuala-lumpur",
+  "qid": "Q1865",
+  "name": "Kuala Lumpur",
+  "country": {
+    "code": "MY",
+    "name": "Malaysia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "code": "HR",
+  "name": "Croatia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 192"
+    },
+    {
+      "kind": "police",
+      "number": "192",
+      "asPrinted": "112 or 192"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 194"
+    },
+    {
+      "kind": "ambulance",
+      "number": "194",
+      "asPrinted": "112 or 194"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 193"
+    },
+    {
+      "kind": "fire",
+      "number": "193",
+      "asPrinted": "112 or 193"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "zagreb"
+  ]
+}

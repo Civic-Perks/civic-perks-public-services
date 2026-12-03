@@ -1,0 +1,36 @@
+{
+  "id": "sarajevo",
+  "qid": "Q11194",
+  "name": "Sarajevo",
+  "country": {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "122",
+      "asPrinted": "122",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "124",
+      "asPrinted": "124",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "123",
+      "asPrinted": "123",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

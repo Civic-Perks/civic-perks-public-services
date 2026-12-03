@@ -1,0 +1,48 @@
+{
+  "id": "paris",
+  "qid": "Q90",
+  "name": "Paris",
+  "country": {
+    "code": "FR",
+    "name": "France"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "17",
+      "asPrinted": "17",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 15",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "15",
+      "asPrinted": "112 or 15",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 18",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "18",
+      "asPrinted": "112 or 18",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

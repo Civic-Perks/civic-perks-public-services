@@ -1,0 +1,46 @@
+{
+  "code": "BG",
+  "name": "Bulgaria",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 166"
+    },
+    {
+      "kind": "police",
+      "number": "166",
+      "asPrinted": "112 or 166"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 150"
+    },
+    {
+      "kind": "ambulance",
+      "number": "150",
+      "asPrinted": "112 or 150"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 160"
+    },
+    {
+      "kind": "fire",
+      "number": "160",
+      "asPrinted": "112 or 160"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "sofia"
+  ]
+}

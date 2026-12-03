@@ -1,0 +1,36 @@
+{
+  "id": "dar-es-salaam",
+  "qid": "Q1960",
+  "name": "Dar es Salaam",
+  "country": {
+    "code": "TZ",
+    "name": "Tanzania"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "114",
+      "asPrinted": "114",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "115",
+      "asPrinted": "115",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

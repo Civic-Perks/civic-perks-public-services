@@ -1,0 +1,22 @@
+{
+  "code": "KR",
+  "name": "Republic of Korea",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "119",
+      "asPrinted": "119"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "seoul"
+  ]
+}

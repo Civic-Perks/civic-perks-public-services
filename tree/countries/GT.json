@@ -1,0 +1,17 @@
+{
+  "code": "GT",
+  "name": "Guatemala",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "110",
+      "asPrinted": "110"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "guatemala-city"
+  ]
+}

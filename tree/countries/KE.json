@@ -1,0 +1,27 @@
+{
+  "code": "KE",
+  "name": "Kenya",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 999 or 911"
+    },
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "112 or 999 or 911"
+    },
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "112 or 999 or 911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "nairobi"
+  ]
+}

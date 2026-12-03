@@ -1,0 +1,28 @@
+{
+  "code": "AE",
+  "name": "United Arab Emirates",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999"
+    },
+    {
+      "kind": "ambulance",
+      "number": "998",
+      "asPrinted": "998"
+    },
+    {
+      "kind": "fire",
+      "number": "997",
+      "asPrinted": "997"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "abu-dhabi",
+    "dubai"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "RW",
+  "name": "Rwanda",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "912",
+      "asPrinted": "912"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "kigali"
+  ]
+}

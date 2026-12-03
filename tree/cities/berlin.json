@@ -1,0 +1,30 @@
+{
+  "id": "berlin",
+  "qid": "Q64",
+  "name": "Berlin",
+  "country": {
+    "code": "DE",
+    "name": "Germany"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "110",
+      "asPrinted": "110",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

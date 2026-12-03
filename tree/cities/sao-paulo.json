@@ -1,0 +1,51 @@
+{
+  "id": "sao-paulo",
+  "qid": "Q174",
+  "name": "São Paulo",
+  "country": {
+    "code": "BR",
+    "name": "Brazil"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "190",
+      "asPrinted": "190",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "192",
+      "asPrinted": "192",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "193",
+      "asPrinted": "193",
+      "scope": "country"
+    }
+  ],
+  "local": [
+    {
+      "kind": "information",
+      "number": "156",
+      "asPrinted": "156",
+      "note": "Central de atendimento da cidade, 24 h."
+    },
+    {
+      "kind": "police",
+      "number": "153",
+      "asPrinted": "153",
+      "note": "Guarda Civil Metropolitana."
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "checkedAt": "2026-12-03",
+    "sources": [
+      "https://sp156.prefeitura.sp.gov.br/portal/outros-canais-de-atendimento"
+    ],
+    "note": "156 is the city's own 24-hour line for services, complaints and questions; 153 is the Guarda Civil Metropolitana and 199 the municipal civil defence. 190, 192 and 193 are the state and national numbers and stay in the country row."
+  }
+}

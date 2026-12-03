@@ -1,0 +1,36 @@
+{
+  "id": "kathmandu",
+  "qid": "Q3037",
+  "name": "Kathmandu",
+  "country": {
+    "code": "NP",
+    "name": "Nepal"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "100",
+      "asPrinted": "100",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "102",
+      "asPrinted": "102",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "101",
+      "asPrinted": "101",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

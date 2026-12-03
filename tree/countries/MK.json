@@ -1,0 +1,42 @@
+{
+  "code": "MK",
+  "name": "North Macedonia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "192",
+      "asPrinted": "192 or 112"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "192 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "194",
+      "asPrinted": "194 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "194 or 112"
+    },
+    {
+      "kind": "fire",
+      "number": "193",
+      "asPrinted": "193 or 112"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "193 or 112"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "skopje"
+  ]
+}

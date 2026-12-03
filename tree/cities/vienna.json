@@ -1,0 +1,42 @@
+{
+  "id": "vienna",
+  "qid": "Q1741",
+  "name": "Vienna",
+  "country": {
+    "code": "AT",
+    "name": "Austria"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 133",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "133",
+      "asPrinted": "112 or 133",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "144",
+      "asPrinted": "144",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "122",
+      "asPrinted": "122",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

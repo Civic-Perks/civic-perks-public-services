@@ -1,0 +1,30 @@
+{
+  "id": "yerevan",
+  "qid": "Q1953",
+  "name": "Yerevan",
+  "country": {
+    "code": "AM",
+    "name": "Armenia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 911",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "112 or 911",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

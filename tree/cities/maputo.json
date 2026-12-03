@@ -1,0 +1,36 @@
+{
+  "id": "maputo",
+  "qid": "Q3889",
+  "name": "Maputo",
+  "country": {
+    "code": "MZ",
+    "name": "Mozambique"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "119",
+      "asPrinted": "119",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "117",
+      "asPrinted": "117",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "198",
+      "asPrinted": "198",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

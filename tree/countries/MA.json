@@ -1,0 +1,23 @@
+{
+  "code": "MA",
+  "name": "Morocco",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "19",
+      "asPrinted": "19"
+    },
+    {
+      "kind": "ambulance",
+      "number": "15",
+      "asPrinted": "15"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "casablanca",
+    "marrakesh"
+  ]
+}

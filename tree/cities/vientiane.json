@@ -1,0 +1,36 @@
+{
+  "id": "vientiane",
+  "qid": "Q9326",
+  "name": "Vientiane",
+  "country": {
+    "code": "LA",
+    "name": "Laos"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "191",
+      "asPrinted": "191",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "195",
+      "asPrinted": "195",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "190",
+      "asPrinted": "190",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

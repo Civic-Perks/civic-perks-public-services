@@ -1,0 +1,42 @@
+{
+  "id": "cairo",
+  "qid": "Q85",
+  "name": "Cairo",
+  "country": {
+    "code": "EG",
+    "name": "Egypt"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 122",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "122",
+      "asPrinted": "112 or 122",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "123",
+      "asPrinted": "123",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "180",
+      "asPrinted": "180",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

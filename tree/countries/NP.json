@@ -1,0 +1,27 @@
+{
+  "code": "NP",
+  "name": "Nepal",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "100",
+      "asPrinted": "100"
+    },
+    {
+      "kind": "ambulance",
+      "number": "102",
+      "asPrinted": "102"
+    },
+    {
+      "kind": "fire",
+      "number": "101",
+      "asPrinted": "101"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "kathmandu"
+  ]
+}

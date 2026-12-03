@@ -1,0 +1,36 @@
+{
+  "id": "shanghai",
+  "qid": "Q8686",
+  "name": "Shanghai",
+  "country": {
+    "code": "CN",
+    "name": "People's Republic of China"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "110",
+      "asPrinted": "110",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "120",
+      "asPrinted": "120",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "119",
+      "asPrinted": "119",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

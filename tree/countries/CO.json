@@ -1,0 +1,27 @@
+{
+  "code": "CO",
+  "name": "Colombia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "125",
+      "asPrinted": "125"
+    },
+    {
+      "kind": "fire",
+      "number": "119",
+      "asPrinted": "119"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "bogota"
+  ]
+}

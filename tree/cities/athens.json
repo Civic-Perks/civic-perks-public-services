@@ -1,0 +1,54 @@
+{
+  "id": "athens",
+  "qid": "Q1524",
+  "name": "Athens",
+  "country": {
+    "code": "GR",
+    "name": "Greece"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "100",
+      "asPrinted": "100 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "100 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "166",
+      "asPrinted": "166 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "166 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "199",
+      "asPrinted": "199 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "199 or 112",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

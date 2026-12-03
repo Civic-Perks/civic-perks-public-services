@@ -1,0 +1,31 @@
+{
+  "code": "BE",
+  "name": "Belgium",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "101",
+      "asPrinted": "101 or 112"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "101 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "brussels"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "code": "SG",
+  "name": "Singapore",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999"
+    },
+    {
+      "kind": "ambulance",
+      "number": "995",
+      "asPrinted": "995"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "singapore"
+  ]
+}

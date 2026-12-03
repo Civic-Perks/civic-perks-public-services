@@ -1,0 +1,36 @@
+{
+  "code": "BR",
+  "name": "Brazil",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "190",
+      "asPrinted": "190"
+    },
+    {
+      "kind": "ambulance",
+      "number": "192",
+      "asPrinted": "192"
+    },
+    {
+      "kind": "fire",
+      "number": "193",
+      "asPrinted": "193"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://www.gov.br/mcom/pt-br/noticias/2026/setembro/emergencia-voce-sabe-para-quem-ligar-quando-precisa-de-ajuda"
+    ],
+    "note": "190 Polícia Militar · 192 SAMU · 193 Bombeiros · 199 Defesa Civil · 191 Polícia Rodoviária Federal."
+  },
+  "cities": [
+    "brasilia",
+    "porto-alegre",
+    "recife",
+    "rio-de-janeiro",
+    "salvador",
+    "sao-paulo"
+  ]
+}

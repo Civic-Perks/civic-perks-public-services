@@ -1,0 +1,21 @@
+{
+  "code": "AU",
+  "name": "Australia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "000",
+      "asPrinted": "000"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "adelaide",
+    "brisbane",
+    "melbourne",
+    "perth",
+    "sydney"
+  ]
+}

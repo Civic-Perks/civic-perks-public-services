@@ -1,0 +1,17 @@
+{
+  "code": "PE",
+  "name": "Peru",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "lima"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bangkok",
+  "qid": "Q1861",
+  "name": "Bangkok",
+  "country": {
+    "code": "TH",
+    "name": "Thailand"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "191",
+      "asPrinted": "191",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "1669",
+      "asPrinted": "1669",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "199",
+      "asPrinted": "199",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

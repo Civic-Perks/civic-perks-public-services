@@ -1,0 +1,32 @@
+{
+  "code": "LB",
+  "name": "Lebanon",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999 or 112"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "999 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "140",
+      "asPrinted": "140"
+    },
+    {
+      "kind": "fire",
+      "number": "175",
+      "asPrinted": "175"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "beirut"
+  ]
+}

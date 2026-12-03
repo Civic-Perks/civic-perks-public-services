@@ -1,0 +1,41 @@
+{
+  "id": "barcelona",
+  "qid": "Q1492",
+  "name": "Barcelona",
+  "country": {
+    "code": "ES",
+    "name": "Spain"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112",
+      "scope": "country"
+    }
+  ],
+  "local": [
+    {
+      "kind": "information",
+      "number": "010",
+      "asPrinted": "010",
+      "note": "Municipal information, 07:00–23:00."
+    },
+    {
+      "kind": "social",
+      "number": "900703030",
+      "asPrinted": "900 703 030",
+      "note": "Centre d'Urgències i Emergències Socials (CUES), 24 h."
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "checkedAt": "2026-12-03",
+    "sources": [
+      "https://ajuntament.barcelona.cat/guardiaurbana/ca",
+      "https://ajuntament.barcelona.cat/premsa/2021/01/24/a-partir-de-dema-el-telefon-112-gestionara-totes-les-trucades-demergencies-a-la-ciutat",
+      "https://ajuntament.barcelona.cat/guiadeserveis/es/tel%C3%A9fonos-de-emergencias"
+    ],
+    "note": "On 25 January 2021 the 092 of the Guàrdia Urbana and the 080 of the Bombers stopped answering as emergency numbers: 112 takes both. 010 is the city's information line and 900 703 030 the social emergency centre."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "santiago",
+  "qid": "Q2887",
+  "name": "Santiago",
+  "country": {
+    "code": "CL",
+    "name": "Chile"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "133",
+      "asPrinted": "133",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "131",
+      "asPrinted": "131",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "132",
+      "asPrinted": "132",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "sofia",
+  "qid": "Q472",
+  "name": "Sofia",
+  "country": {
+    "code": "BG",
+    "name": "Bulgaria"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 166",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "166",
+      "asPrinted": "112 or 166",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 150",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "150",
+      "asPrinted": "112 or 150",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 160",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "160",
+      "asPrinted": "112 or 160",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

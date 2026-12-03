@@ -1,0 +1,42 @@
+{
+  "code": "FR",
+  "name": "France",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "17",
+      "asPrinted": "17"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 15"
+    },
+    {
+      "kind": "ambulance",
+      "number": "15",
+      "asPrinted": "112 or 15"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 18"
+    },
+    {
+      "kind": "fire",
+      "number": "18",
+      "asPrinted": "112 or 18"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112",
+      "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm"
+    ],
+    "note": "112 reaches police, fire and ambulance; 15 ambulance, 17 police, 18 fire and 114 for the deaf remain in use; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "paris"
+  ]
+}

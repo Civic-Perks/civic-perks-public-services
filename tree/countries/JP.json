@@ -1,0 +1,24 @@
+{
+  "code": "JP",
+  "name": "Japan",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "110",
+      "asPrinted": "110"
+    },
+    {
+      "kind": "ambulance",
+      "number": "119",
+      "asPrinted": "119"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "kyoto",
+    "osaka",
+    "tokyo"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ulaanbaatar",
+  "qid": "Q23430",
+  "name": "Ulaanbaatar",
+  "country": {
+    "code": "MN",
+    "name": "Mongolia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "105",
+      "asPrinted": "105",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

@@ -1,0 +1,2056 @@
+{
+  "schema": "civic-perks.public-services-tree/1",
+  "title": "World public services — the same list cut by country and by city",
+  "generatedAt": "2026-12-03",
+  "checkedAt": "2026-12-03",
+  "source": "public-services/directory.json + public-services/cities.json + Civic-Perks/civic-perks-osm-mirror world/cities",
+  "counts": {
+    "countries": 113,
+    "cities": 170,
+    "citiesWithLocal": 4,
+    "numbers": 267,
+    "localNumbers": 7
+  },
+  "countries": [
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "numbers": 3,
+      "cities": 2
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "numbers": 4,
+      "cities": 1
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "numbers": 4,
+      "cities": 1
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "numbers": 1,
+      "cities": 5
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "numbers": 3,
+      "cities": 6
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "numbers": 1,
+      "cities": 3
+    },
+    {
+      "code": "CD",
+      "name": "Democratic Republic of Congo",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "numbers": 3,
+      "cities": 2
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "CN",
+      "name": "People's Republic of China",
+      "numbers": 3,
+      "cities": 5
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "CZ",
+      "name": "Czech Republic",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "numbers": 2,
+      "cities": 2
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "numbers": 4,
+      "cities": 2
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "numbers": 1,
+      "cities": 2
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "numbers": 5,
+      "cities": 1
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "numbers": 2,
+      "cities": 2
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "numbers": 3,
+      "cities": 2
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "numbers": 1,
+      "cities": 5
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "numbers": 1,
+      "cities": 5
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "numbers": 2,
+      "cities": 3
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "KR",
+      "name": "Republic of Korea",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "numbers": 1,
+      "cities": 2
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "numbers": 4,
+      "cities": 1
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "numbers": 2,
+      "cities": 2
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "numbers": 5,
+      "cities": 1
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "numbers": 1,
+      "cities": 2
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "numbers": 1,
+      "cities": 3
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "numbers": 2,
+      "cities": 3
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "numbers": 1,
+      "cities": 2
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "numbers": 4,
+      "cities": 1
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "numbers": 6,
+      "cities": 2
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "numbers": 1,
+      "cities": 2
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "numbers": 6,
+      "cities": 1
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "SY",
+      "name": "Syria",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "TR",
+      "name": "Turkey",
+      "numbers": 5,
+      "cities": 2
+    },
+    {
+      "code": "TW",
+      "name": "Republic of China",
+      "numbers": 2,
+      "cities": 1
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "US",
+      "name": "United States of America",
+      "numbers": 1,
+      "cities": 11
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "numbers": 1,
+      "cities": 1
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "numbers": 3,
+      "cities": 1
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "numbers": 0,
+      "cities": 1
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "numbers": 3,
+      "cities": 2
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "numbers": 2,
+      "cities": 4
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "numbers": 1,
+      "cities": 1
+    }
+  ],
+  "cities": [
+    {
+      "id": "abu-dhabi",
+      "qid": "Q1519",
+      "iso2": "AE",
+      "name": "Abu Dhabi",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "abuja",
+      "qid": "Q3787",
+      "iso2": "NG",
+      "name": "Abuja",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "accra",
+      "qid": "Q3761",
+      "iso2": "GH",
+      "name": "Accra",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "addis-ababa",
+      "qid": "Q3624",
+      "iso2": "ET",
+      "name": "Addis Ababa",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "adelaide",
+      "qid": "Q5112",
+      "iso2": "AU",
+      "name": "Adelaide",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "alexandria",
+      "qid": "Q87",
+      "iso2": "EG",
+      "name": "Alexandria",
+      "numbers": 4,
+      "local": 0
+    },
+    {
+      "id": "algiers",
+      "qid": "Q3561",
+      "iso2": "DZ",
+      "name": "Algiers",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "almaty",
+      "qid": "Q35493",
+      "iso2": "KZ",
+      "name": "Almaty",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "amman",
+      "qid": "Q3805",
+      "iso2": "JO",
+      "name": "Amman",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "amsterdam",
+      "qid": "Q727",
+      "iso2": "NL",
+      "name": "Amsterdam",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "ankara",
+      "qid": "Q3640",
+      "iso2": "TR",
+      "name": "Ankara",
+      "numbers": 5,
+      "local": 0
+    },
+    {
+      "id": "astana",
+      "qid": "Q1520",
+      "iso2": "KZ",
+      "name": "Astana",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "athens",
+      "qid": "Q1524",
+      "iso2": "GR",
+      "name": "Athens",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "auckland",
+      "qid": "Q37100",
+      "iso2": "NZ",
+      "name": "Auckland",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "baghdad",
+      "qid": "Q1530",
+      "iso2": "IQ",
+      "name": "Baghdad",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "baku",
+      "qid": "Q9248",
+      "iso2": "AZ",
+      "name": "Baku",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "bangkok",
+      "qid": "Q1861",
+      "iso2": "TH",
+      "name": "Bangkok",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "barcelona",
+      "qid": "Q1492",
+      "iso2": "ES",
+      "name": "Barcelona",
+      "numbers": 3,
+      "local": 2
+    },
+    {
+      "id": "beijing",
+      "qid": "Q956",
+      "iso2": "CN",
+      "name": "Beijing",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "beirut",
+      "qid": "Q3820",
+      "iso2": "LB",
+      "name": "Beirut",
+      "numbers": 4,
+      "local": 0
+    },
+    {
+      "id": "belgrade",
+      "qid": "Q3711",
+      "iso2": "RS",
+      "name": "Belgrade",
+      "numbers": 4,
+      "local": 0
+    },
+    {
+      "id": "bengaluru",
+      "qid": "Q1355",
+      "iso2": "IN",
+      "name": "Bengaluru",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "berlin",
+      "qid": "Q64",
+      "iso2": "DE",
+      "name": "Berlin",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "bogota",
+      "qid": "Q2841",
+      "iso2": "CO",
+      "name": "Bogotá",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "boston",
+      "qid": "Q100",
+      "iso2": "US",
+      "name": "Boston",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "brasilia",
+      "qid": "Q2844",
+      "iso2": "BR",
+      "name": "Brasília",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "bratislava",
+      "qid": "Q1780",
+      "iso2": "SK",
+      "name": "Bratislava",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "brisbane",
+      "qid": "Q34932",
+      "iso2": "AU",
+      "name": "Brisbane",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "brussels",
+      "qid": "Q239",
+      "iso2": "BE",
+      "name": "Brussels",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "bucharest",
+      "qid": "Q19660",
+      "iso2": "RO",
+      "name": "Bucharest",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "budapest",
+      "qid": "Q1781",
+      "iso2": "HU",
+      "name": "Budapest",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "buenos-aires",
+      "qid": "Q1486",
+      "iso2": "AR",
+      "name": "Buenos Aires",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "cairo",
+      "qid": "Q85",
+      "iso2": "EG",
+      "name": "Cairo",
+      "numbers": 4,
+      "local": 0
+    },
+    {
+      "id": "cape-town",
+      "qid": "Q5465",
+      "iso2": "ZA",
+      "name": "Cape Town",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "caracas",
+      "qid": "Q1533",
+      "iso2": "VE",
+      "name": "Caracas",
+      "numbers": 0,
+      "local": 0
+    },
+    {
+      "id": "casablanca",
+      "qid": "Q7903",
+      "iso2": "MA",
+      "name": "Casablanca",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "chennai",
+      "qid": "Q1352",
+      "iso2": "IN",
+      "name": "Chennai",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "chicago",
+      "qid": "Q1297",
+      "iso2": "US",
+      "name": "Chicago",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "christchurch",
+      "qid": "Q79990",
+      "iso2": "NZ",
+      "name": "Christchurch",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "colombo",
+      "qid": "Q35381",
+      "iso2": "LK",
+      "name": "Colombo",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "copenhagen",
+      "qid": "Q1748",
+      "iso2": "DK",
+      "name": "Copenhagen",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "dakar",
+      "qid": "Q3718",
+      "iso2": "SN",
+      "name": "Dakar",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "damascus",
+      "qid": "Q3766",
+      "iso2": "SY",
+      "name": "Damascus",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "dar-es-salaam",
+      "qid": "Q1960",
+      "iso2": "TZ",
+      "name": "Dar es Salaam",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "delhi",
+      "qid": "Q1353",
+      "iso2": "IN",
+      "name": "Delhi",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "dhaka",
+      "qid": "Q1354",
+      "iso2": "BD",
+      "name": "Dhaka",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "doha",
+      "qid": "Q3861",
+      "iso2": "QA",
+      "name": "Doha",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "dubai",
+      "qid": "Q612",
+      "iso2": "AE",
+      "name": "Dubai",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "dublin",
+      "qid": "Q1761",
+      "iso2": "IE",
+      "name": "Dublin",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "durban",
+      "qid": "Q5468",
+      "iso2": "ZA",
+      "name": "Durban",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "edinburgh",
+      "qid": "Q23436",
+      "iso2": "GB",
+      "name": "Edinburgh",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "florence",
+      "qid": "Q2044",
+      "iso2": "IT",
+      "name": "Florence",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "geneva",
+      "qid": "Q71",
+      "iso2": "CH",
+      "name": "Geneva",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "guangzhou",
+      "qid": "Q16572",
+      "iso2": "CN",
+      "name": "Guangzhou",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "guatemala-city",
+      "qid": "Q1555",
+      "iso2": "GT",
+      "name": "Guatemala City",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "hanoi",
+      "qid": "Q1858",
+      "iso2": "VN",
+      "name": "Hanoi",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "harare",
+      "qid": "Q3921",
+      "iso2": "ZW",
+      "name": "Harare",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "havana",
+      "qid": "Q1563",
+      "iso2": "CU",
+      "name": "Havana",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "helsinki",
+      "qid": "Q1757",
+      "iso2": "FI",
+      "name": "Helsinki",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "ho-chi-minh-city",
+      "qid": "Q1854",
+      "iso2": "VN",
+      "name": "Ho Chi Minh City",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "hong-kong",
+      "qid": "Q8646",
+      "iso2": "CN",
+      "name": "Hong Kong",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "honolulu",
+      "qid": "Q18094",
+      "iso2": "US",
+      "name": "Honolulu",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "islamabad",
+      "qid": "Q1362",
+      "iso2": "PK",
+      "name": "Islamabad",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "istanbul",
+      "qid": "Q406",
+      "iso2": "TR",
+      "name": "Istanbul",
+      "numbers": 5,
+      "local": 0
+    },
+    {
+      "id": "jakarta",
+      "qid": "Q3630",
+      "iso2": "ID",
+      "name": "Jakarta",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "jeddah",
+      "qid": "Q374365",
+      "iso2": "SA",
+      "name": "Jeddah",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "jerusalem",
+      "qid": "Q1218",
+      "iso2": "IL",
+      "name": "Jerusalem",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "johannesburg",
+      "qid": "Q34647",
+      "iso2": "ZA",
+      "name": "Johannesburg",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "kabul",
+      "qid": "Q5838",
+      "iso2": "AF",
+      "name": "Kabul",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "kampala",
+      "qid": "Q3894",
+      "iso2": "UG",
+      "name": "Kampala",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "karachi",
+      "qid": "Q8660",
+      "iso2": "PK",
+      "name": "Karachi",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "kathmandu",
+      "qid": "Q3037",
+      "iso2": "NP",
+      "name": "Kathmandu",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "kigali",
+      "qid": "Q3859",
+      "iso2": "RW",
+      "name": "Kigali",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "kingston",
+      "qid": "Q34692",
+      "iso2": "JM",
+      "name": "Kingston",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "kinshasa",
+      "qid": "Q3838",
+      "iso2": "CD",
+      "name": "Kinshasa",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "kolkata",
+      "qid": "Q1348",
+      "iso2": "IN",
+      "name": "Kolkata",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "kuala-lumpur",
+      "qid": "Q1865",
+      "iso2": "MY",
+      "name": "Kuala Lumpur",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "kuwait-city",
+      "qid": "Q35178",
+      "iso2": "KW",
+      "name": "Kuwait City",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "kyiv",
+      "qid": "Q1899",
+      "iso2": "UA",
+      "name": "Kyiv",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "kyoto",
+      "qid": "Q34600",
+      "iso2": "JP",
+      "name": "Kyoto",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "lagos",
+      "qid": "Q8673",
+      "iso2": "NG",
+      "name": "Lagos",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "lahore",
+      "qid": "Q11739",
+      "iso2": "PK",
+      "name": "Lahore",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "las-vegas",
+      "qid": "Q23768",
+      "iso2": "US",
+      "name": "Las Vegas",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "lima",
+      "qid": "Q2868",
+      "iso2": "PE",
+      "name": "Lima",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "lisbon",
+      "qid": "Q597",
+      "iso2": "PT",
+      "name": "Lisbon",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "ljubljana",
+      "qid": "Q437",
+      "iso2": "SI",
+      "name": "Ljubljana",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "london",
+      "qid": "Q84",
+      "iso2": "GB",
+      "name": "London",
+      "numbers": 3,
+      "local": 1
+    },
+    {
+      "id": "los-angeles",
+      "qid": "Q65",
+      "iso2": "US",
+      "name": "Los Angeles",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "luanda",
+      "qid": "Q3897",
+      "iso2": "AO",
+      "name": "Luanda",
+      "numbers": 4,
+      "local": 0
+    },
+    {
+      "id": "luxembourg-city",
+      "qid": "Q1842",
+      "iso2": "LU",
+      "name": "Luxembourg",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "madrid",
+      "qid": "Q2807",
+      "iso2": "ES",
+      "name": "Madrid",
+      "numbers": 3,
+      "local": 2
+    },
+    {
+      "id": "manila",
+      "qid": "Q1461",
+      "iso2": "PH",
+      "name": "Manila",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "maputo",
+      "qid": "Q3889",
+      "iso2": "MZ",
+      "name": "Maputo",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "marrakesh",
+      "qid": "Q101625",
+      "iso2": "MA",
+      "name": "Marrakech",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "melbourne",
+      "qid": "Q3141",
+      "iso2": "AU",
+      "name": "Melbourne",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "mexico-city",
+      "qid": "Q1489",
+      "iso2": "MX",
+      "name": "Mexico City",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "miami",
+      "qid": "Q8652",
+      "iso2": "US",
+      "name": "Miami",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "milan",
+      "qid": "Q490",
+      "iso2": "IT",
+      "name": "Milan",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "monaco",
+      "qid": "Q235",
+      "iso2": "MC",
+      "name": "Monaco",
+      "numbers": 5,
+      "local": 0
+    },
+    {
+      "id": "montevideo",
+      "qid": "Q1335",
+      "iso2": "UY",
+      "name": "Montevideo",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "montreal",
+      "qid": "Q340",
+      "iso2": "CA",
+      "name": "Montreal",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "moscow",
+      "qid": "Q649",
+      "iso2": "RU",
+      "name": "Moscow",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "mumbai",
+      "qid": "Q1156",
+      "iso2": "IN",
+      "name": "Mumbai",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "munich",
+      "qid": "Q1726",
+      "iso2": "DE",
+      "name": "Munich",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "muscat",
+      "qid": "Q3826",
+      "iso2": "OM",
+      "name": "Muscat",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "nairobi",
+      "qid": "Q3870",
+      "iso2": "KE",
+      "name": "Nairobi",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "naples",
+      "qid": "Q2634",
+      "iso2": "IT",
+      "name": "Naples",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "new-york-city",
+      "qid": "Q60",
+      "iso2": "US",
+      "name": "New York City",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "nicosia",
+      "qid": "Q3856",
+      "iso2": "CY",
+      "name": "Nicosia",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "osaka",
+      "qid": "Q35765",
+      "iso2": "JP",
+      "name": "Osaka",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "oslo",
+      "qid": "Q585",
+      "iso2": "NO",
+      "name": "Oslo",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "panama-city",
+      "qid": "Q3306",
+      "iso2": "PA",
+      "name": "Panama City",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "paris",
+      "qid": "Q90",
+      "iso2": "FR",
+      "name": "Paris",
+      "numbers": 5,
+      "local": 0
+    },
+    {
+      "id": "perth",
+      "qid": "Q3183",
+      "iso2": "AU",
+      "name": "Perth",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "phnom-penh",
+      "qid": "Q1850",
+      "iso2": "KH",
+      "name": "Phnom Penh",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "port-moresby",
+      "qid": "Q36526",
+      "iso2": "PG",
+      "name": "Port Moresby",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "porto",
+      "qid": "Q36433",
+      "iso2": "PT",
+      "name": "Porto",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "porto-alegre",
+      "qid": "Q40269",
+      "iso2": "BR",
+      "name": "Porto Alegre",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "prague",
+      "qid": "Q1085",
+      "iso2": "CZ",
+      "name": "Prague",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "pretoria",
+      "qid": "Q3926",
+      "iso2": "ZA",
+      "name": "Pretoria",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "quito",
+      "qid": "Q2900",
+      "iso2": "EC",
+      "name": "Quito",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "recife",
+      "qid": "Q48344",
+      "iso2": "BR",
+      "name": "Recife",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "reykjavik",
+      "qid": "Q1764",
+      "iso2": "IS",
+      "name": "Reykjavík",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "riga",
+      "qid": "Q1773",
+      "iso2": "LV",
+      "name": "Riga",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "rio-de-janeiro",
+      "qid": "Q8678",
+      "iso2": "BR",
+      "name": "Rio de Janeiro",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "riyadh",
+      "qid": "Q3692",
+      "iso2": "SA",
+      "name": "Riyadh",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "rome",
+      "qid": "Q220",
+      "iso2": "IT",
+      "name": "Rome",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "saint-petersburg",
+      "qid": "Q656",
+      "iso2": "RU",
+      "name": "Saint Petersburg",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "salvador",
+      "qid": "Q36947",
+      "iso2": "BR",
+      "name": "Salvador",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "san-francisco",
+      "qid": "Q62",
+      "iso2": "US",
+      "name": "San Francisco",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "san-juan",
+      "qid": "Q41211",
+      "iso2": "US",
+      "name": "San Juan",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "santiago",
+      "qid": "Q2887",
+      "iso2": "CL",
+      "name": "Santiago",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "santo-domingo",
+      "qid": "Q34820",
+      "iso2": "DO",
+      "name": "Santo Domingo",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "sao-paulo",
+      "qid": "Q174",
+      "iso2": "BR",
+      "name": "São Paulo",
+      "numbers": 5,
+      "local": 2
+    },
+    {
+      "id": "sarajevo",
+      "qid": "Q11194",
+      "iso2": "BA",
+      "name": "Sarajevo",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "seattle",
+      "qid": "Q5083",
+      "iso2": "US",
+      "name": "Seattle",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "seoul",
+      "qid": "Q8684",
+      "iso2": "KR",
+      "name": "Seoul",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "shanghai",
+      "qid": "Q8686",
+      "iso2": "CN",
+      "name": "Shanghai",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "shenzhen",
+      "qid": "Q15174",
+      "iso2": "CN",
+      "name": "Shenzhen",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "singapore",
+      "qid": "Q334",
+      "iso2": "SG",
+      "name": "Singapore",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "skopje",
+      "qid": "Q384",
+      "iso2": "MK",
+      "name": "Skopje",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "sofia",
+      "qid": "Q472",
+      "iso2": "BG",
+      "name": "Sofia",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "stockholm",
+      "qid": "Q1754",
+      "iso2": "SE",
+      "name": "Stockholm",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "suva",
+      "qid": "Q38807",
+      "iso2": "FJ",
+      "name": "Suva",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "sydney",
+      "qid": "Q3130",
+      "iso2": "AU",
+      "name": "Sydney",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "taipei",
+      "qid": "Q1867",
+      "iso2": "TW",
+      "name": "Taipei",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "tallinn",
+      "qid": "Q1770",
+      "iso2": "EE",
+      "name": "Tallinn",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "tashkent",
+      "qid": "Q269",
+      "iso2": "UZ",
+      "name": "Tashkent",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "tbilisi",
+      "qid": "Q994",
+      "iso2": "GE",
+      "name": "Tbilisi",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "tehran",
+      "qid": "Q3616",
+      "iso2": "IR",
+      "name": "Tehran",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "tel-aviv",
+      "qid": "Q33935",
+      "iso2": "IL",
+      "name": "Tel Aviv",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "tirana",
+      "qid": "Q19689",
+      "iso2": "AL",
+      "name": "Tirana",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "tokyo",
+      "qid": "Q1490",
+      "iso2": "JP",
+      "name": "Tokyo",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "toronto",
+      "qid": "Q172",
+      "iso2": "CA",
+      "name": "Toronto",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "tripoli",
+      "qid": "Q3579",
+      "iso2": "LY",
+      "name": "Tripoli",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "tunis",
+      "qid": "Q3572",
+      "iso2": "TN",
+      "name": "Tunis",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "ulaanbaatar",
+      "qid": "Q23430",
+      "iso2": "MN",
+      "name": "Ulaanbaatar",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "valletta",
+      "qid": "Q23800",
+      "iso2": "MT",
+      "name": "Valletta",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "vancouver",
+      "qid": "Q24639",
+      "iso2": "CA",
+      "name": "Vancouver",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "venice",
+      "qid": "Q641",
+      "iso2": "IT",
+      "name": "Venice",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "vienna",
+      "qid": "Q1741",
+      "iso2": "AT",
+      "name": "Vienna",
+      "numbers": 4,
+      "local": 0
+    },
+    {
+      "id": "vientiane",
+      "qid": "Q9326",
+      "iso2": "LA",
+      "name": "Vientiane",
+      "numbers": 3,
+      "local": 0
+    },
+    {
+      "id": "vilnius",
+      "qid": "Q216",
+      "iso2": "LT",
+      "name": "Vilnius",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "warsaw",
+      "qid": "Q270",
+      "iso2": "PL",
+      "name": "Warsaw",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "washington-d-c",
+      "qid": "Q61",
+      "iso2": "US",
+      "name": "Washington, D.C.",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "wellington",
+      "qid": "Q23661",
+      "iso2": "NZ",
+      "name": "Wellington",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "yangon",
+      "qid": "Q37995",
+      "iso2": "MM",
+      "name": "Yangon",
+      "numbers": 1,
+      "local": 0
+    },
+    {
+      "id": "yerevan",
+      "qid": "Q1953",
+      "iso2": "AM",
+      "name": "Yerevan",
+      "numbers": 2,
+      "local": 0
+    },
+    {
+      "id": "zagreb",
+      "qid": "Q1435",
+      "iso2": "HR",
+      "name": "Zagreb",
+      "numbers": 6,
+      "local": 0
+    },
+    {
+      "id": "zurich",
+      "qid": "Q72",
+      "iso2": "CH",
+      "name": "Zurich",
+      "numbers": 3,
+      "local": 0
+    }
+  ]
+}

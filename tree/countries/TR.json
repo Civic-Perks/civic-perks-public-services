@@ -1,0 +1,38 @@
+{
+  "code": "TR",
+  "name": "Turkey",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 911 or 153"
+    },
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "112 or 911 or 153"
+    },
+    {
+      "kind": "police",
+      "number": "153",
+      "asPrinted": "112 or 911 or 153"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 911"
+    },
+    {
+      "kind": "ambulance",
+      "number": "911",
+      "asPrinted": "112 or 911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "ankara",
+    "istanbul"
+  ]
+}

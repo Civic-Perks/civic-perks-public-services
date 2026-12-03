@@ -1,0 +1,42 @@
+{
+  "id": "belgrade",
+  "qid": "Q3711",
+  "name": "Belgrade",
+  "country": {
+    "code": "RS",
+    "name": "Serbia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "192",
+      "asPrinted": "192 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "192 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "194",
+      "asPrinted": "194",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "193",
+      "asPrinted": "193",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

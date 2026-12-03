@@ -1,0 +1,17 @@
+{
+  "code": "ZW",
+  "name": "Zimbabwe",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "harare"
+  ]
+}

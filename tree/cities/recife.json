@@ -1,0 +1,36 @@
+{
+  "id": "recife",
+  "qid": "Q48344",
+  "name": "Recife",
+  "country": {
+    "code": "BR",
+    "name": "Brazil"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "190",
+      "asPrinted": "190",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "192",
+      "asPrinted": "192",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "193",
+      "asPrinted": "193",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "code": "NG",
+  "name": "Nigeria",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "abuja",
+    "lagos"
+  ]
+}

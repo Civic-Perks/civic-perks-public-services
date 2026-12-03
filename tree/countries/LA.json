@@ -1,0 +1,27 @@
+{
+  "code": "LA",
+  "name": "Laos",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "191",
+      "asPrinted": "191"
+    },
+    {
+      "kind": "ambulance",
+      "number": "195",
+      "asPrinted": "195"
+    },
+    {
+      "kind": "fire",
+      "number": "190",
+      "asPrinted": "190"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "vientiane"
+  ]
+}

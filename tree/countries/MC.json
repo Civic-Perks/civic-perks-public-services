@@ -1,0 +1,37 @@
+{
+  "code": "MC",
+  "name": "Monaco",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "17",
+      "asPrinted": "17"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 18"
+    },
+    {
+      "kind": "ambulance",
+      "number": "18",
+      "asPrinted": "112 or 18"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 18"
+    },
+    {
+      "kind": "fire",
+      "number": "18",
+      "asPrinted": "112 or 18"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "monaco"
+  ]
+}

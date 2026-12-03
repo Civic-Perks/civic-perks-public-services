@@ -1,0 +1,43 @@
+{
+  "code": "RU",
+  "name": "Russia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "102",
+      "asPrinted": "102 or 112"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "102 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "103",
+      "asPrinted": "103 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "103 or 112"
+    },
+    {
+      "kind": "fire",
+      "number": "101",
+      "asPrinted": "101 or 112"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "101 or 112"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "moscow",
+    "saint-petersburg"
+  ]
+}

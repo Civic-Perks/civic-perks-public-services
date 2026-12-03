@@ -1,0 +1,26 @@
+{
+  "code": "IN",
+  "name": "India",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://www.mha.gov.in/emergency-response-support-system-erss",
+      "https://112.gov.in/"
+    ],
+    "note": "112 is the single number for police, fire and health through ERSS; 102 ambulance and 1098 Childline also operate."
+  },
+  "cities": [
+    "bengaluru",
+    "chennai",
+    "delhi",
+    "kolkata",
+    "mumbai"
+  ]
+}

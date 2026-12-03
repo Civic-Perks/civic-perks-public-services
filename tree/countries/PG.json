@@ -1,0 +1,27 @@
+{
+  "code": "PG",
+  "name": "Papua New Guinea",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "111",
+      "asPrinted": "111"
+    },
+    {
+      "kind": "fire",
+      "number": "110",
+      "asPrinted": "110"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "port-moresby"
+  ]
+}

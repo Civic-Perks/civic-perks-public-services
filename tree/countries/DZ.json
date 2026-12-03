@@ -1,0 +1,22 @@
+{
+  "code": "DZ",
+  "name": "Algeria",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "1548",
+      "asPrinted": "1548"
+    },
+    {
+      "kind": "ambulance",
+      "number": "14",
+      "asPrinted": "14"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "algiers"
+  ]
+}

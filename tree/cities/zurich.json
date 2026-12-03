@@ -1,0 +1,36 @@
+{
+  "id": "zurich",
+  "qid": "Q72",
+  "name": "Zurich",
+  "country": {
+    "code": "CH",
+    "name": "Switzerland"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "117",
+      "asPrinted": "117",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "144",
+      "asPrinted": "144",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "118",
+      "asPrinted": "118",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

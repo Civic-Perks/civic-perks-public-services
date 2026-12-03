@@ -1,0 +1,17 @@
+{
+  "code": "LY",
+  "name": "Libya",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "1515",
+      "asPrinted": "1515"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "tripoli"
+  ]
+}

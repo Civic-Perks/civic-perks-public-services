@@ -1,0 +1,27 @@
+{
+  "code": "CL",
+  "name": "Chile",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "133",
+      "asPrinted": "133"
+    },
+    {
+      "kind": "ambulance",
+      "number": "131",
+      "asPrinted": "131"
+    },
+    {
+      "kind": "fire",
+      "number": "132",
+      "asPrinted": "132"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "santiago"
+  ]
+}

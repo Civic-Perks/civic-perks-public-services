@@ -1,0 +1,24 @@
+{
+  "id": "doha",
+  "qid": "Q3861",
+  "name": "Doha",
+  "country": {
+    "code": "QA",
+    "name": "Qatar"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

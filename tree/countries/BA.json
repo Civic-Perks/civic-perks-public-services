@@ -1,0 +1,27 @@
+{
+  "code": "BA",
+  "name": "Bosnia and Herzegovina",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "122",
+      "asPrinted": "122"
+    },
+    {
+      "kind": "ambulance",
+      "number": "124",
+      "asPrinted": "124"
+    },
+    {
+      "kind": "fire",
+      "number": "123",
+      "asPrinted": "123"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "sarajevo"
+  ]
+}

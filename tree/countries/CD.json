@@ -1,0 +1,22 @@
+{
+  "code": "CD",
+  "name": "Democratic Republic of Congo",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "fire",
+      "number": "118",
+      "asPrinted": "118"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "kinshasa"
+  ]
+}

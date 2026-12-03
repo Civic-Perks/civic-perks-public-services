@@ -1,0 +1,21 @@
+{
+  "code": "DK",
+  "name": "Denmark",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 is the single emergency number; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "copenhagen"
+  ]
+}

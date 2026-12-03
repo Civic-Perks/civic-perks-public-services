@@ -11,11 +11,15 @@ repository, read by any client, or joined to a map.
 
 | Path | What it is |
 | --- | --- |
-| `directory.json` | The dataset. Generated — do not hand-edit. |
+| `directory.json` | The country dataset. Generated — do not hand-edit. |
+| `verification.json` | The authority reads, authored by hand and merged in on every build. |
+| `cities.json` | The municipal lines, authored by hand. |
+| `tree/` | The same list cut by country and city, built from the three files above and the mirror's city list. |
+| `NOTICE.md` | Attribution and licence. |
 | `README.md` | This page. |
 
-Built by `node scripts/fetch-public-services.mjs` in the parent repository, which reads the two
-sources below and writes `directory.json`.
+Built by `node scripts/fetch-public-services.mjs` (countries) and
+`node scripts/build-public-services-tree.mjs` (the cut) in the parent repository.
 
 ## Shape
 
@@ -107,6 +111,47 @@ which is exactly why the checked values belong in this file, not in fetched pros
 Every row keeps the number the source printed. A cell the source left empty is empty here. No number
 is measured, inferred or filled in.
 
+## The city cut
+
+`tree/` is the same data at the granularity the
+[OpenStreetMap mirror](https://github.com/Civic-Perks/civic-perks-osm-mirror) publishes the world in,
+so a reader can fetch a city instead of a country:
+
+| Path | What one holds |
+| --- | --- |
+| `tree/index.json` | Counts, and every country and city with its number counts |
+| `tree/countries/<ISO>.json` | The country's numbers and the ids of the mirror's cities in it |
+| `tree/cities/<id>.json` | One city: its country's numbers (`scope: country`) and its own municipal lines |
+
+```json
+{
+  "id": "barcelona",
+  "qid": "Q1492",
+  "name": "Barcelona",
+  "country": { "code": "ES", "name": "Spain" },
+  "services": [{ "kind": "police", "number": "112", "asPrinted": "112", "scope": "country" }],
+  "local": [
+    { "kind": "information", "number": "010", "asPrinted": "010", "note": "Municipal information, 07:00–23:00." },
+    { "kind": "social", "number": "900703030", "asPrinted": "900 703 030", "note": "CUES, 24 h." }
+  ],
+  "verification": { "status": "checked", "checkedAt": "2026-12-03", "sources": [ … ] }
+}
+```
+
+**170 cities across 113 countries.** A city never invents a number: it inherits its country's,
+marked `scope: country`, or cites the page that states the local one. A city with no local line says
+`country-only`. Four cities have local lines today, each read from the city's own page:
+
+| City | Local line | What the authority says |
+| --- | --- | --- |
+| Madrid | `092`, `010` | The city's police emergency line, 24 h, and Línea Madrid, free and 24 h |
+| Barcelona | `010`, `900 703 030` | Information 07:00–23:00; the social emergency centre. 092 and 080 were replaced by 112 in 2021 |
+| London | `101` | The Met's non-emergency line (999 stays the emergency number) |
+| São Paulo | `156`, `153`, `199` | City services 24 h; municipal guard; municipal civil defence |
+
+Caracas is the one city with no number at all, because Venezuela's country row is note-only: an
+empty source stays empty rather than being filled to look complete.
+
 ## Joining to OpenStreetMap
 
 `iso2` is the key: the place lookups already served by this project filter by country code, so a
@@ -133,12 +178,12 @@ The dataset is live at
 https://raw.githubusercontent.com/Civic-Perks/civic-perks-public-services/main/directory.json
 ```
 
-To publish an update, push the four files again — `README.md`, `directory.json`,
-`verification.json`, `NOTICE.md`:
+To publish an update, push the same files again — `README.md`, `NOTICE.md`, `directory.json`,
+`verification.json`, `cities.json` and the `tree/` folder:
 
 ```bash
 git clone git@github.com:Civic-Perks/civic-perks-public-services.git /tmp/cpps
-cp README.md directory.json verification.json NOTICE.md /tmp/cpps/
+cp -r README.md NOTICE.md directory.json verification.json cities.json tree /tmp/cpps/
 cd /tmp/cpps && git add . && git commit -m "Refresh the public services directory" && git push
 ```
 

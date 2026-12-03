@@ -1,0 +1,42 @@
+{
+  "id": "luanda",
+  "qid": "Q3897",
+  "name": "Luanda",
+  "country": {
+    "code": "AO",
+    "name": "Angola"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "113",
+      "asPrinted": "113",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112/116",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "116",
+      "asPrinted": "112/116",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "115",
+      "asPrinted": "115",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

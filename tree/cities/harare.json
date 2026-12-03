@@ -1,0 +1,24 @@
+{
+  "id": "harare",
+  "qid": "Q3921",
+  "name": "Harare",
+  "country": {
+    "code": "ZW",
+    "name": "Zimbabwe"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

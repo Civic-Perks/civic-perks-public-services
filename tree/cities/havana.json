@@ -1,0 +1,36 @@
+{
+  "id": "havana",
+  "qid": "Q1563",
+  "name": "Havana",
+  "country": {
+    "code": "CU",
+    "name": "Cuba"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "106",
+      "asPrinted": "106",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "104",
+      "asPrinted": "104",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "105",
+      "asPrinted": "105",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

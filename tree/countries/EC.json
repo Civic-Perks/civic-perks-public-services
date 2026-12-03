@@ -1,0 +1,17 @@
+{
+  "code": "EC",
+  "name": "Ecuador",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "quito"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "code": "CA",
+  "name": "Canada",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://crtc.gc.ca/eng/phone/911/can.htm"
+    ],
+    "note": "911 is the national emergency number; Nunavut has no 911 line and uses the local RCMP number."
+  },
+  "cities": [
+    "montreal",
+    "toronto",
+    "vancouver"
+  ]
+}

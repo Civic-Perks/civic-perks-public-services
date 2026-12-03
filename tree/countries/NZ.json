@@ -1,0 +1,19 @@
+{
+  "code": "NZ",
+  "name": "New Zealand",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "111",
+      "asPrinted": "111"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "auckland",
+    "christchurch",
+    "wellington"
+  ]
+}

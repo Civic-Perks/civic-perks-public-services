@@ -1,0 +1,17 @@
+{
+  "code": "MN",
+  "name": "Mongolia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "105",
+      "asPrinted": "105"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "ulaanbaatar"
+  ]
+}

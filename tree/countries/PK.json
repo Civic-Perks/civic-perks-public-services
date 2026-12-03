@@ -1,0 +1,24 @@
+{
+  "code": "PK",
+  "name": "Pakistan",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "15",
+      "asPrinted": "15"
+    },
+    {
+      "kind": "fire",
+      "number": "16",
+      "asPrinted": "16"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "islamabad",
+    "karachi",
+    "lahore"
+  ]
+}

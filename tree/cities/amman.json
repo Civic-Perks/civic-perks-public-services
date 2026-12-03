@@ -1,0 +1,24 @@
+{
+  "id": "amman",
+  "qid": "Q3805",
+  "name": "Amman",
+  "country": {
+    "code": "JO",
+    "name": "Jordan"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nairobi",
+  "qid": "Q3870",
+  "name": "Nairobi",
+  "country": {
+    "code": "KE",
+    "name": "Kenya"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 999 or 911",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "112 or 999 or 911",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "112 or 999 or 911",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

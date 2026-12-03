@@ -1,0 +1,46 @@
+{
+  "code": "HU",
+  "name": "Hungary",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 107"
+    },
+    {
+      "kind": "police",
+      "number": "107",
+      "asPrinted": "112 or 107"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 104"
+    },
+    {
+      "kind": "ambulance",
+      "number": "104",
+      "asPrinted": "112 or 104"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 105"
+    },
+    {
+      "kind": "fire",
+      "number": "105",
+      "asPrinted": "112 or 105"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "budapest"
+  ]
+}

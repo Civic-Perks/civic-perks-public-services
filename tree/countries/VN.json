@@ -1,0 +1,32 @@
+{
+  "code": "VN",
+  "name": "Vietnam",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "113",
+      "asPrinted": "113"
+    },
+    {
+      "kind": "ambulance",
+      "number": "115",
+      "asPrinted": "115"
+    },
+    {
+      "kind": "fire",
+      "number": "114",
+      "asPrinted": "114"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help"
+    ],
+    "note": "113 police · 114 fire · 115 ambulance · 112 national search and rescue; numbers are operated in Vietnamese only."
+  },
+  "cities": [
+    "hanoi",
+    "ho-chi-minh-city"
+  ]
+}

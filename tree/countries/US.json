@@ -1,0 +1,31 @@
+{
+  "code": "US",
+  "name": "United States of America",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://www.fcc.gov/911"
+    ],
+    "note": "911 is the universal emergency number (911 Act, 1999); text-to-911 only where the local call centre accepts it."
+  },
+  "cities": [
+    "boston",
+    "chicago",
+    "honolulu",
+    "las-vegas",
+    "los-angeles",
+    "miami",
+    "new-york-city",
+    "san-francisco",
+    "san-juan",
+    "seattle",
+    "washington-d-c"
+  ]
+}

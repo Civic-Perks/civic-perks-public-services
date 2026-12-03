@@ -1,0 +1,27 @@
+{
+  "code": "TH",
+  "name": "Thailand",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "191",
+      "asPrinted": "191"
+    },
+    {
+      "kind": "ambulance",
+      "number": "1669",
+      "asPrinted": "1669"
+    },
+    {
+      "kind": "fire",
+      "number": "199",
+      "asPrinted": "199"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "bangkok"
+  ]
+}

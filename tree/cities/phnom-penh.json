@@ -1,0 +1,36 @@
+{
+  "id": "phnom-penh",
+  "qid": "Q1850",
+  "name": "Phnom Penh",
+  "country": {
+    "code": "KH",
+    "name": "Cambodia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "117",
+      "asPrinted": "117",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "119",
+      "asPrinted": "119",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "118",
+      "asPrinted": "118",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

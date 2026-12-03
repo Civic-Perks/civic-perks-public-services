@@ -1,0 +1,17 @@
+{
+  "code": "PA",
+  "name": "Panama",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "panama-city"
+  ]
+}

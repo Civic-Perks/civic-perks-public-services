@@ -1,0 +1,25 @@
+{
+  "code": "ZA",
+  "name": "South Africa",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "10111",
+      "asPrinted": "10 111"
+    },
+    {
+      "kind": "ambulance",
+      "number": "10177",
+      "asPrinted": "10 177"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "cape-town",
+    "durban",
+    "johannesburg",
+    "pretoria"
+  ]
+}

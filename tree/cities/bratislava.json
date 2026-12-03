@@ -1,0 +1,54 @@
+{
+  "id": "bratislava",
+  "qid": "Q1780",
+  "name": "Bratislava",
+  "country": {
+    "code": "SK",
+    "name": "Slovakia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 158",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "158",
+      "asPrinted": "112 or 158",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 155",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "155",
+      "asPrinted": "112 or 155",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 150",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "150",
+      "asPrinted": "112 or 150",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

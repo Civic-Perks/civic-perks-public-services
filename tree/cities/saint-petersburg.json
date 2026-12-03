@@ -1,0 +1,54 @@
+{
+  "id": "saint-petersburg",
+  "qid": "Q656",
+  "name": "Saint Petersburg",
+  "country": {
+    "code": "RU",
+    "name": "Russia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "102",
+      "asPrinted": "102 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "102 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "103",
+      "asPrinted": "103 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "103 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "101",
+      "asPrinted": "101 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "101 or 112",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

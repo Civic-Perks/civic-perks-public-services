@@ -1,0 +1,17 @@
+{
+  "code": "UY",
+  "name": "Uruguay",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "montevideo"
+  ]
+}

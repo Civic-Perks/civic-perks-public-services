@@ -1,0 +1,46 @@
+{
+  "code": "GR",
+  "name": "Greece",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "100",
+      "asPrinted": "100 or 112"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "100 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "166",
+      "asPrinted": "166 or 112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "166 or 112"
+    },
+    {
+      "kind": "fire",
+      "number": "199",
+      "asPrinted": "199 or 112"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "199 or 112"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://digital-strategy.ec.europa.eu/en/policies/112"
+    ],
+    "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+  },
+  "cities": [
+    "athens"
+  ]
+}

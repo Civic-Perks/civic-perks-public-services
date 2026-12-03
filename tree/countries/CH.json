@@ -1,0 +1,28 @@
+{
+  "code": "CH",
+  "name": "Switzerland",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "117",
+      "asPrinted": "117"
+    },
+    {
+      "kind": "ambulance",
+      "number": "144",
+      "asPrinted": "144"
+    },
+    {
+      "kind": "fire",
+      "number": "118",
+      "asPrinted": "118"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "geneva",
+    "zurich"
+  ]
+}

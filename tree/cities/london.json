@@ -1,0 +1,39 @@
+{
+  "id": "london",
+  "qid": "Q84",
+  "name": "London",
+  "country": {
+    "code": "GB",
+    "name": "United Kingdom"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "999 or 112",
+      "scope": "country"
+    }
+  ],
+  "local": [
+    {
+      "kind": "police",
+      "number": "101",
+      "asPrinted": "101",
+      "note": "Metropolitan Police non-emergency line."
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "checkedAt": "2026-12-03",
+    "sources": [
+      "https://www.met.police.uk/contact-us"
+    ],
+    "note": "101 is the Metropolitan Police's non-emergency line and 999 the emergency number; a textphone user reaches 101 on 18001 101. The country row already carries 999 and 112."
+  }
+}

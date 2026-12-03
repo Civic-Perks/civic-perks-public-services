@@ -1,0 +1,30 @@
+{
+  "id": "johannesburg",
+  "qid": "Q34647",
+  "name": "Johannesburg",
+  "country": {
+    "code": "ZA",
+    "name": "South Africa"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "10111",
+      "asPrinted": "10 111",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "10177",
+      "asPrinted": "10 177",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

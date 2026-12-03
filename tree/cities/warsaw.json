@@ -1,0 +1,54 @@
+{
+  "id": "warsaw",
+  "qid": "Q270",
+  "name": "Warsaw",
+  "country": {
+    "code": "PL",
+    "name": "Poland"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "997",
+      "asPrinted": "997 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "997 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "999",
+      "asPrinted": "999 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "999 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "998",
+      "asPrinted": "998 or 112",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "998 or 112",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "code": "AZ",
+  "name": "Azerbaijan",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 102"
+    },
+    {
+      "kind": "police",
+      "number": "102",
+      "asPrinted": "112 or 102"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 103"
+    },
+    {
+      "kind": "ambulance",
+      "number": "103",
+      "asPrinted": "112 or 103"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 101"
+    },
+    {
+      "kind": "fire",
+      "number": "101",
+      "asPrinted": "112 or 101"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "baku"
+  ]
+}

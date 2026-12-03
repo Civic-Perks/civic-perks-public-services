@@ -1,0 +1,27 @@
+{
+  "code": "IR",
+  "name": "Iran",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "110",
+      "asPrinted": "110"
+    },
+    {
+      "kind": "ambulance",
+      "number": "115",
+      "asPrinted": "115"
+    },
+    {
+      "kind": "fire",
+      "number": "125",
+      "asPrinted": "125"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "tehran"
+  ]
+}

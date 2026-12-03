@@ -1,0 +1,27 @@
+{
+  "code": "CU",
+  "name": "Cuba",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "106",
+      "asPrinted": "106"
+    },
+    {
+      "kind": "ambulance",
+      "number": "104",
+      "asPrinted": "104"
+    },
+    {
+      "kind": "fire",
+      "number": "105",
+      "asPrinted": "105"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "havana"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "AF",
+  "name": "Afghanistan",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "119",
+      "asPrinted": "119"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "fire",
+      "number": "119",
+      "asPrinted": "119"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "kabul"
+  ]
+}

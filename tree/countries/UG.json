@@ -1,0 +1,27 @@
+{
+  "code": "UG",
+  "name": "Uganda",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "911",
+      "asPrinted": "911"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "kampala"
+  ]
+}

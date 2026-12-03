@@ -1,0 +1,27 @@
+{
+  "code": "SN",
+  "name": "Senegal",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "17",
+      "asPrinted": "17"
+    },
+    {
+      "kind": "ambulance",
+      "number": "18",
+      "asPrinted": "18"
+    },
+    {
+      "kind": "fire",
+      "number": "1515",
+      "asPrinted": "1515"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "dakar"
+  ]
+}

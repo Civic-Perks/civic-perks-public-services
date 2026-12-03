@@ -1,0 +1,54 @@
+{
+  "id": "baku",
+  "qid": "Q9248",
+  "name": "Baku",
+  "country": {
+    "code": "AZ",
+    "name": "Azerbaijan"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 102",
+      "scope": "country"
+    },
+    {
+      "kind": "police",
+      "number": "102",
+      "asPrinted": "112 or 102",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "112",
+      "asPrinted": "112 or 103",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "103",
+      "asPrinted": "112 or 103",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "112",
+      "asPrinted": "112 or 101",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "101",
+      "asPrinted": "112 or 101",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

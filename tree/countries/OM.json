@@ -1,0 +1,17 @@
+{
+  "code": "OM",
+  "name": "Oman",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "9999",
+      "asPrinted": "9999"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "muscat"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "code": "MZ",
+  "name": "Mozambique",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "119",
+      "asPrinted": "119"
+    },
+    {
+      "kind": "ambulance",
+      "number": "117",
+      "asPrinted": "117"
+    },
+    {
+      "kind": "fire",
+      "number": "198",
+      "asPrinted": "198"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "maputo"
+  ]
+}

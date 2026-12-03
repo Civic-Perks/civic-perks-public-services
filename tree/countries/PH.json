@@ -1,0 +1,17 @@
+{
+  "code": "PH",
+  "name": "Philippines",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "manila"
+  ]
+}

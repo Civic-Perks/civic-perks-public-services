@@ -1,0 +1,30 @@
+{
+  "id": "algiers",
+  "qid": "Q3561",
+  "name": "Algiers",
+  "country": {
+    "code": "DZ",
+    "name": "Algeria"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "1548",
+      "asPrinted": "1548",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "14",
+      "asPrinted": "14",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

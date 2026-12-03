@@ -1,0 +1,36 @@
+{
+  "id": "abu-dhabi",
+  "qid": "Q1519",
+  "name": "Abu Dhabi",
+  "country": {
+    "code": "AE",
+    "name": "United Arab Emirates"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "999",
+      "asPrinted": "999",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "998",
+      "asPrinted": "998",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "997",
+      "asPrinted": "997",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

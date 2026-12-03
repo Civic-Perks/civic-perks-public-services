@@ -1,0 +1,22 @@
+{
+  "code": "JM",
+  "name": "Jamaica",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "119",
+      "asPrinted": "119"
+    },
+    {
+      "kind": "ambulance",
+      "number": "110",
+      "asPrinted": "110"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "kingston"
+  ]
+}

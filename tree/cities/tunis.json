@@ -1,0 +1,36 @@
+{
+  "id": "tunis",
+  "qid": "Q3572",
+  "name": "Tunis",
+  "country": {
+    "code": "TN",
+    "name": "Tunisia"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "197",
+      "asPrinted": "197",
+      "scope": "country"
+    },
+    {
+      "kind": "ambulance",
+      "number": "190",
+      "asPrinted": "190",
+      "scope": "country"
+    },
+    {
+      "kind": "fire",
+      "number": "198",
+      "asPrinted": "198",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

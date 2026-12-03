@@ -1,0 +1,22 @@
+{
+  "code": "TW",
+  "name": "Republic of China",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "110",
+      "asPrinted": "110"
+    },
+    {
+      "kind": "ambulance",
+      "number": "119",
+      "asPrinted": "119"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "taipei"
+  ]
+}

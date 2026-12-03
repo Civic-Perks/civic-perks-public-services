@@ -1,0 +1,27 @@
+{
+  "code": "TZ",
+  "name": "Tanzania",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112"
+    },
+    {
+      "kind": "ambulance",
+      "number": "114",
+      "asPrinted": "114"
+    },
+    {
+      "kind": "fire",
+      "number": "115",
+      "asPrinted": "115"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "dar-es-salaam"
+  ]
+}

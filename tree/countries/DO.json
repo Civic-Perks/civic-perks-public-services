@@ -1,0 +1,17 @@
+{
+  "code": "DO",
+  "name": "Dominican Republic",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "santo-domingo"
+  ]
+}

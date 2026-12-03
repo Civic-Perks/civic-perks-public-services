@@ -1,0 +1,24 @@
+{
+  "id": "reykjavik",
+  "qid": "Q1764",
+  "name": "Reykjavík",
+  "country": {
+    "code": "IS",
+    "name": "Iceland"
+  },
+  "services": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112",
+      "scope": "country"
+    }
+  ],
+  "local": [],
+  "verification": {
+    "status": "country-only",
+    "checkedAt": "2026-12-03",
+    "sources": [],
+    "note": "The numbers are the country's. No municipal line has been read for this city."
+  }
+}

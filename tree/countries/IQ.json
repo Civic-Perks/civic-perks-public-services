@@ -1,0 +1,22 @@
+{
+  "code": "IQ",
+  "name": "Iraq",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "112",
+      "asPrinted": "112 or 911"
+    },
+    {
+      "kind": "police",
+      "number": "911",
+      "asPrinted": "112 or 911"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "baghdad"
+  ]
+}

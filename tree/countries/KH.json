@@ -1,0 +1,27 @@
+{
+  "code": "KH",
+  "name": "Cambodia",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "117",
+      "asPrinted": "117"
+    },
+    {
+      "kind": "ambulance",
+      "number": "119",
+      "asPrinted": "119"
+    },
+    {
+      "kind": "fire",
+      "number": "118",
+      "asPrinted": "118"
+    }
+  ],
+  "verification": {
+    "status": "secondary"
+  },
+  "cities": [
+    "phnom-penh"
+  ]
+}

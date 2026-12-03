@@ -1,0 +1,36 @@
+{
+  "code": "CN",
+  "name": "People's Republic of China",
+  "numbers": [
+    {
+      "kind": "police",
+      "number": "110",
+      "asPrinted": "110"
+    },
+    {
+      "kind": "ambulance",
+      "number": "120",
+      "asPrinted": "120"
+    },
+    {
+      "kind": "fire",
+      "number": "119",
+      "asPrinted": "119"
+    }
+  ],
+  "verification": {
+    "status": "checked",
+    "sources": [
+      "https://english.beijing.gov.cn/travellinginbeijing/quickguideontravelservices/traveltips/202108/t20210811_2466839.html",
+      "https://english.shanghai.gov.cn/en-Individuals-DailyLife-Publicservicehotlines/20260813/98b41f0e71bb4adf93e3992313a1417c.html"
+    ],
+    "note": "110 police · 119 fire · 120 medical · 122 traffic police."
+  },
+  "cities": [
+    "beijing",
+    "guangzhou",
+    "hong-kong",
+    "shanghai",
+    "shenzhen"
+  ]
+}
