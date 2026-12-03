@@ -1,0 +1,5884 @@
+{
+  "meta": {
+    "schema": "civic-perks.public-services/1",
+    "title": "World public services — emergency telephone numbers by country",
+    "scope": "The numbers a person can dial to reach a public emergency service, with the country's ISO 3166 code so the list can be joined to OpenStreetMap places by country.",
+    "generatedAt": "2026-12-03",
+    "counts": {
+      "countries": 251,
+      "numbers": 536,
+      "withoutIso": 9,
+      "withoutServices": 4,
+      "checked": 34
+    },
+    "sources": [
+      {
+        "id": "wikipedia-emergency-numbers",
+        "name": "List of emergency telephone numbers",
+        "url": "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers",
+        "licence": "CC BY-SA 4.0",
+        "note": "Secondary source: a public compilation, not a national authority."
+      },
+      {
+        "id": "iso-3166",
+        "name": "ISO 3166 Countries with Regional Codes",
+        "url": "https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/master/all/all.json",
+        "licence": "Public domain (ISO 3166 codes)",
+        "note": "Country names, alpha-2, alpha-3 and region."
+      }
+    ],
+    "verification": {
+      "status": "per-country",
+      "method": "Each entry names the public authority whose published page states the number. A country is `checked` only when an official page was read for it; every other row stays `secondary` and keeps the compilation it came from. Where a page names an exception, the exception is in the note — it is not smoothed away.",
+      "checkedAt": "2026-12-03",
+      "rule": "Every row keeps the number the source printed. A cell the source left empty is empty here, and a country the ISO list does not name keeps iso2: null. No number is measured, inferred or filled in. A row is `checked` only when its own entry in verification.json names the authority that states it; every other row is `secondary`.",
+      "next": "Read the remaining countries against their national authority, writing each result into verification.json rather than into the numbers."
+    },
+    "unmatched": [
+      "Abkhazia",
+      "Akrotiri and Dhekelia",
+      "Ascension Island",
+      "Clipperton Island",
+      "Northern Cyprus",
+      "South Ossetia",
+      "Transnistria",
+      "Tristan da Cunha",
+      "U.S. Virgin Islands"
+    ],
+    "withoutServices": [
+      "Antarctica",
+      "Niue",
+      "Tokelau",
+      "Venezuela"
+    ]
+  },
+  "countries": [
+    {
+      "name": "Abkhazia",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "102"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "103"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Afghanistan",
+      "iso2": "AF",
+      "iso3": "AFG",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "119",
+          "asPrinted": "119"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "119",
+          "asPrinted": "119"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Akrotiri and Dhekelia",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Åland Islands",
+      "iso2": "AX",
+      "iso3": "ALA",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Non-emergency police – 018 527 100 ; Poison control – 09 471 977 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Albania",
+      "iso2": "AL",
+      "iso3": "ALB",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "129",
+          "asPrinted": "129"
+        },
+        {
+          "kind": "ambulance",
+          "number": "127",
+          "asPrinted": "127"
+        },
+        {
+          "kind": "fire",
+          "number": "128",
+          "asPrinted": "128"
+        }
+      ],
+      "notes": "Traffic police – 126 ; Emergency at sea – 125 . Mobile phones ambulance – 112",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Algeria",
+      "iso2": "DZ",
+      "iso3": "DZA",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "1548",
+          "asPrinted": "1548"
+        },
+        {
+          "kind": "ambulance",
+          "number": "14",
+          "asPrinted": "14"
+        }
+      ],
+      "notes": "Gendarme – 1055",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "American Samoa",
+      "iso2": "AS",
+      "iso3": "ASM",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Andorra",
+      "iso2": "AD",
+      "iso3": "AND",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "ambulance",
+          "number": "116",
+          "asPrinted": "116"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "112 – Mountain / Sky Rescue collaboration with Spanish (Catalan) and French authorities",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Angola",
+      "iso2": "AO",
+      "iso3": "AGO",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "113",
+          "asPrinted": "113"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112/116"
+        },
+        {
+          "kind": "ambulance",
+          "number": "116",
+          "asPrinted": "112/116"
+        },
+        {
+          "kind": "fire",
+          "number": "115",
+          "asPrinted": "115"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Anguilla",
+      "iso2": "AI",
+      "iso3": "AIA",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Antarctica",
+      "iso2": "AQ",
+      "iso3": "ATA",
+      "region": "",
+      "services": [],
+      "notes": "McMurdo Station : 911 (fire and medical emergency dispatch)",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "iso2": "AG",
+      "iso3": "ATG",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "911 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Argentina",
+      "iso2": "AR",
+      "iso3": "ARG",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 101 ; Ambulance – 107 ; Fire – 100 ; Civil defense – 103 ; Forest fire – 105 ; Coast guard – 106 . 112 redirects to 911 on mobile phones.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Armenia",
+      "iso2": "AM",
+      "iso3": "ARM",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 911"
+        },
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "112 or 911"
+        }
+      ],
+      "notes": "Police – 102 ; Ambulance – 103 ; Fire – 101 ; Gas emergency – 104 ; Traffic police – 177 ; Search & rescue – 108 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Aruba",
+      "iso2": "AW",
+      "iso3": "ABW",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Ascension Island",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "000",
+          "asPrinted": "000"
+        }
+      ],
+      "notes": "Mobile phones – 112 or 000 ; State Emergency Service – 132 500 ; National relay service – 106 ; Non-emergency police – 131 444 ( NSW , QLD , VIC , SA , WA , NT , TAS & ACT ); Crime Stoppers – 1800 333 000 ; Threats to national security – 1800 123 400 ; Poison control – 13 11 26 ; Lifeline – 13 11 14 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Austria",
+      "iso2": "AT",
+      "iso3": "AUT",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 133"
+        },
+        {
+          "kind": "police",
+          "number": "133",
+          "asPrinted": "112 or 133"
+        },
+        {
+          "kind": "ambulance",
+          "number": "144",
+          "asPrinted": "144"
+        },
+        {
+          "kind": "fire",
+          "number": "122",
+          "asPrinted": "122"
+        }
+      ],
+      "notes": "Gas emergency – 128 ; Mountain rescue – 140 ; Doctors – 141 ; Crisis hotline – 142 ; Support for children and teens – 147 ; Non-emergency police – 059 133 ; Deaf fax/SMS – 0800 133 133 ; Poisoning Informations Center – 01 406 43 43 . The emergency telephone number 112 will be answered by the police, but will also handle other emergency services.",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Azerbaijan",
+      "iso2": "AZ",
+      "iso3": "AZE",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 102"
+        },
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "112 or 102"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 103"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "112 or 103"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 101"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "112 or 101"
+        }
+      ],
+      "notes": "Gas Service – 104 ; Traffic police – 902 ; Electricity emergency – 199 ; Emergency – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Bahrain",
+      "iso2": "BH",
+      "iso3": "BHR",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Mobile phones – 112 , Traffic police – 199 , Coast Guard – 994 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Bangladesh",
+      "iso2": "BD",
+      "iso3": "BGD",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Anti Corruption Commission – 106 , Agricultural Information Services – 16123 , Health Services – 16263 , Dhaka WASA – 16162 , Women and Children Ministry – 109 , Legal Services – 16430 , National Information Service — 333 , IEDCR Helpline for COVID-19 – 10655",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Barbados",
+      "iso2": "BB",
+      "iso3": "BRB",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "211",
+          "asPrinted": "211"
+        },
+        {
+          "kind": "ambulance",
+          "number": "511",
+          "asPrinted": "511"
+        },
+        {
+          "kind": "fire",
+          "number": "311",
+          "asPrinted": "311"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Belarus",
+      "iso2": "BY",
+      "iso3": "BLR",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "102"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "103"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101"
+        }
+      ],
+      "notes": "Gas emergency – 104 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Belgium",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "101",
+          "asPrinted": "101 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "101 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Non-emergency number for the fire department – 1722 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Belize",
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Benin",
+      "iso2": "BJ",
+      "iso3": "BEN",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Bermuda",
+      "iso2": "BM",
+      "iso3": "BMU",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Bhutan",
+      "iso2": "BT",
+      "iso3": "BTN",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "113",
+          "asPrinted": "113"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "110",
+          "asPrinted": "110"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Bolivia",
+      "iso2": "BO",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 110 ; Ambulance – 118 ; Fire – 119 ; Civil protection – 114 ; National police – 120 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "iso2": "BA",
+      "iso3": "BIH",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "122",
+          "asPrinted": "122"
+        },
+        {
+          "kind": "ambulance",
+          "number": "124",
+          "asPrinted": "124"
+        },
+        {
+          "kind": "fire",
+          "number": "123",
+          "asPrinted": "123"
+        }
+      ],
+      "notes": "Civil protection – 121 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Botswana",
+      "iso2": "BW",
+      "iso3": "BWA",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "997",
+          "asPrinted": "997"
+        },
+        {
+          "kind": "fire",
+          "number": "998",
+          "asPrinted": "998"
+        }
+      ],
+      "notes": "Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Brazil",
+      "iso2": "BR",
+      "iso3": "BRA",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "190",
+          "asPrinted": "190"
+        },
+        {
+          "kind": "ambulance",
+          "number": "192",
+          "asPrinted": "192"
+        },
+        {
+          "kind": "fire",
+          "number": "193",
+          "asPrinted": "193"
+        }
+      ],
+      "notes": "Federal highway police – 191 ; Federal police – 194 ; Civil police – 197 ; State highway police – 198 ; Civil defense – 199 ; Municipal guard – 153 ; Human rights – 100 ; Emergency in Mercosul area – 128 . 112 and 911 redirect to 190 on mobile phones; 188 – Hotline Help.",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://www.gov.br/mcom/pt-br/noticias/2026/setembro/emergencia-voce-sabe-para-quem-ligar-quando-precisa-de-ajuda"
+        ],
+        "note": "190 Polícia Militar · 192 SAMU · 193 Bombeiros · 199 Defesa Civil · 191 Polícia Rodoviária Federal."
+      }
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "iso2": "IO",
+      "iso3": "IOT",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "British Virgin Islands",
+      "iso2": "VG",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "911 or 999"
+        }
+      ],
+      "notes": "Police – 311 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Brunei",
+      "iso2": "BN",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "993",
+          "asPrinted": "993"
+        },
+        {
+          "kind": "ambulance",
+          "number": "991",
+          "asPrinted": "991"
+        },
+        {
+          "kind": "fire",
+          "number": "995",
+          "asPrinted": "995"
+        }
+      ],
+      "notes": "Search and Rescue – 998",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Bulgaria",
+      "iso2": "BG",
+      "iso3": "BGR",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 166"
+        },
+        {
+          "kind": "police",
+          "number": "166",
+          "asPrinted": "112 or 166"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 150"
+        },
+        {
+          "kind": "ambulance",
+          "number": "150",
+          "asPrinted": "112 or 150"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 160"
+        },
+        {
+          "kind": "fire",
+          "number": "160",
+          "asPrinted": "112 or 160"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Burkina Faso",
+      "iso2": "BF",
+      "iso3": "BFA",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Burundi",
+      "iso2": "BI",
+      "iso3": "BDI",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Cambodia",
+      "iso2": "KH",
+      "iso3": "KHM",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "119",
+          "asPrinted": "119"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "Child helpline – 1280",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Cameroon",
+      "iso2": "CM",
+      "iso3": "CMR",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 117 ; Ambulance – 119 ; Fire – 118 ; Electricity emergency – 8010 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Suicide hotline – 988 Nonemergency social services - 211. Municipal services – 311 (metros only). 112 may redirect to 911 on certain mobile phones.",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://crtc.gc.ca/eng/phone/911/can.htm"
+        ],
+        "note": "911 is the national emergency number; Nunavut has no 911 line and uses the local RCMP number."
+      }
+    },
+    {
+      "name": "Cape Verde",
+      "iso2": "CV",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "132",
+          "asPrinted": "132"
+        },
+        {
+          "kind": "ambulance",
+          "number": "130",
+          "asPrinted": "130"
+        },
+        {
+          "kind": "fire",
+          "number": "131",
+          "asPrinted": "131"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Caribbean Netherlands",
+      "iso2": "BQ",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Cayman Islands",
+      "iso2": "KY",
+      "iso3": "CYM",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Central African Republic",
+      "iso2": "CF",
+      "iso3": "CAF",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "1220",
+          "asPrinted": "1220"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Chad",
+      "iso2": "TD",
+      "iso3": "TCD",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "2251-4242 Ambulance – 2251-1237 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Chile",
+      "iso2": "CL",
+      "iso3": "CHL",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "133",
+          "asPrinted": "133"
+        },
+        {
+          "kind": "ambulance",
+          "number": "131",
+          "asPrinted": "131"
+        },
+        {
+          "kind": "fire",
+          "number": "132",
+          "asPrinted": "132"
+        }
+      ],
+      "notes": "Useful mnemonic is ABC123 : A mbulancia (Ambulance) – 13 1 , B omberos (Fire) – 13 2 , C arabineros (Police) – 13 3 . 911 and 112 redirect to 133 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Christmas Island",
+      "iso2": "CX",
+      "iso3": "CXR",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "000",
+          "asPrinted": "000"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Clipperton Island",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Cocos (Keeling) Islands",
+      "iso2": "CC",
+      "iso3": "CCK",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "000",
+          "asPrinted": "000"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Colombia",
+      "iso2": "CO",
+      "iso3": "COL",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "125",
+          "asPrinted": "125"
+        },
+        {
+          "kind": "fire",
+          "number": "119",
+          "asPrinted": "119"
+        }
+      ],
+      "notes": "General emergency - 123; Anti-kidnapping and extortion hotline – 165 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Comoros",
+      "iso2": "KM",
+      "iso3": "COM",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "772-03-73 Ambulance – 773-26-04 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Cook Islands",
+      "iso2": "CK",
+      "iso3": "COK",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Costa Rica",
+      "iso2": "CR",
+      "iso3": "CRI",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Croatia",
+      "iso2": "HR",
+      "iso3": "HRV",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 192"
+        },
+        {
+          "kind": "police",
+          "number": "192",
+          "asPrinted": "112 or 192"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 194"
+        },
+        {
+          "kind": "ambulance",
+          "number": "194",
+          "asPrinted": "112 or 194"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 193"
+        },
+        {
+          "kind": "fire",
+          "number": "193",
+          "asPrinted": "112 or 193"
+        }
+      ],
+      "notes": "Search and rescue at sea – 112 or 195 ; Road help – 1987 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Cuba",
+      "iso2": "CU",
+      "iso3": "CUB",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "106",
+          "asPrinted": "106"
+        },
+        {
+          "kind": "ambulance",
+          "number": "104",
+          "asPrinted": "104"
+        },
+        {
+          "kind": "fire",
+          "number": "105",
+          "asPrinted": "105"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Curacao",
+      "iso2": "CW",
+      "iso3": "CUW",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        },
+        {
+          "kind": "fire",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "910 and 912 Calls to 112 forward to 911. Please consult the current list for Emergency Services",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Cyprus",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 199"
+        },
+        {
+          "kind": "police",
+          "number": "199",
+          "asPrinted": "112 or 199"
+        }
+      ],
+      "notes": "Air/sea rescue – 1441 ; Anti-drug support – 1410 or 1498 ; Poison control – 1401 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Czech Republic",
+      "iso2": "CZ",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 158"
+        },
+        {
+          "kind": "police",
+          "number": "158",
+          "asPrinted": "112 or 158"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 155"
+        },
+        {
+          "kind": "ambulance",
+          "number": "155",
+          "asPrinted": "112 or 155"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 150"
+        },
+        {
+          "kind": "fire",
+          "number": "150",
+          "asPrinted": "112 or 150"
+        }
+      ],
+      "notes": "Municipal police – 156 ; Mountain rescue – 1210 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Democratic People's Republic of Korea",
+      "iso2": "KP",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "ambulance",
+          "number": "110",
+          "asPrinted": "110 or 8119"
+        },
+        {
+          "kind": "ambulance",
+          "number": "8119",
+          "asPrinted": "110 or 8119"
+        }
+      ],
+      "notes": "local numbers only",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Democratic Republic of Congo",
+      "iso2": "CD",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Denmark",
+      "iso2": "DK",
+      "iso3": "DNK",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Non-emergency police – 114 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 is the single emergency number; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Djibouti",
+      "iso2": "DJ",
+      "iso3": "DJI",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "19",
+          "asPrinted": "19"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Dominica",
+      "iso2": "DM",
+      "iso3": "DMA",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Dominican Republic",
+      "iso2": "DO",
+      "iso3": "DOM",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "112 redirects to 911 on mobile phones.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "East Timor",
+      "iso2": "TL",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Ecuador",
+      "iso2": "EC",
+      "iso3": "ECU",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 101 ; Ambulance – 131 ; Fire – 102 ; Emergency in Guayaquil – 112 ; Traffic police in Guayaquil – 103 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 122"
+        },
+        {
+          "kind": "police",
+          "number": "122",
+          "asPrinted": "112 or 122"
+        },
+        {
+          "kind": "ambulance",
+          "number": "123",
+          "asPrinted": "123"
+        },
+        {
+          "kind": "fire",
+          "number": "180",
+          "asPrinted": "180"
+        }
+      ],
+      "notes": "Tourist police – 126 ; Traffic police – 128 ; Electricity emergency – 121 ; Gas emergency – 129 ; Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "El Salvador",
+      "iso2": "SV",
+      "iso3": "SLV",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        },
+        {
+          "kind": "ambulance",
+          "number": "132",
+          "asPrinted": "132"
+        },
+        {
+          "kind": "fire",
+          "number": "913",
+          "asPrinted": "913"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Equatorial Guinea",
+      "iso2": "GQ",
+      "iso3": "GNQ",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "114",
+          "asPrinted": "114"
+        },
+        {
+          "kind": "ambulance",
+          "number": "115",
+          "asPrinted": "115"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Traffic police – 116 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Eritrea",
+      "iso2": "ER",
+      "iso3": "ERI",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "113",
+          "asPrinted": "113"
+        },
+        {
+          "kind": "ambulance",
+          "number": "114",
+          "asPrinted": "114"
+        },
+        {
+          "kind": "fire",
+          "number": "116",
+          "asPrinted": "116"
+        }
+      ],
+      "notes": "Emergency call – 112 ; Traffic police – 115 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Estonia",
+      "iso2": "EE",
+      "iso3": "EST",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 is the single emergency number; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Eswatini",
+      "iso2": "SZ",
+      "iso3": "SWZ",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "977",
+          "asPrinted": "977"
+        },
+        {
+          "kind": "fire",
+          "number": "933",
+          "asPrinted": "933"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Ethiopia",
+      "iso2": "ET",
+      "iso3": "ETH",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 991 ; Ambulance – 907 ; Fire – 939 ; Traffic police – 945 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Falkland Islands",
+      "iso2": "FK",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Faroe Islands",
+      "iso2": "FO",
+      "iso3": "FRO",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Non-emergency police – 114 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Fiji",
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 917 ; Fire – 910 ; Crime Stoppers – 919 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Finland",
+      "iso2": "FI",
+      "iso3": "FIN",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "+358 9 2297 0908 from abroad; Maritime rescue – 02 94 1000 ; Poison Control – 0800 147 111 ; Medical Helpline – 116 117 (except in Åland ); Report lost or stolen credit card – 020 333 (for most Finnish banks)",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 is the single emergency number; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "France",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 15"
+        },
+        {
+          "kind": "ambulance",
+          "number": "15",
+          "asPrinted": "112 or 15"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 18"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "112 or 18"
+        }
+      ],
+      "notes": "Deaf FAX/SMS – 114 ; Hotline for beaten children – 119 ; Missing children – 116 000 ; Maritime rescue – 196 . in 80% of departments 112 will redirect to fire and rescue service in the rest of cases 112 will be handled either by a common platform or by ambulance (SAMU)",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112",
+          "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_en.htm"
+        ],
+        "note": "112 reaches police, fire and ambulance; 15 ambulance, 17 police, 18 fire and 114 for the deaf remain in use; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "French Guiana",
+      "iso2": "GF",
+      "iso3": "GUF",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "French Polynesia",
+      "iso2": "PF",
+      "iso3": "PYF",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Gabon",
+      "iso2": "GA",
+      "iso3": "GAB",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "1730",
+          "asPrinted": "1730"
+        },
+        {
+          "kind": "ambulance",
+          "number": "1300",
+          "asPrinted": "1300"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Gambia",
+      "iso2": "GM",
+      "iso3": "GMB",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "116",
+          "asPrinted": "116"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "Police – 112 ; Electricity emergency – 124 ; Water emergency – 125 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Georgia",
+      "iso2": "GE",
+      "iso3": "GEO",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Traditionally 110 for the police and 112 for the fire brigade and rescue service. Due to EU Directive 112 works also for the police; 911 redirects to 112 on telephones used in USAFE bases. Rescue service additionally (outdating) 19222 . Non-emergency medical on-call duty: 116 117 . Debit and credit card locking call 116 116 . Military police: 0800 190 9999 . Federal (incl. railway) police: 0800 6 888 000 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; national numbers remain in use beside it; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Ghana",
+      "iso2": "GH",
+      "iso3": "GHA",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 191 ; Ambulance – 193 ; Fire – 192 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Gibraltar",
+      "iso2": "GI",
+      "iso3": "GIB",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "199",
+          "asPrinted": "199 or 112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "199 or 112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "199 or 112 or 999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "190",
+          "asPrinted": "190 or 112 or 999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "190 or 112 or 999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "999",
+          "asPrinted": "190 or 112 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Greece",
+      "iso2": "GR",
+      "iso3": "GRC",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "100",
+          "asPrinted": "100 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "100 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "166",
+          "asPrinted": "166 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "166 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "199",
+          "asPrinted": "199 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "199 or 112"
+        }
+      ],
+      "notes": "European emergency service line – 112 ; Coast guard – 108 ; National Child Protection Helpline – 1056 ; European Hotline for Missing Children – 116000 ; EU Helpline for Children and Teenagers – 116111",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Greenland",
+      "iso2": "GL",
+      "iso3": "GRL",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Mobile phones only. From landline phones dial the local police station, hospital or fire brigade.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Grenada",
+      "iso2": "GD",
+      "iso3": "GRD",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Guadeloupe",
+      "iso2": "GP",
+      "iso3": "GLP",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Guam",
+      "iso2": "GU",
+      "iso3": "GUM",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Guatemala",
+      "iso2": "GT",
+      "iso3": "GTM",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        }
+      ],
+      "notes": "122 CBV (national) 123 CBM (municipal local only) 1554 ASOBOMBD (municipalities associations, national) Red Cross – 125 limited coverage; Conred – 119 Disaster relief (national).",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Guernsey",
+      "iso2": "GG",
+      "iso3": "GGY",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Guinea",
+      "iso2": "GN",
+      "iso3": "GIN",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "18",
+          "asPrinted": "18"
+        },
+        {
+          "kind": "fire",
+          "number": "442020",
+          "asPrinted": "442-020"
+        }
+      ],
+      "notes": "Maritime Emergency Service – 19 ; Gendarmerie – 118 ; National Gendarmerie – 122",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Guinea-Bissau",
+      "iso2": "GW",
+      "iso3": "GNB",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 117 ; Ambulance – 119 ; Fire – 118 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Guyana",
+      "iso2": "GY",
+      "iso3": "GUY",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        },
+        {
+          "kind": "ambulance",
+          "number": "913",
+          "asPrinted": "913"
+        },
+        {
+          "kind": "fire",
+          "number": "912",
+          "asPrinted": "912"
+        }
+      ],
+      "notes": "Childcare Protection Agency – 227-0979 ; Human Trafficking – 227-4083, 623-5030 ; Domestic Violence – 914.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Haiti",
+      "iso2": "HT",
+      "iso3": "HTI",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "114",
+          "asPrinted": "114"
+        },
+        {
+          "kind": "ambulance",
+          "number": "116",
+          "asPrinted": "116"
+        },
+        {
+          "kind": "fire",
+          "number": "115",
+          "asPrinted": "115"
+        }
+      ],
+      "notes": "Police – 122 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Honduras",
+      "iso2": "HN",
+      "iso3": "HND",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        },
+        {
+          "kind": "ambulance",
+          "number": "195",
+          "asPrinted": "195"
+        },
+        {
+          "kind": "fire",
+          "number": "198",
+          "asPrinted": "198"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Hong Kong",
+      "iso2": "HK",
+      "iso3": "HKG",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Mobile phones – 911 or 112 (Automatically redirects to 999 ).",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Hungary",
+      "iso2": "HU",
+      "iso3": "HUN",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 107"
+        },
+        {
+          "kind": "police",
+          "number": "107",
+          "asPrinted": "112 or 107"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 104"
+        },
+        {
+          "kind": "ambulance",
+          "number": "104",
+          "asPrinted": "112 or 104"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 105"
+        },
+        {
+          "kind": "fire",
+          "number": "105",
+          "asPrinted": "112 or 105"
+        }
+      ],
+      "notes": "Water emergency – 1817 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Iceland",
+      "iso2": "IS",
+      "iso3": "ISL",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Non-emergency police Reykjavík area – 444 10 00 ; 911 redirects to 112 on mobile phones; +354 570 2112 from abroad.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "India",
+      "iso2": "IN",
+      "iso3": "IND",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "{{cite news|url=https://www.dnaindia.com/india/report-govt-launches-181-helpline-number-for-women-in-all-states-1791037|title=Govt launches '181' helpline number for women in all states|date=21 Jan 2013|work=Daily News and Analysis, India|agency=Essel Group|last1=PTI|first1=DNA|accessdate=21 July 2016|archive-date=18 November 2018|archive-url=https://web.archive.org/web/20181118170129/https://www.dnaindia.com/india/report-govt-launches-181-helpline-number-for-women-in-all-states-1791037|url-status=live}}</ref>\\n\"}},\"i\":0}}]}\"> Gas leakage – 1906 Tourist Helpline – 1363 Child Helpline – 1098 Disaster management – 104 Women Helpline – 181 Police – 100 Ambulance – 108 Fire brigade – 101",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://www.mha.gov.in/emergency-response-support-system-erss",
+          "https://112.gov.in/"
+        ],
+        "note": "112 is the single number for police, fire and health through ERSS; 102 ambulance and 1098 Childline also operate."
+      }
+    },
+    {
+      "name": "Indonesia",
+      "iso2": "ID",
+      "iso3": "IDN",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 110 ; Ambulance – 118 or 119 ; Fire – 113 or 1131 ; Search & rescue – 115 ; Natural disasters – 129 ; Electricity emergency – 123 ; Mental health – 1-500-454 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Iran",
+      "iso2": "IR",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "ambulance",
+          "number": "115",
+          "asPrinted": "115"
+        },
+        {
+          "kind": "fire",
+          "number": "125",
+          "asPrinted": "125"
+        }
+      ],
+      "notes": "General emergencies is also 110 . Social Emergency – 123 ; Roads Traffic Information Center – 141 ; Iranian Red Crescent – 112 (non-mobile phones). 112 and 911 redirect to 110 on mobile phones.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Iraq",
+      "iso2": "IQ",
+      "iso3": "IRQ",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 911"
+        },
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "112 or 911"
+        }
+      ],
+      "notes": "Police – 104 ; Ambulance – 122 ; Fire – 115 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Ireland",
+      "iso2": "IE",
+      "iso3": "IRL",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "SMS messages can be sent to 112 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 and 999 both reach every service; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Isle of Man",
+      "iso2": "IM",
+      "iso3": "IMN",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Israel",
+      "iso2": "IL",
+      "iso3": "ISR",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "100",
+          "asPrinted": "100"
+        },
+        {
+          "kind": "ambulance",
+          "number": "101",
+          "asPrinted": "101"
+        },
+        {
+          "kind": "fire",
+          "number": "102",
+          "asPrinted": "102"
+        }
+      ],
+      "notes": "Israel Electric Corporation – 103 ; Home Front Command – 104 ; Online child abuse hotline – 105 ; Non-emergency municipal hazards – 106 ; Non-emergency police inquiries – 110 ; Mobile phones – 112 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://www.gov.il/en/pages/emergency_inforamation"
+        ],
+        "note": "100 police · 101 Magen David Adom · 102 fire and rescue · 104 Home Front Command."
+      }
+    },
+    {
+      "name": "Italy",
+      "iso2": "IT",
+      "iso3": "ITA",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "The 112 was originally the national emergency number of the Carabinieri ; it is now the European single emergency number; NUE 112 is operational throughout Italy (except Veneto and Campania ). In areas where the NUE is operational, calls to the traditional emergency numbers 113 ( Police ), 115 ( Fire ), 118 ( Ambulance ) are routed to the 112 emergency response centre. Other numbers: Child abuse – 114 ; Financial Gendarmerie – 117 ; Forest service – 1515 ; Anti-violence and anti-stalking service – 1522 ; Environmental emergency – 1525 ; Coast guard – 1530 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 113, 115 and 118 remain in use; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Ivory Coast",
+      "iso2": "CI",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110 or 111 or 170"
+        },
+        {
+          "kind": "police",
+          "number": "111",
+          "asPrinted": "110 or 111 or 170"
+        },
+        {
+          "kind": "police",
+          "number": "170",
+          "asPrinted": "110 or 111 or 170"
+        },
+        {
+          "kind": "ambulance",
+          "number": "185",
+          "asPrinted": "185"
+        },
+        {
+          "kind": "fire",
+          "number": "180",
+          "asPrinted": "180"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Jamaica",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "119",
+          "asPrinted": "119"
+        },
+        {
+          "kind": "ambulance",
+          "number": "110",
+          "asPrinted": "110"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "ambulance",
+          "number": "119",
+          "asPrinted": "119"
+        }
+      ],
+      "notes": "Coast guard – 118 ; Information about emergencies – #7119 free call; Information about emergencies – #9110 pay call; Roadside assistance – #8139 . 112 and 911 redirect to 110 on mobile phones and telephones that are present at all United States military installations .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Jersey",
+      "iso2": "JE",
+      "iso3": "JEY",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Jordan",
+      "iso2": "JO",
+      "iso3": "JOR",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Kazakhstan",
+      "iso2": "KZ",
+      "iso3": "KAZ",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 102 ; Ambulance – 103 ; Fire – 101 ; Gas leaks – 104 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Kenya",
+      "iso2": "KE",
+      "iso3": "KEN",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999 or 911"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999 or 911"
+        },
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "112 or 999 or 911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Kiribati",
+      "iso2": "KI",
+      "iso3": "KIR",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "100",
+          "asPrinted": "100 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "100 or 999"
+        }
+      ],
+      "notes": "Police – 192 ; Ambulance – 194 and 195 ; Fire – 193 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Kosovo",
+      "iso2": "XK",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "192",
+          "asPrinted": "192"
+        },
+        {
+          "kind": "ambulance",
+          "number": "194",
+          "asPrinted": "194"
+        },
+        {
+          "kind": "fire",
+          "number": "193",
+          "asPrinted": "193"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Kuwait",
+      "iso2": "KW",
+      "iso3": "KWT",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Kyrgyzstan",
+      "iso2": "KG",
+      "iso3": "KGZ",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Laos",
+      "iso2": "LA",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "191",
+          "asPrinted": "191"
+        },
+        {
+          "kind": "ambulance",
+          "number": "195",
+          "asPrinted": "195"
+        },
+        {
+          "kind": "fire",
+          "number": "190",
+          "asPrinted": "190"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Latvia",
+      "iso2": "LV",
+      "iso3": "LVA",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 110 ; Ambulance – 113 ; Gas emergency – 114 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Lebanon",
+      "iso2": "LB",
+      "iso3": "LBN",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "999 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "140",
+          "asPrinted": "140"
+        },
+        {
+          "kind": "fire",
+          "number": "175",
+          "asPrinted": "175"
+        }
+      ],
+      "notes": "Police – 160 ; Civil defense – 125 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Lesotho",
+      "iso2": "LS",
+      "iso3": "LSO",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "123",
+          "asPrinted": "123"
+        },
+        {
+          "kind": "ambulance",
+          "number": "121",
+          "asPrinted": "121"
+        },
+        {
+          "kind": "fire",
+          "number": "122",
+          "asPrinted": "122"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Liberia",
+      "iso2": "LR",
+      "iso3": "LBR",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Libya",
+      "iso2": "LY",
+      "iso3": "LBY",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "1515",
+          "asPrinted": "1515"
+        }
+      ],
+      "notes": "Ambulance – 193 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Liechtenstein",
+      "iso2": "LI",
+      "iso3": "LIE",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "144",
+          "asPrinted": "144"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Lithuania",
+      "iso2": "LT",
+      "iso3": "LTU",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 022 ; Ambulance – 033 ; Fire – 011 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Luxembourg",
+      "iso2": "LU",
+      "iso3": "LUX",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 113 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Macau",
+      "iso2": "MO",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "From mobile phones – 110 or 112 (all redirects to 999 ); Judiciary Police – 993",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Madagascar",
+      "iso2": "MG",
+      "iso3": "MDG",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "124",
+          "asPrinted": "124"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "Traffic police – 3600 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Malawi",
+      "iso2": "MW",
+      "iso3": "MWI",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "997",
+          "asPrinted": "997"
+        },
+        {
+          "kind": "ambulance",
+          "number": "998",
+          "asPrinted": "998"
+        },
+        {
+          "kind": "fire",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Police – 990 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Malaysia",
+      "iso2": "MY",
+      "iso3": "MYS",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "From mobile phones – 112",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Maldives",
+      "iso2": "MV",
+      "iso3": "MDV",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 119 ; Ambulance – 100 ; Fire – 118; Coastguard – 191; For Natural Disasters – 115 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Mali",
+      "iso2": "ML",
+      "iso3": "MLI",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "15",
+          "asPrinted": "15"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "Ambulance – 112 , Fire – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Malta",
+      "iso2": "MT",
+      "iso3": "MLT",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 is the single emergency number; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Marshall Islands",
+      "iso2": "MH",
+      "iso3": "MHL",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Martinique",
+      "iso2": "MQ",
+      "iso3": "MTQ",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Mauritania",
+      "iso2": "MR",
+      "iso3": "MRT",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "101",
+          "asPrinted": "101"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "Gendarmerie – 116 ; Traffic police – 119 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Mauritius",
+      "iso2": "MU",
+      "iso3": "MUS",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "114",
+          "asPrinted": "114"
+        },
+        {
+          "kind": "fire",
+          "number": "115",
+          "asPrinted": "115"
+        }
+      ],
+      "notes": "Police – 999 ; Fire – 995 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Mayotte",
+      "iso2": "YT",
+      "iso3": "MYT",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Mexico",
+      "iso2": "MX",
+      "iso3": "MEX",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Emergency – 911 ; Anonymous complaint – 089 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Micronesia",
+      "iso2": "FM",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Moldova",
+      "iso2": "MD",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Monaco",
+      "iso2": "MC",
+      "iso3": "MCO",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 18"
+        },
+        {
+          "kind": "ambulance",
+          "number": "18",
+          "asPrinted": "112 or 18"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 18"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "112 or 18"
+        }
+      ],
+      "notes": "112 and 18 redirects to fire and rescue service which can also handle ambulance service",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Mongolia",
+      "iso2": "MN",
+      "iso3": "MNG",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "105",
+          "asPrinted": "105"
+        }
+      ],
+      "notes": "Police – 102 ; Ambulance – 103 ; Fire – 101 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Montenegro",
+      "iso2": "ME",
+      "iso3": "MNE",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "122",
+          "asPrinted": "122 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "122 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "124",
+          "asPrinted": "124 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "124 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "123",
+          "asPrinted": "123 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "123 or 112"
+        }
+      ],
+      "notes": "Emergency at sea: 129",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Montserrat",
+      "iso2": "MS",
+      "iso3": "MSR",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "911 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Morocco",
+      "iso2": "MA",
+      "iso3": "MAR",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "19",
+          "asPrinted": "19"
+        },
+        {
+          "kind": "ambulance",
+          "number": "15",
+          "asPrinted": "15"
+        }
+      ],
+      "notes": "Royal gendarmerie – 177 ; Drugs & alcohol service – 113 ; Racial discrimination hotline – 114 ; Non-emergency disturbances – 110 ; General information – 160 ; National Freeway call center – 5050 ; Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Mozambique",
+      "iso2": "MZ",
+      "iso3": "MOZ",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "119",
+          "asPrinted": "119"
+        },
+        {
+          "kind": "ambulance",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "fire",
+          "number": "198",
+          "asPrinted": "198"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Myanmar",
+      "iso2": "MM",
+      "iso3": "MMR",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Police – 199 ; Ambulance – 192 ; Fire – 191 (can also call for Natural disasters) Highway police – 1880 ; Relief – 067-340-4222 (Ministry hotline); International hotline – 122 ; COVID-19 hotline – 2019 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Namibia",
+      "iso2": "NA",
+      "iso3": "NAM",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "10111",
+          "asPrinted": "10 111"
+        }
+      ],
+      "notes": "depends on town/city",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Nauru",
+      "iso2": "NR",
+      "iso3": "NRU",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "ambulance",
+          "number": "111",
+          "asPrinted": "111"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Nepal",
+      "iso2": "NP",
+      "iso3": "NPL",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "100",
+          "asPrinted": "100"
+        },
+        {
+          "kind": "ambulance",
+          "number": "102",
+          "asPrinted": "102"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101"
+        }
+      ],
+      "notes": "Traffic police – 103 ; From mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Netherlands",
+      "iso2": "NL",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Text phone – 0800 81 12 ; Non-emergency police – 0900 88 44 or 0343 578 844 ; Non-emergency police (text phone) – 0900 18 44 ; Suicide prevention – 0800-0113 ; Animal emergency – 144 ; Child abuse – 0900 123 12 30 ; Anti-bullying hotline – 0800 90 50 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 is the single emergency number; 0900-8844 is the non-emergency police line; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "New Caledonia",
+      "iso2": "NC",
+      "iso3": "NCL",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "111",
+          "asPrinted": "111"
+        }
+      ],
+      "notes": "SMS messages can be sent to 111 from registered mobile phones. Traffic – *555 (mobile phones only). 112 and 911 redirect to 111 on mobile phones. Dialing 000 and 999 plays a pre-recorded message advising the caller to call 111 . Crime Stoppers – 0800 555 111 . Police non-emergency – 105 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Nicaragua",
+      "iso2": "NI",
+      "iso3": "NIC",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "118",
+          "asPrinted": "118"
+        },
+        {
+          "kind": "ambulance",
+          "number": "128",
+          "asPrinted": "128"
+        },
+        {
+          "kind": "fire",
+          "number": "115",
+          "asPrinted": "115"
+        }
+      ],
+      "notes": "Fire – 911 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Niger",
+      "iso2": "NE",
+      "iso3": "NER",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "15",
+          "asPrinted": "15"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Nigeria",
+      "iso2": "NG",
+      "iso3": "NGA",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Niue",
+      "iso2": "NU",
+      "iso3": "NIU",
+      "region": "Oceania",
+      "services": [],
+      "notes": "(+683) 4333 (+683) 4202 (+683) 4133",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "North Macedonia",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "192",
+          "asPrinted": "192 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "192 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "194",
+          "asPrinted": "194 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "194 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "193",
+          "asPrinted": "193 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "193 or 112"
+        }
+      ],
+      "notes": "Police – 192 ; Ambulance – 194 ; Fire – 193 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Northern Cyprus",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "155",
+          "asPrinted": "155"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "199",
+          "asPrinted": "199"
+        }
+      ],
+      "notes": "Forest Fire – 177 ; Coast Guard – 158 ; Civil Defense – 101 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Northern Mariana Islands",
+      "iso2": "MP",
+      "iso3": "MNP",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Norway",
+      "iso2": "NO",
+      "iso3": "NOR",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "113",
+          "asPrinted": "113"
+        },
+        {
+          "kind": "fire",
+          "number": "110",
+          "asPrinted": "110"
+        }
+      ],
+      "notes": "Emergency at sea: 120 ; non-emergency police: 02 800 ; child abuse and family violence: 116 111 ; text phone: 1412 ; nearest health care outside office hours: 116 117 ; 911 redirects to 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Oman",
+      "iso2": "OM",
+      "iso3": "OMN",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "9999",
+          "asPrinted": "9999"
+        }
+      ],
+      "notes": "From mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Pakistan",
+      "iso2": "PK",
+      "iso3": "PAK",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "15",
+          "asPrinted": "15"
+        },
+        {
+          "kind": "fire",
+          "number": "16",
+          "asPrinted": "16"
+        }
+      ],
+      "notes": "115 and 1122 Ambulance – 1122 ; Traffic police – 1915 ; Mobile phones – 112 ; Punjab Women's toll free helpline – 1043 ; Tourist police – 1422; National Highways & Motorway Police – 130; Child Protection & Welfare Bureau – 1121 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Palau",
+      "iso2": "PW",
+      "iso3": "PLW",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Palestine",
+      "iso2": "PS",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "100",
+          "asPrinted": "100"
+        },
+        {
+          "kind": "ambulance",
+          "number": "101",
+          "asPrinted": "101"
+        },
+        {
+          "kind": "fire",
+          "number": "102",
+          "asPrinted": "102"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Panama",
+      "iso2": "PA",
+      "iso3": "PAN",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 104 ; Fire – 103 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Papua New Guinea",
+      "iso2": "PG",
+      "iso3": "PNG",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "111",
+          "asPrinted": "111"
+        },
+        {
+          "kind": "fire",
+          "number": "110",
+          "asPrinted": "110"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Paraguay",
+      "iso2": "PY",
+      "iso3": "PRY",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 912 ; Ambulance – 141 ; Fire – 132 .; Rescue – 131",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "People's Republic of China",
+      "iso2": "CN",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "ambulance",
+          "number": "120",
+          "asPrinted": "120"
+        },
+        {
+          "kind": "fire",
+          "number": "119",
+          "asPrinted": "119"
+        }
+      ],
+      "notes": "Traffic accident reports – 122 ; Coast guard – 95110",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://english.beijing.gov.cn/travellinginbeijing/quickguideontravelservices/traveltips/202108/t20210811_2466839.html",
+          "https://english.shanghai.gov.cn/en-Individuals-DailyLife-Publicservicehotlines/20260813/98b41f0e71bb4adf93e3992313a1417c.html"
+        ],
+        "note": "110 police · 119 fire · 120 medical · 122 traffic police."
+      }
+    },
+    {
+      "name": "Peru",
+      "iso2": "PE",
+      "iso3": "PER",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 105 ; Ambulance (SAMU) – 106 ; Fire – 116 ; Civil defense – 115 ; Domestic violence – 100 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Philippines",
+      "iso2": "PH",
+      "iso3": "PHL",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Child abuse ( Bantay Bata ) – 163 ; Human trafficking – 1343 ; From mobile phones – 112",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "997",
+          "asPrinted": "997 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "997 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "999",
+          "asPrinted": "999 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "999 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "998",
+          "asPrinted": "998 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "998 or 112"
+        }
+      ],
+      "notes": "Road help – 981 , Elevator emergency – 982 , Veterinary emergency – 983 , Rescue on lakes and rivers – 984 or +48 601 100 100 , Sea and mountain rescue – 985 or +48 601 100 300 , Municipal police (where operating) – 986 , Crisis Management Centre (focus depends on voivodeship) – 987 , Electricity emergency – 991 , Gas emergency – 992 , Heat engineering emergency – 993 , Water emergency – 994 , Child alert (operated by Police) – 995 , Counterterrorism emergency – 996 , Missing children (EU hotline) – 116 000 Warsaw additionally maintains some local emergency numbers. 911 redirects to 112 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Portugal",
+      "iso2": "PT",
+      "iso3": "PRT",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Forest fire – 117 ; Social emergency – 144 . 911 redirects to 112 on telephones located at Lajes Air Station .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Puerto Rico",
+      "iso2": "PR",
+      "iso3": "PRI",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Qatar",
+      "iso2": "QA",
+      "iso3": "QAT",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Republic of China",
+      "iso2": "TW",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "ambulance",
+          "number": "119",
+          "asPrinted": "119"
+        }
+      ],
+      "notes": "112 on mobile phones – after call is connected 0 redirects 110 and 9 redirects 119; Domestic violence – 113 ; Coast guard – 118",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Republic of Congo",
+      "iso2": "CG",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Republic of Korea",
+      "iso2": "KR",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "119",
+          "asPrinted": "119"
+        }
+      ],
+      "notes": "Non Emergency – 110 ; National security – 111 ; Reporting spies – 113 ; Narcotics Report – 127 ; Lost and Found Center – 182 ; Travel Hotline – 1330 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Réunion",
+      "iso2": "RE",
+      "iso3": "REU",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "911 redirects to 112",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 is the single emergency number; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Russia",
+      "iso2": "RU",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "102 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "102 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "103 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "103 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101 or 112"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "101 or 112"
+        }
+      ],
+      "notes": "Gas emergency – 104 ; 112 came into effect (for any emergency) in 2013",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Rwanda",
+      "iso2": "RW",
+      "iso3": "RWA",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "912",
+          "asPrinted": "912"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Traffic police – 113 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saint Barthélemy",
+      "iso2": "BL",
+      "iso3": "BLM",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saint Helena",
+      "iso2": "SH",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "iso2": "KN",
+      "iso3": "KNA",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saint Lucia",
+      "iso2": "LC",
+      "iso3": "LCA",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "911 or 999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saint Martin",
+      "iso2": "MF",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "15",
+          "asPrinted": "15"
+        },
+        {
+          "kind": "fire",
+          "number": "18",
+          "asPrinted": "18"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saint Pierre and Miquelon",
+      "iso2": "PM",
+      "iso3": "SPM",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 17 ; Ambulance – 15 ; Fire – 18 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "iso2": "VC",
+      "iso3": "VCT",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999 or 911 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "999 or 911 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "999 or 911 or 112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Samoa",
+      "iso2": "WS",
+      "iso3": "WSM",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Police – 995 ; Ambulance – 996 ; Fire – 994 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "San Marino",
+      "iso2": "SM",
+      "iso3": "SMR",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 113"
+        },
+        {
+          "kind": "police",
+          "number": "113",
+          "asPrinted": "112 or 113"
+        },
+        {
+          "kind": "ambulance",
+          "number": "118",
+          "asPrinted": "118"
+        },
+        {
+          "kind": "fire",
+          "number": "115",
+          "asPrinted": "115"
+        }
+      ],
+      "notes": "112 , 113 and 115 reach the Interforce Operations Centre.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Sao Tome and Principe",
+      "iso2": "ST",
+      "iso3": "STP",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Saudi Arabia",
+      "iso2": "SA",
+      "iso3": "SAU",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 999 ; Ambulance – 997 ; Fire – 998 ; Traffic police – 993 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Senegal",
+      "iso2": "SN",
+      "iso3": "SEN",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "17",
+          "asPrinted": "17"
+        },
+        {
+          "kind": "ambulance",
+          "number": "18",
+          "asPrinted": "18"
+        },
+        {
+          "kind": "fire",
+          "number": "1515",
+          "asPrinted": "1515"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Serbia",
+      "iso2": "RS",
+      "iso3": "SRB",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "192",
+          "asPrinted": "192 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "192 or 112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "194",
+          "asPrinted": "194"
+        },
+        {
+          "kind": "fire",
+          "number": "193",
+          "asPrinted": "193"
+        }
+      ],
+      "notes": "Civil protection – 1985 ; 112 redirects to 192 . It is possible to dial 112 and get direct connection with the emergency services by pressing 1 for police, 2 for ambulance and 3 for fire on Vip operator mobile phones.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Seychelles",
+      "iso2": "SC",
+      "iso3": "SYC",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "112 or 999"
+        }
+      ],
+      "notes": "Police – 133 ; Ambulance – 151 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Sierra Leone",
+      "iso2": "SL",
+      "iso3": "SLE",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "019",
+          "asPrinted": "019"
+        },
+        {
+          "kind": "ambulance",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "995",
+          "asPrinted": "995"
+        }
+      ],
+      "notes": "Mobile phones – 112 or 911 ; Non-emergency ambulance – 1777 ; Police hotline – 1800 255 0000 ; Traffic police – 6547 0000 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Sint Maarten",
+      "iso2": "SX",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        },
+        {
+          "kind": "ambulance",
+          "number": "912",
+          "asPrinted": "912"
+        },
+        {
+          "kind": "fire",
+          "number": "919",
+          "asPrinted": "919"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Slovakia",
+      "iso2": "SK",
+      "iso3": "SVK",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 158"
+        },
+        {
+          "kind": "police",
+          "number": "158",
+          "asPrinted": "112 or 158"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 155"
+        },
+        {
+          "kind": "ambulance",
+          "number": "155",
+          "asPrinted": "112 or 155"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112 or 150"
+        },
+        {
+          "kind": "fire",
+          "number": "150",
+          "asPrinted": "112 or 150"
+        }
+      ],
+      "notes": "Municipal police – 159 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Slovenia",
+      "iso2": "SI",
+      "iso3": "SVN",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "113",
+          "asPrinted": "113"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Road help – 1987 ; Emergency at sea – 080 18 00 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Solomon Islands",
+      "iso2": "SB",
+      "iso3": "SLB",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911 or 999"
+        },
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "911 or 999"
+        }
+      ],
+      "notes": "Police – 999 ; Ambulance – 111 ; Fire – 988 . In cities, local numbers exist which connect more quickly than either 911 or 999 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Somalia",
+      "iso2": "SO",
+      "iso3": "SOM",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "888",
+          "asPrinted": "888"
+        },
+        {
+          "kind": "ambulance",
+          "number": "999",
+          "asPrinted": "999"
+        },
+        {
+          "kind": "fire",
+          "number": "555",
+          "asPrinted": "555"
+        }
+      ],
+      "notes": "Traffic police – 777 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "South Africa",
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "10111",
+          "asPrinted": "10 111"
+        },
+        {
+          "kind": "ambulance",
+          "number": "10177",
+          "asPrinted": "10 177"
+        }
+      ],
+      "notes": "Emergency in Cape Town – 107 ; Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "South Georgia and the South Sandwich Islands",
+      "iso2": "GS",
+      "iso3": "SGS",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "South Ossetia",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "102"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "103"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "South Sudan",
+      "iso2": "SS",
+      "iso3": "SSD",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Spain",
+      "iso2": "ES",
+      "iso3": "ESP",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police: National Police – 091 ; Civil Guard – 062 ; Autonomic Police – 112 ; Municipal Police – 092 . Fire: Local Firefighters – 080 ; Autonomic Firefighters – 085 . Ambulance: SAMUR – 061 . Others: Civil Protection – 1006 , Maritime Rescue – 902 202 202 ; Red Cross – 901 222 222 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 reaches police, fire and ambulance; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Sri Lanka",
+      "iso2": "LK",
+      "iso3": "LKA",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "119",
+          "asPrinted": "119"
+        },
+        {
+          "kind": "ambulance",
+          "number": "110",
+          "asPrinted": "110"
+        }
+      ],
+      "notes": "Traffic police – 112 691 111 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Sudan",
+      "iso2": "SD",
+      "iso3": "SDN",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Traffic police – 777 777 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Suriname",
+      "iso2": "SR",
+      "iso3": "SUR",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "115",
+          "asPrinted": "115"
+        }
+      ],
+      "notes": "Police – 115 ; Ambulance – 113 ; Fire – 110 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Sweden",
+      "iso2": "SE",
+      "iso3": "SWE",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Non-emergency police – 114 14 ; Non-emergency medical advice – 1177 ; Information during accidents and crises – 113 13 .",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://digital-strategy.ec.europa.eu/en/policies/112"
+        ],
+        "note": "112 is the single emergency number; 116 000 is the EU missing-children line."
+      }
+    },
+    {
+      "name": "Switzerland",
+      "iso2": "CH",
+      "iso3": "CHE",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "144",
+          "asPrinted": "144"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "Poison control – 145 ; Road help – 0800 140 140 ; Psychological support – 143 ; Psychological support for teens and children – 147 ; Rega air rescue – 1414 or by radio on 161.300 MHz ; Air-Glaciers air-rescue ( Valais only) – 1415 . The emergency number 112 is used differently based on the Canton . While in some cantons 112, 117, 118 and 114 are routed to a common emergency call center, in other cantons 112 together with 117 is directly routed to the police.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Syria",
+      "iso2": "SY",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "110",
+          "asPrinted": "110"
+        },
+        {
+          "kind": "fire",
+          "number": "113",
+          "asPrinted": "113"
+        }
+      ],
+      "notes": "Traffic police – 115 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Tajikistan",
+      "iso2": "TJ",
+      "iso3": "TJK",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 102 ; Ambulance – 103 ; Fire – 101 ; Gas leaks – 104 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Tanzania",
+      "iso2": "TZ",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "114",
+          "asPrinted": "114"
+        },
+        {
+          "kind": "fire",
+          "number": "115",
+          "asPrinted": "115"
+        }
+      ],
+      "notes": "Police – 999 ; Health call centre - 199",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Thailand",
+      "iso2": "TH",
+      "iso3": "THA",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "191",
+          "asPrinted": "191"
+        },
+        {
+          "kind": "ambulance",
+          "number": "1669",
+          "asPrinted": "1669"
+        },
+        {
+          "kind": "fire",
+          "number": "199",
+          "asPrinted": "199"
+        }
+      ],
+      "notes": "It's been proposed that the number 1669 be discontinued and be replaced with 191 . However, as of 2026, the number 191 , 199 and 1669 remain available. Ambulance (Bangkok only) – 1646 ; Tourist police – 1155 ; Traffic control center (Bangkok Metro only) – 1197 ; Highway patrol – 1193 ; Mobile Phones – 112.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "The Bahamas",
+      "iso2": "BS",
+      "iso3": "BHS",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911 or 919"
+        },
+        {
+          "kind": "police",
+          "number": "919",
+          "asPrinted": "911 or 919"
+        }
+      ],
+      "notes": "Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Togo",
+      "iso2": "TG",
+      "iso3": "TGO",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "117",
+          "asPrinted": "117"
+        },
+        {
+          "kind": "ambulance",
+          "number": "8200",
+          "asPrinted": "8200"
+        },
+        {
+          "kind": "fire",
+          "number": "118",
+          "asPrinted": "118"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Tokelau",
+      "iso2": "TK",
+      "iso3": "TKL",
+      "region": "Oceania",
+      "services": [],
+      "notes": "(+690) 2116 (+690) 2112",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Tonga",
+      "iso2": "TO",
+      "iso3": "TON",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 922 ; Ambulance – 933 ; Fire – 999 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Transnistria",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "102"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "103"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "iso2": "TT",
+      "iso3": "TTO",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999 or 911"
+        },
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "999 or 911"
+        },
+        {
+          "kind": "ambulance",
+          "number": "811",
+          "asPrinted": "811"
+        },
+        {
+          "kind": "fire",
+          "number": "990",
+          "asPrinted": "990"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Tristan da Cunha",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "911",
+          "asPrinted": "911"
+        },
+        {
+          "kind": "fire",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Tunisia",
+      "iso2": "TN",
+      "iso3": "TUN",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "197",
+          "asPrinted": "197"
+        },
+        {
+          "kind": "ambulance",
+          "number": "190",
+          "asPrinted": "190"
+        },
+        {
+          "kind": "fire",
+          "number": "198",
+          "asPrinted": "198"
+        }
+      ],
+      "notes": "National guard – 193 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Turkey",
+      "iso2": "TR",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112 or 911 or 153"
+        },
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "112 or 911 or 153"
+        },
+        {
+          "kind": "police",
+          "number": "153",
+          "asPrinted": "112 or 911 or 153"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112 or 911"
+        },
+        {
+          "kind": "ambulance",
+          "number": "911",
+          "asPrinted": "112 or 911"
+        }
+      ],
+      "notes": "Municipal police – 153 ( 112 connects to national police ); Gas emergency and outages – 187 ; Electricity emergency and outages – 186 ; Water emergency and outages – 185 ; Non-emergency medical consultation - 184 ; Child abuse and family violence – 183 ; Telephone emergency and outages – 121 ; Poison control – 114 . 911 automatically connects to 112. Current service is the result of consolidation of firefighter, emergency police, Gendarmerie , Coast Guard , forest fire, search and rescue, natural disaster and medical emergency numbers into medical emergency former solo number 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Turkmenistan",
+      "iso2": "TM",
+      "iso3": "TKM",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "02",
+          "asPrinted": "02"
+        },
+        {
+          "kind": "ambulance",
+          "number": "03",
+          "asPrinted": "03"
+        },
+        {
+          "kind": "fire",
+          "number": "01",
+          "asPrinted": "01"
+        }
+      ],
+      "notes": "For mobile phones: Fire - 001 ; Police - 002 ; Ambulance - 003 ; Gas leak - 004 . For gas leaks - 04 on landline.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Turks and Caicos",
+      "iso2": "TC",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Tuvalu",
+      "iso2": "TV",
+      "iso3": "TUV",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 911 ; Ambulance – 999 ; Fire – 000 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "U.S. Virgin Islands",
+      "iso2": null,
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Uganda",
+      "iso2": "UG",
+      "iso3": "UGA",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "ambulance",
+          "number": "911",
+          "asPrinted": "911"
+        },
+        {
+          "kind": "fire",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Police – 999 ; Fire – 999 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Ukraine",
+      "iso2": "UA",
+      "iso3": "UKR",
+      "region": "Europe",
+      "services": [
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "102"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "103"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101"
+        }
+      ],
+      "notes": "General emergencies – 112 ; Gas emergency – 104 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "United Arab Emirates",
+      "iso2": "AE",
+      "iso3": "ARE",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        },
+        {
+          "kind": "ambulance",
+          "number": "998",
+          "asPrinted": "998"
+        },
+        {
+          "kind": "fire",
+          "number": "997",
+          "asPrinted": "997"
+        }
+      ],
+      "notes": "Coast guard – 996 ; Non-emergency police – 901 ; Water failure – 922; Electricity failure – 991",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "United Kingdom",
+      "iso2": "GB",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999 or 112"
+        },
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "999 or 112"
+        }
+      ],
+      "notes": "Non-emergency police – 101 ; Power outages – 105 ; Non-emergency health issues – 111 ; COVID-19 testing helpline – 119 ; gas leaks – 0800 111 999 . SMS messages can be sent to 999 after registration by sending a text message with the word 'Register' to 999 . 911 redirects to 999 on mobile phones/public phonebooths and on telephones used in USAFE bases.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "United States of America",
+      "iso2": "US",
+      "iso3": "USA",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Suicide hotline – 988 Text-to-9-1-1 is available in many regions and will respond with an error anywhere else. Various services available through regional or national N11 codes (e.g.: 211 and 311 for non-emergency police or city services) in certain areas. Calling #77 from a mobile phone may reach the highway patrol in some states. Calling 112 from a mobile phone may redirect to 911 in some states/localities, but emergency officials recommend callers use the standard 911.",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://www.fcc.gov/911"
+        ],
+        "note": "911 is the universal emergency number (911 Act, 1999); text-to-911 only where the local call centre accepts it."
+      }
+    },
+    {
+      "name": "Uruguay",
+      "iso2": "UY",
+      "iso3": "URY",
+      "region": "Americas",
+      "services": [
+        {
+          "kind": "police",
+          "number": "911",
+          "asPrinted": "911"
+        }
+      ],
+      "notes": "Police – 109 ; Ambulance – 105 ; Fire – 104 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Uzbekistan",
+      "iso2": "UZ",
+      "iso3": "UZB",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "102",
+          "asPrinted": "102"
+        },
+        {
+          "kind": "ambulance",
+          "number": "103",
+          "asPrinted": "103"
+        },
+        {
+          "kind": "fire",
+          "number": "101",
+          "asPrinted": "101"
+        }
+      ],
+      "notes": "Emergency service – 1050 ; Gas leaks – 104 ; Housing and communal services – 1055 . 112 is being introduced as the number for all emergencies on 1 January 2024 in Uzbekistan by the end of 2024.",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Vanuatu",
+      "iso2": "VU",
+      "iso3": "VUT",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "111",
+          "asPrinted": "111"
+        },
+        {
+          "kind": "ambulance",
+          "number": "112",
+          "asPrinted": "112"
+        },
+        {
+          "kind": "fire",
+          "number": "113",
+          "asPrinted": "113"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Vatican City",
+      "iso2": "VA",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "112",
+          "asPrinted": "112"
+        }
+      ],
+      "notes": "Emergency calls are handled by the Gendarmerie Corps. The Fire Brigade can also be reached at +39 06 698112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Venezuela",
+      "iso2": "VE",
+      "iso3": null,
+      "region": null,
+      "services": [],
+      "notes": "911 and 171",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Vietnam",
+      "iso2": "VN",
+      "iso3": null,
+      "region": null,
+      "services": [
+        {
+          "kind": "police",
+          "number": "113",
+          "asPrinted": "113"
+        },
+        {
+          "kind": "ambulance",
+          "number": "115",
+          "asPrinted": "115"
+        },
+        {
+          "kind": "fire",
+          "number": "114",
+          "asPrinted": "114"
+        }
+      ],
+      "notes": "111 – Child abuse, 112 – Livesaving services",
+      "verification": {
+        "status": "checked",
+        "sources": [
+          "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help"
+        ],
+        "note": "113 police · 114 fire · 115 ambulance · 112 national search and rescue; numbers are operated in Vietnamese only."
+      }
+    },
+    {
+      "name": "Wallis and Futuna",
+      "iso2": "WF",
+      "iso3": "WLF",
+      "region": "Oceania",
+      "services": [
+        {
+          "kind": "police",
+          "number": "15",
+          "asPrinted": "15"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Western Sahara",
+      "iso2": "EH",
+      "iso3": "ESH",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "150",
+          "asPrinted": "150"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Yemen",
+      "iso2": "YE",
+      "iso3": "YEM",
+      "region": "Asia",
+      "services": [
+        {
+          "kind": "police",
+          "number": "194",
+          "asPrinted": "194"
+        },
+        {
+          "kind": "ambulance",
+          "number": "191",
+          "asPrinted": "191"
+        }
+      ],
+      "notes": "",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Zambia",
+      "iso2": "ZM",
+      "iso3": "ZMB",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Police – 911 ; Ambulance – 992 ; Fire – 993 ; Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    },
+    {
+      "name": "Zimbabwe",
+      "iso2": "ZW",
+      "iso3": "ZWE",
+      "region": "Africa",
+      "services": [
+        {
+          "kind": "police",
+          "number": "999",
+          "asPrinted": "999"
+        }
+      ],
+      "notes": "Police – 995 ; Ambulance – 994 ; Fire – 993 ; Mobile phones – 112 .",
+      "verification": {
+        "status": "secondary"
+      }
+    }
+  ]
+}
