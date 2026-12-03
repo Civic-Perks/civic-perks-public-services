@@ -1,0 +1,1545 @@
+{
+ "schema": "civic-perks.public-services-places/1",
+ "generated": "2026-12-03T23:27:03.229Z",
+ "source": "OpenStreetMap via Overpass API",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "dataset": "https://github.com/Civic-Perks/civic-perks-osm-data",
+ "counts": {
+  "cities": 170,
+  "captured": 170,
+  "places": 45758
+ },
+ "cities": [
+  {
+   "id": "abu-dhabi",
+   "name": "Abu Dhabi",
+   "country": "AE",
+   "continent": "asia",
+   "count": 250,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/abu-dhabi.json"
+  },
+  {
+   "id": "abuja",
+   "name": "Abuja",
+   "country": "NG",
+   "continent": "africa",
+   "count": 73,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/abuja.json"
+  },
+  {
+   "id": "accra",
+   "name": "Accra",
+   "country": "GH",
+   "continent": "africa",
+   "count": 256,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/accra.json"
+  },
+  {
+   "id": "addis-ababa",
+   "name": "Addis Ababa",
+   "country": "ET",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/addis-ababa.json"
+  },
+  {
+   "id": "adelaide",
+   "name": "Adelaide",
+   "country": "AU",
+   "continent": "oceania",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/adelaide.json"
+  },
+  {
+   "id": "alexandria",
+   "name": "Alexandria",
+   "country": "EG",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/alexandria.json"
+  },
+  {
+   "id": "algiers",
+   "name": "Algiers",
+   "country": "DZ",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/algiers.json"
+  },
+  {
+   "id": "almaty",
+   "name": "Almaty",
+   "country": "KZ",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/almaty.json"
+  },
+  {
+   "id": "amman",
+   "name": "Amman",
+   "country": "JO",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/amman.json"
+  },
+  {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "country": "NL",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/amsterdam.json"
+  },
+  {
+   "id": "ankara",
+   "name": "Ankara",
+   "country": "TR",
+   "continent": "asia",
+   "count": 176,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/ankara.json"
+  },
+  {
+   "id": "astana",
+   "name": "Astana",
+   "country": "KZ",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/astana.json"
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "country": "GR",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/athens.json"
+  },
+  {
+   "id": "auckland",
+   "name": "Auckland",
+   "country": "NZ",
+   "continent": "oceania",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/auckland.json"
+  },
+  {
+   "id": "baghdad",
+   "name": "Baghdad",
+   "country": "IQ",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/baghdad.json"
+  },
+  {
+   "id": "baku",
+   "name": "Baku",
+   "country": "AZ",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/baku.json"
+  },
+  {
+   "id": "bangkok",
+   "name": "Bangkok",
+   "country": "TH",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/bangkok.json"
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "country": "ES",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/barcelona.json"
+  },
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "country": "CN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/beijing.json"
+  },
+  {
+   "id": "beirut",
+   "name": "Beirut",
+   "country": "LB",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/beirut.json"
+  },
+  {
+   "id": "belgrade",
+   "name": "Belgrade",
+   "country": "RS",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/belgrade.json"
+  },
+  {
+   "id": "bengaluru",
+   "name": "Bengaluru",
+   "country": "IN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/bengaluru.json"
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "country": "DE",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/berlin.json"
+  },
+  {
+   "id": "bogota",
+   "name": "Bogotá",
+   "country": "CO",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/bogota.json"
+  },
+  {
+   "id": "boston",
+   "name": "Boston",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/boston.json"
+  },
+  {
+   "id": "brasilia",
+   "name": "Brasília",
+   "country": "BR",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/brasilia.json"
+  },
+  {
+   "id": "bratislava",
+   "name": "Bratislava",
+   "country": "SK",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/bratislava.json"
+  },
+  {
+   "id": "brisbane",
+   "name": "Brisbane",
+   "country": "AU",
+   "continent": "oceania",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/brisbane.json"
+  },
+  {
+   "id": "brussels",
+   "name": "Brussels",
+   "country": "BE",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/brussels.json"
+  },
+  {
+   "id": "bucharest",
+   "name": "Bucharest",
+   "country": "RO",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/bucharest.json"
+  },
+  {
+   "id": "budapest",
+   "name": "Budapest",
+   "country": "HU",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/budapest.json"
+  },
+  {
+   "id": "buenos-aires",
+   "name": "Buenos Aires",
+   "country": "AR",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/buenos-aires.json"
+  },
+  {
+   "id": "cairo",
+   "name": "Cairo",
+   "country": "EG",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/cairo.json"
+  },
+  {
+   "id": "cape-town",
+   "name": "Cape Town",
+   "country": "ZA",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/cape-town.json"
+  },
+  {
+   "id": "caracas",
+   "name": "Caracas",
+   "country": "VE",
+   "continent": "south-america",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/caracas.json"
+  },
+  {
+   "id": "casablanca",
+   "name": "Casablanca",
+   "country": "MA",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/casablanca.json"
+  },
+  {
+   "id": "chennai",
+   "name": "Chennai",
+   "country": "IN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/chennai.json"
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/chicago.json"
+  },
+  {
+   "id": "christchurch",
+   "name": "Christchurch",
+   "country": "NZ",
+   "continent": "oceania",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/christchurch.json"
+  },
+  {
+   "id": "colombo",
+   "name": "Colombo",
+   "country": "LK",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/colombo.json"
+  },
+  {
+   "id": "copenhagen",
+   "name": "Copenhagen",
+   "country": "DK",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/copenhagen.json"
+  },
+  {
+   "id": "dakar",
+   "name": "Dakar",
+   "country": "SN",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/dakar.json"
+  },
+  {
+   "id": "damascus",
+   "name": "Damascus",
+   "country": "SY",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/damascus.json"
+  },
+  {
+   "id": "dar-es-salaam",
+   "name": "Dar es Salaam",
+   "country": "TZ",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/dar-es-salaam.json"
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "country": "IN",
+   "continent": "asia",
+   "count": 139,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/delhi.json"
+  },
+  {
+   "id": "dhaka",
+   "name": "Dhaka",
+   "country": "BD",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/dhaka.json"
+  },
+  {
+   "id": "doha",
+   "name": "Doha",
+   "country": "QA",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/doha.json"
+  },
+  {
+   "id": "dubai",
+   "name": "Dubai",
+   "country": "AE",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/dubai.json"
+  },
+  {
+   "id": "dublin",
+   "name": "Dublin",
+   "country": "IE",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/dublin.json"
+  },
+  {
+   "id": "durban",
+   "name": "Durban",
+   "country": "ZA",
+   "continent": "africa",
+   "count": 150,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/durban.json"
+  },
+  {
+   "id": "edinburgh",
+   "name": "Edinburgh",
+   "country": "GB",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/edinburgh.json"
+  },
+  {
+   "id": "florence",
+   "name": "Florence",
+   "country": "IT",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/florence.json"
+  },
+  {
+   "id": "geneva",
+   "name": "Geneva",
+   "country": "CH",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/geneva.json"
+  },
+  {
+   "id": "guangzhou",
+   "name": "Guangzhou",
+   "country": "CN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/guangzhou.json"
+  },
+  {
+   "id": "guatemala-city",
+   "name": "Guatemala City",
+   "country": "GT",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/guatemala-city.json"
+  },
+  {
+   "id": "hanoi",
+   "name": "Hanoi",
+   "country": "VN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/hanoi.json"
+  },
+  {
+   "id": "harare",
+   "name": "Harare",
+   "country": "ZW",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/harare.json"
+  },
+  {
+   "id": "havana",
+   "name": "Havana",
+   "country": "CU",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/havana.json"
+  },
+  {
+   "id": "helsinki",
+   "name": "Helsinki",
+   "country": "FI",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/helsinki.json"
+  },
+  {
+   "id": "ho-chi-minh-city",
+   "name": "Ho Chi Minh City",
+   "country": "VN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/ho-chi-minh-city.json"
+  },
+  {
+   "id": "hong-kong",
+   "name": "Hong Kong",
+   "country": "CN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/hong-kong.json"
+  },
+  {
+   "id": "honolulu",
+   "name": "Honolulu",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/honolulu.json"
+  },
+  {
+   "id": "islamabad",
+   "name": "Islamabad",
+   "country": "PK",
+   "continent": "asia",
+   "count": 172,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/islamabad.json"
+  },
+  {
+   "id": "istanbul",
+   "name": "Istanbul",
+   "country": "TR",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/istanbul.json"
+  },
+  {
+   "id": "jakarta",
+   "name": "Jakarta",
+   "country": "ID",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/jakarta.json"
+  },
+  {
+   "id": "jeddah",
+   "name": "Jeddah",
+   "country": "SA",
+   "continent": "asia",
+   "count": 81,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/jeddah.json"
+  },
+  {
+   "id": "jerusalem",
+   "name": "Jerusalem",
+   "country": "IL",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/jerusalem.json"
+  },
+  {
+   "id": "johannesburg",
+   "name": "Johannesburg",
+   "country": "ZA",
+   "continent": "africa",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/johannesburg.json"
+  },
+  {
+   "id": "kabul",
+   "name": "Kabul",
+   "country": "AF",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kabul.json"
+  },
+  {
+   "id": "kampala",
+   "name": "Kampala",
+   "country": "UG",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kampala.json"
+  },
+  {
+   "id": "karachi",
+   "name": "Karachi",
+   "country": "PK",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/karachi.json"
+  },
+  {
+   "id": "kathmandu",
+   "name": "Kathmandu",
+   "country": "NP",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kathmandu.json"
+  },
+  {
+   "id": "kigali",
+   "name": "Kigali",
+   "country": "RW",
+   "continent": "africa",
+   "count": 188,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kigali.json"
+  },
+  {
+   "id": "kingston",
+   "name": "Kingston",
+   "country": "JM",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kingston.json"
+  },
+  {
+   "id": "kinshasa",
+   "name": "Kinshasa",
+   "country": "CD",
+   "continent": "africa",
+   "count": 110,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kinshasa.json"
+  },
+  {
+   "id": "kolkata",
+   "name": "Kolkata",
+   "country": "IN",
+   "continent": "asia",
+   "count": 106,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kolkata.json"
+  },
+  {
+   "id": "kuala-lumpur",
+   "name": "Kuala Lumpur",
+   "country": "MY",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kuala-lumpur.json"
+  },
+  {
+   "id": "kuwait-city",
+   "name": "Kuwait City",
+   "country": "KW",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kuwait-city.json"
+  },
+  {
+   "id": "kyiv",
+   "name": "Kyiv",
+   "country": "UA",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kyiv.json"
+  },
+  {
+   "id": "kyoto",
+   "name": "Kyoto",
+   "country": "JP",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/kyoto.json"
+  },
+  {
+   "id": "lagos",
+   "name": "Lagos",
+   "country": "NG",
+   "continent": "africa",
+   "count": 45,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/lagos.json"
+  },
+  {
+   "id": "lahore",
+   "name": "Lahore",
+   "country": "PK",
+   "continent": "asia",
+   "count": 53,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/lahore.json"
+  },
+  {
+   "id": "las-vegas",
+   "name": "Las Vegas",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/las-vegas.json"
+  },
+  {
+   "id": "lima",
+   "name": "Lima",
+   "country": "PE",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/lima.json"
+  },
+  {
+   "id": "lisbon",
+   "name": "Lisbon",
+   "country": "PT",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/lisbon.json"
+  },
+  {
+   "id": "ljubljana",
+   "name": "Ljubljana",
+   "country": "SI",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/ljubljana.json"
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "country": "GB",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/london.json"
+  },
+  {
+   "id": "los-angeles",
+   "name": "Los Angeles",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/los-angeles.json"
+  },
+  {
+   "id": "luanda",
+   "name": "Luanda",
+   "country": "AO",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/luanda.json"
+  },
+  {
+   "id": "luxembourg-city",
+   "name": "Luxembourg",
+   "country": "LU",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/luxembourg-city.json"
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "country": "ES",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/madrid.json"
+  },
+  {
+   "id": "manila",
+   "name": "Manila",
+   "country": "PH",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/manila.json"
+  },
+  {
+   "id": "maputo",
+   "name": "Maputo",
+   "country": "MZ",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/maputo.json"
+  },
+  {
+   "id": "marrakesh",
+   "name": "Marrakech",
+   "country": "MA",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/marrakesh.json"
+  },
+  {
+   "id": "melbourne",
+   "name": "Melbourne",
+   "country": "AU",
+   "continent": "oceania",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/melbourne.json"
+  },
+  {
+   "id": "mexico-city",
+   "name": "Mexico City",
+   "country": "MX",
+   "continent": "north-america",
+   "count": 248,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/mexico-city.json"
+  },
+  {
+   "id": "miami",
+   "name": "Miami",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/miami.json"
+  },
+  {
+   "id": "milan",
+   "name": "Milan",
+   "country": "IT",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/milan.json"
+  },
+  {
+   "id": "monaco",
+   "name": "Monaco",
+   "country": "MC",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/monaco.json"
+  },
+  {
+   "id": "montevideo",
+   "name": "Montevideo",
+   "country": "UY",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/montevideo.json"
+  },
+  {
+   "id": "montreal",
+   "name": "Montreal",
+   "country": "CA",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/montreal.json"
+  },
+  {
+   "id": "moscow",
+   "name": "Moscow",
+   "country": "RU",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/moscow.json"
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "country": "IN",
+   "continent": "asia",
+   "count": 147,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/mumbai.json"
+  },
+  {
+   "id": "munich",
+   "name": "Munich",
+   "country": "DE",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/munich.json"
+  },
+  {
+   "id": "muscat",
+   "name": "Muscat",
+   "country": "OM",
+   "continent": "asia",
+   "count": 46,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/muscat.json"
+  },
+  {
+   "id": "nairobi",
+   "name": "Nairobi",
+   "country": "KE",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/nairobi.json"
+  },
+  {
+   "id": "naples",
+   "name": "Naples",
+   "country": "IT",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/naples.json"
+  },
+  {
+   "id": "new-york-city",
+   "name": "New York City",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/new-york-city.json"
+  },
+  {
+   "id": "nicosia",
+   "name": "Nicosia",
+   "country": "CY",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/nicosia.json"
+  },
+  {
+   "id": "osaka",
+   "name": "Osaka",
+   "country": "JP",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/osaka.json"
+  },
+  {
+   "id": "oslo",
+   "name": "Oslo",
+   "country": "NO",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/oslo.json"
+  },
+  {
+   "id": "panama-city",
+   "name": "Panama City",
+   "country": "PA",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/panama-city.json"
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "country": "FR",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/paris.json"
+  },
+  {
+   "id": "perth",
+   "name": "Perth",
+   "country": "AU",
+   "continent": "oceania",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/perth.json"
+  },
+  {
+   "id": "phnom-penh",
+   "name": "Phnom Penh",
+   "country": "KH",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/phnom-penh.json"
+  },
+  {
+   "id": "port-moresby",
+   "name": "Port Moresby",
+   "country": "PG",
+   "continent": "oceania",
+   "count": 46,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/port-moresby.json"
+  },
+  {
+   "id": "porto",
+   "name": "Porto",
+   "country": "PT",
+   "continent": "europe",
+   "count": 200,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/porto.json"
+  },
+  {
+   "id": "porto-alegre",
+   "name": "Porto Alegre",
+   "country": "BR",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/porto-alegre.json"
+  },
+  {
+   "id": "prague",
+   "name": "Prague",
+   "country": "CZ",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/prague.json"
+  },
+  {
+   "id": "pretoria",
+   "name": "Pretoria",
+   "country": "ZA",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/pretoria.json"
+  },
+  {
+   "id": "quito",
+   "name": "Quito",
+   "country": "EC",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/quito.json"
+  },
+  {
+   "id": "recife",
+   "name": "Recife",
+   "country": "BR",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/recife.json"
+  },
+  {
+   "id": "reykjavik",
+   "name": "Reykjavík",
+   "country": "IS",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/reykjavik.json"
+  },
+  {
+   "id": "riga",
+   "name": "Riga",
+   "country": "LV",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/riga.json"
+  },
+  {
+   "id": "rio-de-janeiro",
+   "name": "Rio de Janeiro",
+   "country": "BR",
+   "continent": "south-america",
+   "count": 266,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/rio-de-janeiro.json"
+  },
+  {
+   "id": "riyadh",
+   "name": "Riyadh",
+   "country": "SA",
+   "continent": "asia",
+   "count": 90,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/riyadh.json"
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "country": "IT",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/rome.json"
+  },
+  {
+   "id": "saint-petersburg",
+   "name": "Saint Petersburg",
+   "country": "RU",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/saint-petersburg.json"
+  },
+  {
+   "id": "salvador",
+   "name": "Salvador",
+   "country": "BR",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/salvador.json"
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/san-francisco.json"
+  },
+  {
+   "id": "san-juan",
+   "name": "San Juan",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/san-juan.json"
+  },
+  {
+   "id": "santiago",
+   "name": "Santiago",
+   "country": "CL",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/santiago.json"
+  },
+  {
+   "id": "santo-domingo",
+   "name": "Santo Domingo",
+   "country": "DO",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/santo-domingo.json"
+  },
+  {
+   "id": "sao-paulo",
+   "name": "São Paulo",
+   "country": "BR",
+   "continent": "south-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/sao-paulo.json"
+  },
+  {
+   "id": "sarajevo",
+   "name": "Sarajevo",
+   "country": "BA",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/sarajevo.json"
+  },
+  {
+   "id": "seattle",
+   "name": "Seattle",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/seattle.json"
+  },
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "country": "KR",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/seoul.json"
+  },
+  {
+   "id": "shanghai",
+   "name": "Shanghai",
+   "country": "CN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/shanghai.json"
+  },
+  {
+   "id": "shenzhen",
+   "name": "Shenzhen",
+   "country": "CN",
+   "continent": "asia",
+   "count": 192,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/shenzhen.json"
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "country": "SG",
+   "continent": "asia",
+   "count": 227,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/singapore.json"
+  },
+  {
+   "id": "skopje",
+   "name": "Skopje",
+   "country": "MK",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/skopje.json"
+  },
+  {
+   "id": "sofia",
+   "name": "Sofia",
+   "country": "BG",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/sofia.json"
+  },
+  {
+   "id": "stockholm",
+   "name": "Stockholm",
+   "country": "SE",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/stockholm.json"
+  },
+  {
+   "id": "suva",
+   "name": "Suva",
+   "country": "FJ",
+   "continent": "oceania",
+   "count": 69,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/suva.json"
+  },
+  {
+   "id": "sydney",
+   "name": "Sydney",
+   "country": "AU",
+   "continent": "oceania",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/sydney.json"
+  },
+  {
+   "id": "taipei",
+   "name": "Taipei",
+   "country": "TW",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/taipei.json"
+  },
+  {
+   "id": "tallinn",
+   "name": "Tallinn",
+   "country": "EE",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tallinn.json"
+  },
+  {
+   "id": "tashkent",
+   "name": "Tashkent",
+   "country": "UZ",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tashkent.json"
+  },
+  {
+   "id": "tbilisi",
+   "name": "Tbilisi",
+   "country": "GE",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tbilisi.json"
+  },
+  {
+   "id": "tehran",
+   "name": "Tehran",
+   "country": "IR",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tehran.json"
+  },
+  {
+   "id": "tel-aviv",
+   "name": "Tel Aviv",
+   "country": "IL",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tel-aviv.json"
+  },
+  {
+   "id": "tirana",
+   "name": "Tirana",
+   "country": "AL",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tirana.json"
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "country": "JP",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tokyo.json"
+  },
+  {
+   "id": "toronto",
+   "name": "Toronto",
+   "country": "CA",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/toronto.json"
+  },
+  {
+   "id": "tripoli",
+   "name": "Tripoli",
+   "country": "LY",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tripoli.json"
+  },
+  {
+   "id": "tunis",
+   "name": "Tunis",
+   "country": "TN",
+   "continent": "africa",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/tunis.json"
+  },
+  {
+   "id": "ulaanbaatar",
+   "name": "Ulaanbaatar",
+   "country": "MN",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/ulaanbaatar.json"
+  },
+  {
+   "id": "valletta",
+   "name": "Valletta",
+   "country": "MT",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/valletta.json"
+  },
+  {
+   "id": "vancouver",
+   "name": "Vancouver",
+   "country": "CA",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/vancouver.json"
+  },
+  {
+   "id": "venice",
+   "name": "Venice",
+   "country": "IT",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/venice.json"
+  },
+  {
+   "id": "vienna",
+   "name": "Vienna",
+   "country": "AT",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/vienna.json"
+  },
+  {
+   "id": "vientiane",
+   "name": "Vientiane",
+   "country": "LA",
+   "continent": "asia",
+   "count": 231,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/vientiane.json"
+  },
+  {
+   "id": "vilnius",
+   "name": "Vilnius",
+   "country": "LT",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/vilnius.json"
+  },
+  {
+   "id": "warsaw",
+   "name": "Warsaw",
+   "country": "PL",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/warsaw.json"
+  },
+  {
+   "id": "washington-d-c",
+   "name": "Washington, D.C.",
+   "country": "US",
+   "continent": "north-america",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/washington-d-c.json"
+  },
+  {
+   "id": "wellington",
+   "name": "Wellington",
+   "country": "NZ",
+   "continent": "oceania",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/wellington.json"
+  },
+  {
+   "id": "yangon",
+   "name": "Yangon",
+   "country": "MM",
+   "continent": "asia",
+   "count": 197,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/yangon.json"
+  },
+  {
+   "id": "yerevan",
+   "name": "Yerevan",
+   "country": "AM",
+   "continent": "asia",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/yerevan.json"
+  },
+  {
+   "id": "zagreb",
+   "name": "Zagreb",
+   "country": "HR",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/zagreb.json"
+  },
+  {
+   "id": "zurich",
+   "name": "Zurich",
+   "country": "CH",
+   "continent": "europe",
+   "count": 300,
+   "status": "captured",
+   "file": "https://raw.githubusercontent.com/Civic-Perks/civic-perks-osm-data/main/places/cities/zurich.json"
+  }
+ ]
+}
